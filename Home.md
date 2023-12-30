@@ -4,3 +4,9 @@ It is a typed fragment assembler, which means it *could* generate machine code, 
 ### Dependencies
 * PunC provides a Term System
 * Relog provides a Type System
+
+### Syntax
+
+```
+this-is-a-binding := λx y z. (x z) (y z)
+```
