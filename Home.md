@@ -1,0 +1,2 @@
+λ☶ (pronounced Lambda Mountain) is a compiler backend.
+It is a typed fragment assembler, which means it *could* generate machine code, but right now the only backend targets GNU Assembler.
