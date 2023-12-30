@@ -12,3 +12,16 @@ this-is-an-untyped-binding := λx y z. (x z) (y z)
 
 this-is-a-typed-binding := λ(: x X)(: y Y)(: z Z). (XYZ x y z)
 ```
+
+### Fragments
+
+```
+::yield-assembly := λprogram. (
+   (.global _start)
+   (.text)
+   (label _start)
+   (mov $0 %rdi)  # set exit status to 0
+   (mov $60 %rax) # system call 60 is exit
+   (syscall)      # invoke operating system
+);
+```
