@@ -17,11 +17,11 @@ this-is-a-typed-binding := λ(: x X)(: y Y)(: z Z). (XYZ x y z)
 
 ```
 ::yield-assembly := λprogram. (
-   (.global _start)
-   (.text)
-   (label _start)
-   (mov $0 %rdi)  # set exit status to 0
-   (mov $60 %rax) # system call 60 is exit
-   (syscall)      # invoke operating system
+   .global _start     \n
+   .text              \n
+   _start:            \n
+   \t mov $0, %rdi    \n  # set exit status to 0
+   \t mov $60, %rax   \n  # system call 60 is exit
+   \t syscall         \n  # invoke operating system
 );
 ```
