@@ -2,8 +2,8 @@
 It is a typed fragment assembler, which means it *could* generate machine code, but right now the only backend targets GNU Assembler.
 
 ### Dependencies
-* PunC provides a Term System
-* Relog provides a Type System
+* [PunC](https://github.com/andrew-johnson-4/PunCalculus) provides a Term System
+* [Relog](https://github.com/andrew-johnson-4/InPlace) provides a Type System
 
 ### Syntax
 
