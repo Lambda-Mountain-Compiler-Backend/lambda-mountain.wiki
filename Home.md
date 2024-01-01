@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/andrew-johnson-4/-/main/DOBY.jpg" height=200 alt="Doby being a prototypical ass.">
+<img src="https://raw.githubusercontent.com/andrew-johnson-4/-/main/DOBY.jpg" height=200 title="Doby being a prototypical ass.">
 
 # λ☶
 
