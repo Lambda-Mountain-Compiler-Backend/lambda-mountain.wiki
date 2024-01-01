@@ -1,3 +1,7 @@
+<img src="https://raw.githubusercontent.com/andrew-johnson-4/-/main/DOBY.jpg" height=200 alt="Doby being a prototypical ass.">
+
+# λ☶
+
 λ☶ (pronounced Lambda Mountain) is a compiler backend.
 It is a typed fragment assembler, which means it *could* generate machine code, but right now the only backend targets GNU Assembler.
 
