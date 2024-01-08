@@ -16,12 +16,13 @@ this-is-a-typed-binding := λ(: x X)(: y Y)(: z Z). (XYZ x y z)
 ### Fragments
 
 ```
-::yield-assembly := λprogram. (
-   .global _start     \n
-   .text              \n
-   _start:            \n
-   \t mov $0, %rdi    \n  # set exit status to 0
-   \t mov $60, %rax   \n  # system call 60 is exit
-   \t syscall         \n  # invoke operating system
+f := λ. (
+   function_start: \n
+   \t cmp %rax, %rbx \n
+   \t je function_end \n
+   \t inc %rax \n
+   \t jmp function_start \n
+   function_end: \n
+   \t ret \n
 );
 ```
