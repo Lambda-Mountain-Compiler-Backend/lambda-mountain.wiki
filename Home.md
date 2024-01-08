@@ -23,6 +23,5 @@ f := λ. (
    \t inc %rax \n
    \t jmp function_start \n
    function_end: \n
-   \t ret \n
 );
 ```
