@@ -15,9 +15,9 @@ It is a typed fragment assembler, which means it *could* generate machine code, 
 * Using a C Library to Interact with Files
 
 ### Core Concepts
-#### Declaring a Function
-* Desugared Functions
-* Sugared Functions
+#### [Declaring a Function](https://github.com/andrew-johnson-4/-/wiki/Declaring-a-Function)
+* [Desugared Functions](https://github.com/andrew-johnson-4/-/wiki/Declaring-a-Function#desugared-functions)
+* [Sugared Functions](https://github.com/andrew-johnson-4/-/wiki/Declaring-a-Function#desugared-functions)
 #### S-Expressions
 * Nil
 * Atoms
