@@ -5,25 +5,29 @@
 λ☶ (pronounced Lambda Mountain) is a compiler backend.
 It is a typed fragment assembler, which means it *could* generate machine code, but right now the only backend targets GNU Assembler.
 
-## [Getting Started](https://github.com/andrew-johnson-4/-/wiki/Getting-Started)
+### [Getting Started](https://github.com/andrew-johnson-4/-/wiki/Getting-Started)
 
-## Programming a Command Line Utility `grep`
+### Programming a Command Line Utility `grep`
 * Accepting Arguments from the Command Line
 * Using the Standard Library to Interact with Files
 * Using a C Library to Interact with Files
 
-## Core Concepts
-### Declaring a Function
+### Core Concepts
+#### Declaring a Function
 * Desugared Functions
 * Sugared Functions
-### S-Expressions
+#### S-Expressions
 * Nil
 * Atoms
 * Cons Cells
-### Types
+#### Types
 * Function Types
 * Data Types
-### Rules
+#### Rules
 * Equivalence Classes
 * Classes of Code Representation
 * Classes of Data Representation
+
+### Internal Compiler Concepts
+#### eval-soft
+#### eval-hard
