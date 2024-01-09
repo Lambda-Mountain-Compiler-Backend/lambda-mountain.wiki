@@ -1,3 +1,0 @@
-### Options
-
-* -o [target]
