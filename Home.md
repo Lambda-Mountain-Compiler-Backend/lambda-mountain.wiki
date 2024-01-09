@@ -17,10 +17,10 @@ It is a typed fragment assembler, which means it *could* generate machine code, 
 #### [Declaring a Function](https://github.com/andrew-johnson-4/-/wiki/Declaring-a-Function)
 * [Desugared Functions](https://github.com/andrew-johnson-4/-/wiki/Declaring-a-Function#desugared-functions)
 * [Sugared Functions](https://github.com/andrew-johnson-4/-/wiki/Declaring-a-Function#desugared-functions)
-#### S-Expressions
-* Nil
-* Atoms
-* Cons Cells
+#### [S-Expressions](https://github.com/andrew-johnson-4/-/wiki/S-Expressions)
+* [Nil](https://github.com/andrew-johnson-4/-/wiki/S-Expressions#nil)
+* [Atoms](https://github.com/andrew-johnson-4/-/wiki/S-Expressions#atoms)
+* [Cons Cells](https://github.com/andrew-johnson-4/-/wiki/S-Expressions#cons-cells)
 #### Types
 * Function Types
 * Data Types
