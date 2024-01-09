@@ -5,9 +5,7 @@
 λ☶ (pronounced Lambda Mountain) is a compiler backend.
 It is a typed fragment assembler, which means it *could* generate machine code, but right now the only backend targets GNU Assembler.
 
-## Getting Started
-* Installation
-* Hello World
+## [Getting Started](https://github.com/andrew-johnson-4/-/wiki/Getting-Started)
 
 ## Programming a Command Line Utility `grep`
 * Accepting Arguments from the Command Line
