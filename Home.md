@@ -11,7 +11,6 @@ It is a typed fragment assembler, which means it *could* generate machine code, 
 
 ### Programming a Command Line Utility `grep`
 * Accepting Arguments from the Command Line
-* Using the Standard Library to Interact with Files
 * Using a C Library to Interact with Files
 
 ### Core Concepts
