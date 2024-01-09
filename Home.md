@@ -6,6 +6,8 @@
 It is a typed fragment assembler, which means it *could* generate machine code, but right now the only backend targets GNU Assembler.
 
 ### [Getting Started](https://github.com/andrew-johnson-4/-/wiki/Getting-Started)
+* [Installation](https://github.com/andrew-johnson-4/-/wiki/Getting-Started#installation)
+* [Hello World](https://github.com/andrew-johnson-4/-/wiki/Getting-Started#hello-world)
 
 ### Programming a Command Line Utility `grep`
 * Accepting Arguments from the Command Line
