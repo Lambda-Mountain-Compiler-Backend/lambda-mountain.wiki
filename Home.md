@@ -34,6 +34,8 @@ Programming in LM should feel like using a mix of assembler, C, and SML.
 * Defining an Objective
 * Calculating a Metric
 * Selecting a Representation from a Class
+#### Optimizations
+* Unused Value Elimination
 
 ### Internal Compiler Concepts
 #### eval-soft
