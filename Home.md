@@ -30,6 +30,10 @@ Programming in LM should feel like using a mix of assembler, C, and SML.
 * Equivalence Classes
 * Classes of Code Representation
 * Classes of Data Representation
+#### Metrics and Objective Functions
+* Defining an Objective
+* Calculating a Metric
+* Selecting a Representation from a Class
 
 ### Internal Compiler Concepts
 #### eval-soft
