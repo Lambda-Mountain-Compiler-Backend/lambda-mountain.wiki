@@ -6,26 +6,26 @@
 It is a typed fragment assembler, which means it *could* generate machine code, but right now the only backend targets GNU Assembler.
 
 ## Getting Started
-#### Installation
-#### Hello World
+#### &nbsp;&nbsp; ● Installation
+#### &nbsp;&nbsp; ● Hello World
 
 ## Programming a Command Line Utility `grep`
-#### Accepting Arguments from the Command Line
-#### Using the Standard Library to Interact with Files
-#### Using a C Library to Interact with Files
+#### &nbsp;&nbsp; ● Accepting Arguments from the Command Line
+#### &nbsp;&nbsp; ● Using the Standard Library to Interact with Files
+#### &nbsp;&nbsp; ● Using a C Library to Interact with Files
 
 ## Core Concepts
 ### Declaring a Function
-#### Desugared Functions
-#### Sugared Functions
+#### &nbsp;&nbsp; ● Desugared Functions
+#### &nbsp;&nbsp; ● Sugared Functions
 ### S-Expressions
-#### Nil
-#### Atoms
-#### Cons Cells
+#### &nbsp;&nbsp; ● Nil
+#### &nbsp;&nbsp; ● Atoms
+#### &nbsp;&nbsp; ● Cons Cells
 ### Types
-#### Function Types
-#### Data Types
+#### &nbsp;&nbsp; ● Function Types
+#### &nbsp;&nbsp; ● Data Types
 ### Rules
-#### Equivalence Classes
-#### Classes of Code Representation
-#### Classes of Data Representation
+#### &nbsp;&nbsp; ● Equivalence Classes
+#### &nbsp;&nbsp; ● Classes of Code Representation
+#### &nbsp;&nbsp; ● Classes of Data Representation
