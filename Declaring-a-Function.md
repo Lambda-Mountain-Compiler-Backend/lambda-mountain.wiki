@@ -12,7 +12,7 @@ f := λ. 123;
 
 # Sugared Functions
 
-When arguments to functions are specified the function will expect that number and type of arguments.
+When arguments to a function are specified the function will expect that number and type of arguments.
 
 ```λ☶
 f := λx y z. z;
