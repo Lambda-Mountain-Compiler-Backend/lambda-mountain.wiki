@@ -6,13 +6,13 @@
 It is a typed fragment assembler, which means it *could* generate machine code, but right now the only backend targets GNU Assembler.
 
 ## Getting Started
-### Installation
-### Hello World
+#### Installation
+#### Hello World
 
 ## Programming a Command Line Utility `grep`
-### Accepting Arguments from the Command Line
-### Using the Standard Library to Interact with Files
-### Using a C Library to Interact with Files
+#### Accepting Arguments from the Command Line
+#### Using the Standard Library to Interact with Files
+#### Using a C Library to Interact with Files
 
 ## Core Concepts
 ### Declaring a Function
