@@ -36,7 +36,7 @@ Programming in LM should feel like using a mix of assembler, C, and SML.
 * Selecting a Representation from a Class
 #### Optimizations
 * Unused Value Elimination
-  * Tail Block Pattern
+* Tail Block Pattern
 
 ### Internal Compiler Concepts
 #### eval-soft
