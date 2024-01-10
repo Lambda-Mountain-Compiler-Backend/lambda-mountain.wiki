@@ -34,9 +34,9 @@ Programming in LM should feel like using a mix of assembler, C, and SML.
 * Defining an Objective
 * Calculating a Metric
 * Selecting a Representation from a Class
-#### Optimizations
-* Unused Value Elimination
-* Tail Block Pattern
+#### [Optimizations](https://github.com/andrew-johnson-4/-/wiki/Optimizations)
+* [Unused Value Elimination](https://github.com/andrew-johnson-4/-/wiki/Optimizations#unused-value-elimination)
+* [Tail Block Pattern](https://github.com/andrew-johnson-4/-/wiki/Optimizations#tail-block-pattern)
 
 ### Internal Compiler Concepts
 #### eval-soft
