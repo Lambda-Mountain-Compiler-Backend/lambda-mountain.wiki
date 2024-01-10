@@ -9,7 +9,7 @@ Usually this happens in pure functional code where part of a value is not used.
 Taking advantage of Unused Value Elimination it is possible to create nice block style code with a simple call to the tail function.
 
 ```λ☶
-f := tail(
+f := λ. tail(
    (side effect 1)
    (side effect 2)
    (return value)
