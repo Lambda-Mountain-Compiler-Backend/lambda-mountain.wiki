@@ -6,7 +6,7 @@ Usually this happens in pure functional code where part of a value is not used.
 
 # Tail Block Pattern
 
-Taking advantage of Unused Value Elimination it is possible to create nice block style code with a simple tail function.
+Taking advantage of Unused Value Elimination it is possible to create nice block style code with a simple call to the tail function.
 
 ```λ☶
 f := tail(
