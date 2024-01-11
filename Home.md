@@ -23,6 +23,9 @@ Programming in LM should feel like using a mix of assembler, C, and SML.
 * [Nil](https://github.com/andrew-johnson-4/-/wiki/S-Expressions#nil)
 * [Atoms](https://github.com/andrew-johnson-4/-/wiki/S-Expressions#atoms)
 * [Cons Cells](https://github.com/andrew-johnson-4/-/wiki/S-Expressions#cons-cells)
+#### [Control Flow](https://github.com/andrew-johnson-4/-/wiki/Control-Flow)
+* [If Statements](https://github.com/andrew-johnson-4/-/wiki/Control-Flow#if-statements)
+* [Pattern Matching](https://github.com/andrew-johnson-4/-/wiki/Control-Flow#pattern-matching)
 #### Types
 * Function Types
 * Data Types
