@@ -1,7 +1,7 @@
 # If Statements
 
 The simplest control flow operator may be the humble if expression.
-If is a ternary operator, accepting three arguments.
+`if` is a ternary operator, accepting three arguments.
 
 ```λ☶
 f := λx. if (== x 123) 456 789;
