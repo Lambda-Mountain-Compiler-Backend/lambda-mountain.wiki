@@ -31,6 +31,14 @@ Programming in LM should feel like using a mix of assembler, C, and SML.
 * [If Statements](https://github.com/andrew-johnson-4/-/wiki/Control-Flow#if-statements)
 * [Pattern Matching](https://github.com/andrew-johnson-4/-/wiki/Control-Flow#pattern-matching)
 #### [Primitive Functions](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions)
+* [Equality Comparison](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#-equality-comparison)
+* [Negation](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#not-negation-operator)
+* [Head of Cell](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#head-cons-operator)
+* [Tail of Cell](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#tail-cons-operator)
+* [Print Output](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#print-s-output-operator)
+* [Clone into Atom](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#clone-rope-data-operator)
+* [Iterate over Atoms](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#foreach-atom-iteration-operator)
+* [Iterate over Characters](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#foreach-char-iteration-operator)
 #### Types
 * Function Types
 * Data Types
