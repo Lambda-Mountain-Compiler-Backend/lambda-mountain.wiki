@@ -39,6 +39,7 @@ Programming in LM should feel like using a mix of assembler, C, and SML.
 * [Clone into Atom](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#clone-rope-data-operator)
 * [Iterate over Atoms](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#foreach-atom-iteration-operator)
 * [Iterate over Characters](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#foreach-char-iteration-operator)
+* [Include an Asset File](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#include-packaging-directive)
 #### Types
 * Function Types
 * Data Types
