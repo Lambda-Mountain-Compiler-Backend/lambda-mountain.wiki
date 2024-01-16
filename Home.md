@@ -30,6 +30,7 @@ Programming in LM should feel like using a mix of assembler, C, and SML.
 #### [Control Flow](https://github.com/andrew-johnson-4/-/wiki/Control-Flow)
 * [If Statements](https://github.com/andrew-johnson-4/-/wiki/Control-Flow#if-statements)
 * [Pattern Matching](https://github.com/andrew-johnson-4/-/wiki/Control-Flow#pattern-matching)
+#### [Primitive Functions](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions)
 #### Types
 * Function Types
 * Data Types
