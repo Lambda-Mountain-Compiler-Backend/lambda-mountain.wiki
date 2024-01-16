@@ -31,3 +31,7 @@ The binary foreach-atom operator applies a function to all atoms present in an e
 ### `foreach-char` iteration operator
 
 The binary foreach-char operator applies a function to all characters of all atoms present in an expression.
+
+### `include` packaging directive
+
+The include directive moves a file that exists during build time into an atom that will be available at runtime.
