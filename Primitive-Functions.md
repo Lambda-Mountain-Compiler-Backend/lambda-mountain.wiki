@@ -20,10 +20,6 @@ If the argument is not a cons cell then it returns `()` nil.
 The unary tail operator returns the tail of a cons cell.
 If the argument is not a cons cell then it returns `()` nil.
 
-### `print-s` output operator
-
-The unary print-s operator sends the formatted argument to standard output.
-
 ### `clone-rope` data operator
 
 The unary clone-rope operator copies all atoms present in an expression into a new single atom.
