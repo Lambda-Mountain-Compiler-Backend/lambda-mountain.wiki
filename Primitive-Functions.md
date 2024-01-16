@@ -35,7 +35,3 @@ The binary foreach-atom operator applies a function to all atoms present in an e
 ### `foreach-char` iteration operator
 
 The binary foreach-char operator applies a function to all characters of all atoms present in an expression.
-
-### `if` control flow operator
-
-The ternary if operator returns one of two values conditioned on the first argument.
