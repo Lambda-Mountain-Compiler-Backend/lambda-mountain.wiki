@@ -35,12 +35,12 @@ Programming in LM should feel like using a mix of assembler, C, and SML.
 * [Negation](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#not-negation-operator)
 * [Head of Cell](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#head-cons-operator)
 * [Tail of Cell](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#tail-cons-operator)
-* [Print Output](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#print-s-output-operator)
 * [Clone into Atom](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#clone-rope-data-operator)
 * [Iterate over Atoms](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#foreach-atom-iteration-operator)
 * [Iterate over Characters](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#foreach-char-iteration-operator)
 * [Include an Asset File](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#include-file-packaging-directive)
 * [Load a File](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#load-file-file-system-system-call)
+* [Get Argument Vector](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#argv-get-argument-vector)
 #### Types
 * Function Types
 * Data Types
