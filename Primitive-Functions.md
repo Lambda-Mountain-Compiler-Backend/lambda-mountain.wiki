@@ -39,3 +39,7 @@ The include-file directive moves a file that exists during build time into an at
 ### `load-file` file system system call
 
 The load-file operator reads a file from the file system at runtime and moves the contents into an atom.
+
+### `argv` get argument vector
+
+The argv command returns a list of arguments supplied to this program.
