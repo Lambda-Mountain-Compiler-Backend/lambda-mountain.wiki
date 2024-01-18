@@ -1,6 +1,6 @@
 # Installation
 
-LM is distributed as a crate. [Rust and Cargo](https://doc.rust-lang.org/cargo/getting-started/installation.html) are required.
+LM is distributed as a crate. [Rust and Cargo](https://doc.rust-lang.org/cargo/getting-started/installation.html) are required to install the LM package.
 
 After installing Rust, LM can be installed with
 
