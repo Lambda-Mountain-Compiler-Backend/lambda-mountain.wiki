@@ -55,7 +55,10 @@ Programming in LM should feel like using a mix of assembler, C, and SML.
 #### [Optimizations](https://github.com/andrew-johnson-4/-/wiki/Optimizations)
 * [Unused Value Elimination](https://github.com/andrew-johnson-4/-/wiki/Optimizations#unused-value-elimination)
 * [Tail Block Pattern](https://github.com/andrew-johnson-4/-/wiki/Optimizations#tail-block-pattern)
-#### Versions and Release Train Schedule
+#### [Versions and Release Train Schedule](https://github.com/andrew-johnson-4/-/wiki/Compiler-Versions-and-Release-Schedule)
+* [Bootstrap Compiler](https://github.com/andrew-johnson-4/-/wiki/Compiler-Versions-and-Release-Schedule#bootstrap-compiler)
+* [Production Compiler](https://github.com/andrew-johnson-4/-/wiki/Compiler-Versions-and-Release-Schedule#production-compiler)
+* [Release Schedule](https://github.com/andrew-johnson-4/-/wiki/Compiler-Versions-and-Release-Schedule#release-schedule)
 
 ### Internal Compiler Concepts
 #### eval-soft
