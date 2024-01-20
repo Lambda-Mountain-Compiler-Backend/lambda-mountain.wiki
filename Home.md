@@ -61,9 +61,9 @@ Programming in LM should feel like using a mix of assembler, C, and SML.
 * [Production Compiler](https://github.com/andrew-johnson-4/-/wiki/Compiler-Versions-and-Release-Schedule#production-compiler)
 * [Release Schedule](https://github.com/andrew-johnson-4/-/wiki/Compiler-Versions-and-Release-Schedule#release-schedule)
 
-### Internal Compiler Concepts
-#### eval-soft
-#### eval-hard
+### [Internal Compiler Concepts](https://github.com/andrew-johnson-4/-/wiki/Internal-Compiler-Concepts)
+#### [eval-soft](https://github.com/andrew-johnson-4/-/wiki/Internal-Compiler-Concepts#eval-soft)
+#### [eval-hard](https://github.com/andrew-johnson-4/-/wiki/Internal-Compiler-Concepts#eval-hard)
 
 
 ### Mascot
