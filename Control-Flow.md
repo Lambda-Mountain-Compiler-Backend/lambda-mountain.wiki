@@ -18,3 +18,11 @@ f := match (A 1 (2 3)) (
    ((A x (2 y)) (x y))
 );
 ```
+
+# While Loop
+
+While loops permit efficient repetition of an operation.
+
+```λ☶
+f := while condition do_something;
+```
