@@ -1,4 +1,4 @@
-### Accepting arguments from the command line
+### Accepting Arguments from the Command Line
 
 Command line arguments are available from the global variable `argv`.
 
