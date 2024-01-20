@@ -1,6 +1,6 @@
 Primitive functions are features that must be present on all platforms for the bootstrap compiler to function.
 
-### `==` equality comparison
+### `eq` equality comparison
 
 The binary equality operator compares two terms and returns `True` if they are lexically equivalent atoms,
 otherwise it returns `()` nil.
