@@ -4,6 +4,7 @@ The compiler is built primarily around two functions: `eval-soft` and `eval-hard
 
 `eval-soft` normalizes an expression.
 The evaluation must be referentially transparent.
+The order of evaluation should be inconsequential.
 
 ### eval-hard
 
