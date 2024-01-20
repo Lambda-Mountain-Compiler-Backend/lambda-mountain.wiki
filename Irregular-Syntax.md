@@ -42,3 +42,4 @@ is equivalent to
 ```
 
 This change is created as a small convenience for the parser and the programmer.
+Any confusion regarding this syntax should hopefully resolved by the type checker.
