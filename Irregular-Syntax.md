@@ -18,13 +18,7 @@ Application of bound functions follows the standard syntax.
 f (g x)
 ```
 
-Application of anonymous functions also follows the standard syntax.
-
-```λ☶
-(λy. y y) x
-```
-
-There is however a non-standard syntax when a function is returned as a value of an expression then applied.
+There is however a non-standard syntax when a function is returned as a value of a non-identifier expression then applied.
 
 ```λ☶
 (f x) y
@@ -33,6 +27,18 @@ There is however a non-standard syntax when a function is returned as a value of
 is equivalent to 
 ```λ☶
 (cons (f x) y)
+```
+
+Similarly
+
+```λ☶
+(λy. y y) z
+```
+
+is equivalent to
+
+```λ☶
+(cons (λy. y y) z)
 ```
 
 This change is created as a small convenience for the parser and the programmer.
