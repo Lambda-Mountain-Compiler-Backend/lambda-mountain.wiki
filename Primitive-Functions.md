@@ -40,6 +40,10 @@ The include-file directive moves a file that exists during build time into an at
 
 The load-file operator reads a file from the file system at runtime and moves the contents into an atom.
 
+### `write-file` file system system call
+
+The write-file operator writes data to a named file.
+
 ### `argv` get argument vector
 
 The argv command returns a list of arguments supplied to this program.
