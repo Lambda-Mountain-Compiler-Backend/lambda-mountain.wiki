@@ -43,6 +43,8 @@ Programming in LM should feel like using a mix of assembler, C, and SML.
 * [Load a File](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#load-file-file-system-system-call)
 * [Write to a File](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#write-file-file-system-system-call)
 * [Get Argument Vector](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#argv-get-argument-vector)
+* [Convert Integer to String](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#dump-i-integer-to-string-conversion)
+* [Increment Integer](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#inc-integer-increment)
 #### Types
 * Function Types
 * Data Types
