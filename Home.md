@@ -67,6 +67,8 @@ Programming in LM should feel like using a mix of assembler, C, and SML.
 #### [Internal Compiler Concepts](https://github.com/andrew-johnson-4/-/wiki/Internal-Compiler-Concepts)
 * [eval-soft](https://github.com/andrew-johnson-4/-/wiki/Internal-Compiler-Concepts#eval-soft)
 * [eval-hard](https://github.com/andrew-johnson-4/-/wiki/Internal-Compiler-Concepts#eval-hard)
+#### [Scope of Project](https://github.com/andrew-johnson-4/-/wiki/Scope-of-Project)
+* [Role in Larger Build Processes](https://github.com/andrew-johnson-4/-/wiki/Scope-of-Project#role-in-larger-build-processes)
 
 
 ### Mascot
