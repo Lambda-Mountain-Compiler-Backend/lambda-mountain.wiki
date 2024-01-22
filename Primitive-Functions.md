@@ -47,3 +47,11 @@ The write-file operator writes data to a named file.
 ### `argv` get argument vector
 
 The argv command returns a list of arguments supplied to this program.
+
+### `dump-i` integer to string conversion
+
+The dump-i operator turns the integer value of `$_` into an atomic string representation.
+
+### `inc` integer increment
+
+The inc operator increments the integer value of `$_`.
