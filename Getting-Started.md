@@ -14,7 +14,7 @@ In a file `hello_world.lm` put a main function
 
 ```λ☶
 main := (
-   print-s hello_world
+   print-s 'hello_world
 );
 ```
 
