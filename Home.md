@@ -64,6 +64,7 @@ Programming in LM should feel like using a mix of assembler, C, and SML.
 * [Bootstrap Compiler](https://github.com/andrew-johnson-4/-/wiki/Compiler-Versions-and-Release-Schedule#bootstrap-compiler)
 * [Production Compiler](https://github.com/andrew-johnson-4/-/wiki/Compiler-Versions-and-Release-Schedule#production-compiler)
 * [Release Schedule](https://github.com/andrew-johnson-4/-/wiki/Compiler-Versions-and-Release-Schedule#release-schedule)
+* [Semantic Versioning](https://github.com/andrew-johnson-4/-/wiki/Compiler-Versions-and-Release-Schedule#semantic-versioning)
 #### [Irregular Syntax](https://github.com/andrew-johnson-4/-/wiki/Irregular-Syntax)
 * [Globally Bound Identifiers](https://github.com/andrew-johnson-4/-/wiki/Irregular-Syntax#globally-bound-identifiers)
 * [Function Application](https://github.com/andrew-johnson-4/-/wiki/Irregular-Syntax#sometimes-application-is-not-application)
