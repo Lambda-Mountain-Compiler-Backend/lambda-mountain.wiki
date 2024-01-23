@@ -27,7 +27,7 @@ Some features on the stable version may get deprecated then removed.
 Note that features are only considered features iff they are tested.
 
 The third number is the DEVELOPMENT VERSION.
-Some features of the development version may not be fully tested.
+Some features on the development version may not be fully tested.
 The development version exists to organize development towards the stable version.
 Some features on the development version may get removed or changed without warning.
 
