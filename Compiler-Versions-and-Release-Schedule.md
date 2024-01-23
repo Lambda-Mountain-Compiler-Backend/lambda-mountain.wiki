@@ -29,3 +29,5 @@ The third number is the DEVELOPMENT VERSION.
 Some features of the development version may not be fully tested.
 The development version exists to organize development towards the stable version.
 Some features on the development version may get removed or changed without warning.
+
+Most users should use the version `LATEST.LATEST.0` for best results.
