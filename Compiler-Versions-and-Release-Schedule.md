@@ -11,3 +11,23 @@ It is also optimized for efficiency, using good data structures and algorithms.
 ### Release Schedule
 
 We are currently working towards a stable release of the bootstrap compiler.
+
+### Semantic Versioning
+
+Releases follow the traditional `1.2.3` three number format.
+
+The first number is the MAJOR VERSION.
+Major versions have different feature sets.
+You probably want the bigger number for versions.
+Features on the major version may be deprecated, but never removed before the next major version.
+
+The second number is the STABLE VERSION.
+Stable versions have a full passing test suite.
+Bug fixes or security fixes get grouped into the stable release channel with high priority.
+Some features on the stable version may get deprecated.
+
+The third number is the DEVELOPMENT VERSION.
+Development versions *should* have a full passing test suite.
+Some features of the development version may not be fully tested.
+The development version exists to organize development towards the stable version.
+Some features on the development version may get removed or changed.
