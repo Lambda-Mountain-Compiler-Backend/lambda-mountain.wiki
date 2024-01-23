@@ -31,3 +31,5 @@ The development version exists to organize development towards the stable versio
 Some features on the development version may get removed or changed without warning.
 
 Most users should use the version `LATEST.LATEST.0` for best results.
+
+Developers should use the version `LATEST.LATEST.LATEST` for coordination.
