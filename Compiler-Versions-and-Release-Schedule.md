@@ -32,4 +32,4 @@ Some features on the development version may get removed or changed without warn
 
 Most users should use the version `LATEST.LATEST.0` for best results.
 
-Developers should use the version `LATEST.LATEST.LATEST` for coordination.
+Developers should use the version `LATEST.LATEST.LATEST` for best coordination.
