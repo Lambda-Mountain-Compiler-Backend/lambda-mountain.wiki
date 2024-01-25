@@ -20,6 +20,9 @@ Programming in LM should feel like using a mix of assembler, C, and SML.
 * Using a C Library to Interact with Files
 
 ### Core Concepts
+#### [Unopinionated Philosophy](https://github.com/andrew-johnson-4/-/wiki/Unopinionated-Philosophy)
+* [Bootstrap Features](https://github.com/andrew-johnson-4/-/wiki/Unopinionated-Philosophy#bootstrap-features-exist-to-enable-the-compiler-functionality)
+* [Library Features](https://github.com/andrew-johnson-4/-/wiki/Unopinionated-Philosophy#libraries-exist-to-support-common-transformations)
 #### [Declaring a Function](https://github.com/andrew-johnson-4/-/wiki/Declaring-a-Function)
 * [Desugared Functions](https://github.com/andrew-johnson-4/-/wiki/Declaring-a-Function#desugared-functions)
 * [Sugared Functions](https://github.com/andrew-johnson-4/-/wiki/Declaring-a-Function#desugared-functions)
