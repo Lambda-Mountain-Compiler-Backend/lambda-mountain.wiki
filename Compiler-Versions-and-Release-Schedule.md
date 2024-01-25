@@ -24,7 +24,7 @@ Features on the major version may be deprecated, but never removed before the ne
 The second number is the STABLE VERSION.
 Bug fixes or security fixes get grouped into the stable release channel with high priority.
 Some features on the stable version may get deprecated then removed.
-Note that features are only considered features iff they are tested.
+Note that features are only considered features iff they are documented and tested.
 
 The third number is the DEVELOPMENT VERSION.
 Some features on the development version may not be fully tested.
