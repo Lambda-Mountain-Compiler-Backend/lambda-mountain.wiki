@@ -36,7 +36,7 @@ Programming in LM should feel like using a mix of assembler, C, and SML.
 * [While Loop](https://github.com/andrew-johnson-4/-/wiki/Control-Flow#while-loop)
 #### [Primitive Functions](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions)
 * [Equality Comparison](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#eq-equality-comparison)
-* [Negation](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#not-negation-operator)
+* [Boolean Negation](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#not-negation-operator)
 * [Head of Cell](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#head-cons-operator)
 * [Tail of Cell](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#tail-cons-operator)
 * [Clone into Atom](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#clone-rope-data-operator)
