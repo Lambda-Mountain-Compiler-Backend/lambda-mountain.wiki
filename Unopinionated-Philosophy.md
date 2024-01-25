@@ -15,4 +15,5 @@ These features are required by the internal compiler infrastructure and can't re
 The most opinionated that λ☶ will ever be is to decide what libraries to support and encourage.
 Our process is entirely metrics driven and whenever possible we try to quantify opinions.
 Patterns of code manipulation are only said to be desirable or undesirable when compared against some metric.
-If you disagree with any design decision please try to quantify it, this helps move the discussion forward.
+If you disagree with any design decision, please try to quantify it.
+This helps move the discussion forward.
