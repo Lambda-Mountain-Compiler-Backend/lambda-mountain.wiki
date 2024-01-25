@@ -56,6 +56,10 @@ The dump-i operator turns the integer value of `$_` into an atomic string repres
 
 The inc operator increments the integer value of `$_`.
 
+### `dec` integer increment
+
+The dec operator decrements the integer value of `$_`.
+
 ### `print-s` output function
 
 The print-s output primitive formats an S-Expression to be displayed on standard output.
