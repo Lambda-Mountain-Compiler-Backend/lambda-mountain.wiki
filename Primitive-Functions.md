@@ -26,11 +26,11 @@ The unary clone-rope operator copies all atoms present in an expression into a n
 
 ### `foreach-atom` iteration operator
 
-The binary foreach-atom operator applies a function to all atoms present in an expression.
+The binary foreach-atom operator applies an expression to all atoms present in an expression.
 
 ### `foreach-char` iteration operator
 
-The binary foreach-char operator applies a function to all characters of all atoms present in an expression.
+The binary foreach-char operator applies an expression to all characters of all atoms present in an expression.
 
 ### `include-file` packaging directive
 
