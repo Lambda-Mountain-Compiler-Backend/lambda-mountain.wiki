@@ -56,7 +56,7 @@ The dump-i operator turns the integer value of `$_` into an atomic string repres
 
 The inc operator increments the integer value of `$_`.
 
-### `dec` integer increment
+### `dec` integer decrement
 
 The dec operator decrements the integer value of `$_`.
 
