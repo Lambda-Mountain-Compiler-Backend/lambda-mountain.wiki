@@ -1,6 +1,6 @@
 λ☶ is a fragment assembler.
 As such, you as a user are enabled to generate whatever binary file you want.
-This tool exists to transform data from the provide input to a desired output.
+This tool exists to transform data from the provided input to a desired output.
 The language exists to enable transformation, not judge implementation.
 
 
