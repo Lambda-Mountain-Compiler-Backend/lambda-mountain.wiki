@@ -47,8 +47,8 @@ More sophisticated type systems may be made available as plugins as long as they
 * [Increment Integer](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#inc-integer-increment)
 * [Decrement Integer](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#dec-integer-decrement)
 * [Print S-Expression](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#print-s-output-function)
-#### Types
-* Function Types
+#### [Types](https://github.com/andrew-johnson-4/-/wiki/Types)
+* [Function Types](https://github.com/andrew-johnson-4/-/wiki/Types#function-types)
 * Data Types
 #### Rules
 * Equivalence Classes
