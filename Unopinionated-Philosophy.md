@@ -8,7 +8,8 @@ The language exists to enable transformation, not judge implementation.
 
 Some features are considered "untouchable" to never be removed entirely.
 These features are required by the internal compiler infrastructure and can't really be removed without crippling the tool itself.
-These features have no runtime cost, they are only exposed at compile time.
+These features have no runtime cost.
+They are only exposed at compile time.
 
 ### Libraries Exist to Support Common Transformations
 
