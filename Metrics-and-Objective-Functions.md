@@ -13,8 +13,8 @@ Zero is the perfect score.
 A single expression may yield multiple metrics such as memory pressure or cpu pressure.
 
 ```
-cpu( e ) = (2,34,(5,67))
-memory( e ) = (8,(9,1011))
+cpu( e ) = (2 34 (5 67))
+memory( e ) = (8 (9 1011))
 ```
 
 ### Objectives are Goals to be Minimized
