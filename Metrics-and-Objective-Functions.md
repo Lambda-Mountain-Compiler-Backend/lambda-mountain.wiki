@@ -27,7 +27,7 @@ Goal: min( 0.8 * cpu(program) + 0.2 * memory(program) )
 
 ### Selecting a Representation from a Class
 
-Sometimes candidate representation is straightforward.
+Sometimes selecting a candidate representation is straightforward.
 Sometimes it can be not so simple.
 Constraint Solvers may be involved in the future.
 
