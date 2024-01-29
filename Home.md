@@ -9,6 +9,7 @@ Lambda Mountain is closely aligned with Simply Typed Lambda Calculus, if not syn
 More sophisticated type systems may be made available as plugins as long as they are compatible with the [PunC Inference Rules](https://github.com/andrew-johnson-4/PunCalculus#types).
 
 ### [Getting Started](https://github.com/andrew-johnson-4/-/wiki/Getting-Started)
+* [Requirements](https://github.com/andrew-johnson-4/-/wiki/Getting-Started#requirements)
 * [Installation](https://github.com/andrew-johnson-4/-/wiki/Getting-Started#installation)
 * [Hello World](https://github.com/andrew-johnson-4/-/wiki/Getting-Started#hello-world)
 
