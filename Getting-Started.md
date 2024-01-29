@@ -1,3 +1,7 @@
+# Requirements
+
+The compiler depends on x86-64 Linux system calls: `sys_open`, `sys_clone`, `sys_read`, `sys_write`, `sys_exit`.
+
 # Installation
 
 Download the source.
