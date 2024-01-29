@@ -24,3 +24,19 @@ Objective functions are optimization goals that can be tweaked and weighted.
 ```
 Goal: min( 0.8 * cpu(program) + 0.2 * memory(program) )
 ```
+
+### Selecting a Representation from a Class
+
+Sometimes candidate representation is straightforward.
+Sometimes it can be not so simple.
+Constraint Solvers may be involved in the future.
+
+```
+mov := λ(: src Imm64)(: tgt Register64). asm!( 'mov \s src , \s tgt \n );
+
+mov := λ(: src Imm64/0)(: tgt Register64). asm!( 'xor \s tgt , \s tgt \n );
+```
+
+In this code two forms of `mov` are declared.
+Types define equivalence.
+Metrics define preference.
