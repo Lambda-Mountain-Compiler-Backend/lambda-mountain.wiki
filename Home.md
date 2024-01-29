@@ -58,8 +58,7 @@ More sophisticated type systems may be made available as plugins as long as they
 #### [Metrics and Objective Functions](https://github.com/andrew-johnson-4/-/wiki/Metrics-and-Objective-Functions)
 * [What is a Metric?](https://github.com/andrew-johnson-4/-/wiki/Metrics-and-Objective-Functions#what-is-a-metric)
 * [One Expression, Multiple Metrics](https://github.com/andrew-johnson-4/-/wiki/Metrics-and-Objective-Functions#one-expression-multiple-metrics)
-* Defining an Objective
-* Calculating a Metric
+* [Objectives are Goals to be Minimized](https://github.com/andrew-johnson-4/-/wiki/Metrics-and-Objective-Functions#objectives-are-goals-to-be-minimized)
 * Selecting a Representation from a Class
 #### [Optimizations](https://github.com/andrew-johnson-4/-/wiki/Optimizations)
 * [Unused Value Elimination](https://github.com/andrew-johnson-4/-/wiki/Optimizations#unused-value-elimination)
