@@ -22,7 +22,9 @@ main := (
 Compile `hello_world` from a shell
 
 ```λ☶
-lambda_mountain -o hello_world hello_world.lm
+lm -o hello_world.s hello_world.lm
+as -o hello_world.o hello_world.s
+ld -o hello_world   hello_world.o
 ```
 
 Run the result
