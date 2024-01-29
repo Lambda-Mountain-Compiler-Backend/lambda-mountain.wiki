@@ -55,7 +55,8 @@ More sophisticated type systems may be made available as plugins as long as they
 * Equivalence Classes
 * Classes of Code Representation
 * Classes of Data Representation
-#### Metrics and Objective Functions
+#### [Metrics and Objective Functions](https://github.com/andrew-johnson-4/-/wiki/Metrics-and-Objective-Functions)
+* [What is a Metric?](https://github.com/andrew-johnson-4/-/wiki/Metrics-and-Objective-Functions#what-is-a-metric)
 * Defining an Objective
 * Calculating a Metric
 * Selecting a Representation from a Class
