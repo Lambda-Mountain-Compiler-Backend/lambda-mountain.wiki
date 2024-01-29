@@ -1,11 +1,12 @@
 # Installation
 
-LM is distributed as a crate. [Rust and Cargo](https://doc.rust-lang.org/cargo/getting-started/installation.html) are required to install the LM package.
-
-After installing Rust, LM can be installed with
+Download the source.
+Compile and install it.
 
 ```sh
-cargo install lambda_mountain
+git clone https://github.com/andrew-johnson-4/-.git
+cd ./-
+sudo make install
 ```
 
 # Hello World
