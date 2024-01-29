@@ -14,5 +14,5 @@ A single expression may yield multiple metrics such as memory pressure or cpu pr
 
 ```
 cpu( e ) = (2,34,(5,67))
-memory( e ) = (8,(90,1011))
+memory( e ) = (8,(9,1011))
 ```
