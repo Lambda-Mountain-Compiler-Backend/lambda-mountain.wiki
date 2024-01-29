@@ -16,3 +16,11 @@ A single expression may yield multiple metrics such as memory pressure or cpu pr
 cpu( e ) = (2,34,(5,67))
 memory( e ) = (8,(9,1011))
 ```
+
+### Objectives are Goals to be Minimized
+
+Objective functions are optimization goals that can be tweaked and weighted.
+
+```
+Goal: min( 0.8 * cpu(program) + 0.2 * memory(program) )
+```
