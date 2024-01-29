@@ -10,7 +10,7 @@ It is also optimized for efficiency, using good data structures and algorithms.
 
 ### Release Schedule
 
-We are currently working towards a stable release of the bootstrap compiler.
+We are currently working towards a stable release of the production compiler.
 
 ### Semantic Versioning
 
