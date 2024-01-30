@@ -51,6 +51,9 @@ More sophisticated type systems may be made available as plugins as long as they
 #### [Types](https://github.com/andrew-johnson-4/-/wiki/Types)
 * [Function Types](https://github.com/andrew-johnson-4/-/wiki/Types#function-types)
 * Data Types
+#### [Namespaces](https://github.com/andrew-johnson-4/-/wiki/Namespaces)
+* Function Punning
+* Type Punning
 #### Rules
 * Equivalence Classes
 * Classes of Code Representation
