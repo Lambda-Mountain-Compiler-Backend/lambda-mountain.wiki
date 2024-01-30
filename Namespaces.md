@@ -15,3 +15,14 @@ This code declares two similar `mov` functions.
 The type system is then responsible for selecting a candidate.
 
 ### Type Punning
+
+Types are permitted to be punned through Structural Typing.
+
+```
+type Point := ( (: x Int) (: y Int) );
+
+type Point := ( (: x Int) (: y Int) (: z Int) );
+```
+
+This example illustrates possibly one of the most difficult and confusing situations to disambiguate.
+This is as bad as it gets.
