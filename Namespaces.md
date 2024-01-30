@@ -3,6 +3,8 @@ Instead, LM emphasizes the concept of "punning" variables and types to disambigu
 
 ### Function Punning
 
+Ad-hoc Polymorphism, implemented with the [PunC](https://github.com/andrew-johnson-4/PunCalculus) inference rules, is responsible for choosing which function to apply.
+
 ```
 mov := λ(: src Imm64)(: tgt Register64). asm!( 'mov \s src , \s tgt \n );
 
