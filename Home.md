@@ -58,6 +58,7 @@ More sophisticated type systems may be made available as plugins as long as they
 * Equivalence Classes
 * Classes of Code Representation
 * Classes of Data Representation
+* Representation Pinning for Foreign-Function Interfaces
 #### [Metrics and Objective Functions](https://github.com/andrew-johnson-4/-/wiki/Metrics-and-Objective-Functions)
 * [What is a Metric?](https://github.com/andrew-johnson-4/-/wiki/Metrics-and-Objective-Functions#what-is-a-metric)
 * [One Expression, Multiple Metrics](https://github.com/andrew-johnson-4/-/wiki/Metrics-and-Objective-Functions#one-expression-multiple-metrics)
