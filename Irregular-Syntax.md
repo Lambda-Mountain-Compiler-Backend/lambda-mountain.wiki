@@ -10,7 +10,7 @@ f := x;
 a := b
 ```
 
-### Sometimes Application is not Application
+### Sometimes Application is Cons construction
 
 Application of bound functions follows the standard syntax.
 
