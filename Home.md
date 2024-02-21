@@ -74,7 +74,7 @@ More sophisticated type systems may be made available as plugins as long as they
 * [Semantic Versioning](https://github.com/andrew-johnson-4/-/wiki/Compiler-Versions-and-Release-Schedule#semantic-versioning)
 #### [Irregular Syntax](https://github.com/andrew-johnson-4/-/wiki/Irregular-Syntax)
 * [Globally Bound Identifiers](https://github.com/andrew-johnson-4/-/wiki/Irregular-Syntax#globally-bound-identifiers)
-* [Function Application](https://github.com/andrew-johnson-4/-/wiki/Irregular-Syntax#sometimes-application-is-not-application)
+* [Function Application](https://github.com/andrew-johnson-4/-/wiki/Irregular-Syntax#sometimes-application-is-cons-construction)
 #### [Internal Compiler Concepts](https://github.com/andrew-johnson-4/-/wiki/Internal-Compiler-Concepts)
 * [eval-soft](https://github.com/andrew-johnson-4/-/wiki/Internal-Compiler-Concepts#eval-soft)
 * [eval-hard](https://github.com/andrew-johnson-4/-/wiki/Internal-Compiler-Concepts#eval-hard)
