@@ -6,7 +6,7 @@ It is represented as an empty parentheses: `()`.
 # Atoms
 Atoms are string literals.
 There is no restriction of what string that they may represent.
-Some examples of atoms are `123`, `xyz`, or `"hello world"`.
+Some examples of atoms are `123`, `xyz`, or `'hello_world`.
 
 # Cons Cells
 A cons cell is a tree/list primitive with a head and a tail.
