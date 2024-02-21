@@ -10,7 +10,7 @@ It is also optimized for efficiency, using good data structures and algorithms.
 
 ### Release Schedule
 
-The release train currently seems to depart roughly every 1-2 months.
+The release train currently seems to depart roughly every 1-2 months for minor releases.
 
 ### Semantic Versioning
 
