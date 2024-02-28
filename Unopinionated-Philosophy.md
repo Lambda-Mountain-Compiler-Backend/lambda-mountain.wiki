@@ -18,3 +18,23 @@ Our process is entirely metrics driven and whenever possible we try to quantify 
 Patterns of code manipulation are only said to be desirable or undesirable when compared against some metric.
 If you disagree with any design decision, please try to quantify it.
 This helps move the discussion forward.
+
+### Principle of Nominal Trust
+
+The type system also tries to be unopinionated to a certain extent.
+The language is strongly rooted in the semantics of System F-sub with a small extension to support ad-hoc specialization.
+However, there are several ways to possibly circumvent the type system.
+
+LM is an assembler, with the programmer defining the instruction set at some level.
+The rest of the toolchain is then built on-top of these low-level building blocks.
+This does mean that at some level **the compiler needs to trust the programmer**.
+This basis of trust is called the "Principle of Nominal Trust" because certain definitions are believed without further verification.
+One design goal would be to minimize the surface area of this trust, however it would be impossible to completely remove this boundary.
+
+```
+type X implies Y;
+```
+
+Whenever you see a type definition like this, it means that a trust boundary is being crossed.
+The compiler does not attempt to verify these implications.
+These ad-hoc implications are the only trusted implications, everything else is built upward from this format.
