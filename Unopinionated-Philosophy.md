@@ -37,4 +37,5 @@ type X implies Y;
 
 Whenever you see a type definition like this, it means that a trust boundary is being crossed.
 The compiler does not attempt to verify these implications.
-These ad-hoc implications are the only trusted implications, everything else is built upward from this format.
+These ad-hoc implications are the only trusted implications. 
+Everything else is built upward from this format.
