@@ -21,6 +21,7 @@ More sophisticated type systems may be made available as plugins as long as they
 #### [Unopinionated Philosophy](https://github.com/andrew-johnson-4/-/wiki/Unopinionated-Philosophy)
 * [Bootstrap Features](https://github.com/andrew-johnson-4/-/wiki/Unopinionated-Philosophy#bootstrap-features-exist-to-enable-the-compiler-functionality)
 * [Library Features](https://github.com/andrew-johnson-4/-/wiki/Unopinionated-Philosophy#libraries-exist-to-support-common-transformations)
+* [Principle of Nominal Trust](https://github.com/andrew-johnson-4/-/wiki/Unopinionated-Philosophy#principle-of-nominal-trust)
 #### [Declaring a Function](https://github.com/andrew-johnson-4/-/wiki/Declaring-a-Function)
 * [Desugared Functions](https://github.com/andrew-johnson-4/-/wiki/Declaring-a-Function#desugared-functions)
 * [Sugared Functions](https://github.com/andrew-johnson-4/-/wiki/Declaring-a-Function#desugared-functions)
