@@ -39,3 +39,9 @@ Whenever you see a type definition like this, it means that a trust boundary is 
 The compiler does not attempt to verify these implications.
 These ad-hoc implications are the only trusted implications. 
 Everything else is built upward from this format.
+
+### Platform Support
+
+Generated object files are 100% configurable.
+If you have the libraries available, then you can use whatever platform you want.
+You could even generate non-traditional objects like ChatGPT prompts or MP3s.
