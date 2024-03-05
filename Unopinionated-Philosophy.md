@@ -40,6 +40,11 @@ The compiler does not attempt to verify these implications.
 These ad-hoc implications are the only trusted implications. 
 Everything else is built upward from this format.
 
+### No Hidden Layers
+
+The compiler should be 100% user defined to the capacity of System F-sub with Specialization.
+There may be some small conveniences added (like hygienic macros), but every transformation should be transparent to the user.
+
 ### Platform Support
 
 Generated object files are 100% configurable.
