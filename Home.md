@@ -2,11 +2,14 @@
 
 # λ☶
 
-λ☶ (pronounced Lambda Mountain) is a compiler backend.
-It is a typed fragment assembler, which means it *could* generate machine code, but right now the only backend targets GNU Assembler.
+λ☶ (pronounced Lambda Mountain) is a compiler backend. It is a typed fragment assembler which means it generates machine object files or GNU Assembly.
 
-Lambda Mountain is closely aligned with Simply Typed Lambda Calculus, if not syntactically identical.
-More sophisticated type systems may be made available as plugins as long as they are compatible with the [PunC Inference Rules](https://github.com/andrew-johnson-4/PunCalculus#types).
+Right now development is focused towards
+* interoperability
+* performance
+* ergonomics
+
+There is also a [Bootstrap Book](https://github.com/andrew-johnson-4/BootstrapBook) that explains the compiler internals in great detail.
 
 ### [Getting Started](https://github.com/andrew-johnson-4/-/wiki/Getting-Started)
 * [Requirements](https://github.com/andrew-johnson-4/-/wiki/Getting-Started#requirements)
