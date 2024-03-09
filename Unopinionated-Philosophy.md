@@ -50,3 +50,10 @@ There may be some small conveniences added (like hygienic macros), but every tra
 Generated object files are 100% configurable.
 If you have the libraries available, then you can use whatever platform you want.
 You could even generate non-traditional objects like ChatGPT prompts or MP3s.
+
+### Standards
+
+A Standard is a set of semantic tests that can be run with `doby validate [folder]`.
+A Standard will simultaneously validate a compiler version and associated platform definitions.
+The standard library is validated by the `standard/lm/v1.0` language standard.
+Language standards should have a major and minor version specified, but no development version (the third number).
