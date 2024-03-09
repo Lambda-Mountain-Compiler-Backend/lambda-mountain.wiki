@@ -57,3 +57,6 @@ A Standard is a set of semantic tests that can be run with `doby validate [folde
 A Standard will simultaneously validate a compiler version and associated platform definitions.
 The standard library is validated by the `standard/lm/v1.0` language standard.
 Language standards should have a major and minor version specified, but no development version (the third number).
+
+LM can be run in `--standard [version]` mode which requires that all features used must be explicitly defined in the standard.
+This is not a 100% guarantee that no platform specific bugs would be present, but it can be a useful lint step in a larger build process.
