@@ -32,13 +32,12 @@ This basis of trust is called the "Principle of Nominal Trust" because certain d
 One design goal would be to minimize the surface area of this trust, however it would be impossible to completely remove this boundary.
 
 ```
-type X implies Y;
+fragment push(: imm Constant+U8). (: (\t 'pushb \s '$ imm \n) Nil);
 ```
 
-Whenever you see a type definition like this, it means that a trust boundary is being crossed.
-The compiler does not attempt to verify these implications.
-These ad-hoc implications are the only trusted implications. 
-Everything else is built upward from this format.
+This is an example of a fragment that has been given nominal trust.
+This fragment defines the unary push operator.
+The type signature defines everything that the compiler knows about this operation.
 
 ### No Hidden Layers
 
