@@ -56,6 +56,7 @@ There is also a [Bootstrap Book](https://github.com/andrew-johnson-4/BootstrapBo
 * [Decrement Integer](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#dec-integer-decrement)
 * [Print S-Expression](https://github.com/andrew-johnson-4/-/wiki/Primitive-Functions#print-s-output-function)
 #### [Fragments](https://github.com/andrew-johnson-4/-/wiki/Fragments)
+* [Declaring a Fragment Type](https://github.com/andrew-johnson-4/-/wiki/Fragments#declaring-a-fragment-type)
 #### [Types](https://github.com/andrew-johnson-4/-/wiki/Types)
 * [Function Types](https://github.com/andrew-johnson-4/-/wiki/Types#function-types)
 * Data Types
