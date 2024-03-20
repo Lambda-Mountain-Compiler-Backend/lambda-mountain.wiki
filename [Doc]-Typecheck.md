@@ -3,7 +3,7 @@
 ### `typecheck-implies`
 
 `typecheck-implies` accepts two types.
-It will return True if the left type implies the right type.
+The function will return True if the left type implies the right type.
 
 ### `typecheck-slot`
 
