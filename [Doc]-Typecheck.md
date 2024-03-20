@@ -1,0 +1,12 @@
+`typecheck.lm` stores typechecking algorithms and utility functions.
+
+### `typecheck-implies`
+
+`typecheck-implies` accepts two types.
+It will return True if the left type implies the right type.
+
+### `typecheck-slot`
+
+`typecheck-slot` accepts a type and a slot tag.
+The function will return the slotted tag case from any plural types if the slot is present.
+If the slotted tag is not present, then the original type is returned unmodified.
