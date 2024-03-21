@@ -12,6 +12,17 @@ type Term (App( Term Term ))
         | (Lambda( LHS Term ));
 ```
 
+### The `Type` Type
+
+Types are nominal identifiers for types.
+
+```
+type Type (Cons( Type Type ))
+        | (Ground( Atom List<Type> ))
+        | (Arrow( Type Type ))
+        | (And( Type Type ));
+```
+
 ### The `TopLevelTerm` Type
 
 Top-level Terms have a larger amount of diversity but is still relatively simple.
