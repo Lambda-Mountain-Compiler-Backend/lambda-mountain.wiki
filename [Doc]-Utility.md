@@ -7,3 +7,8 @@ The `is-variable` function accepts an Atom and returns True if the Atom is a val
 ### `uuid`
 
 The `uuid` function returns a new globally unique identifier.
+
+### `mangle-identifier`
+
+The `mangle-identifier` function accepts a variable identifier and a type.
+It returns a mangled identifier.
