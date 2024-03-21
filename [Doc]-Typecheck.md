@@ -22,4 +22,4 @@ This function should only be called after typechecking has been completed.
 
 ### `typecheck-sizeof`
 
-The `typecheck-sizeof` will return the size of a Term if the Term is Sized.
+The `typecheck-sizeof` will return the size of a Type if the Type is Sized.
