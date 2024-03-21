@@ -19,7 +19,7 @@ Types are nominal identifiers for types.
 ```
 type Type (Cons( Type Type ))
         | (Ground( Atom List<Type> ))
-        | (And( Type Type ));
+        | (And( List<Type> ));
 ```
 
 ### The `TopLevelTerm` Type
