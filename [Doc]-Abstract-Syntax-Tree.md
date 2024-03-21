@@ -32,3 +32,11 @@ type TopLevelTerm (Type( Type List<TypeCase> ))
                 | (GlobalBinding( Atom Term ))
                 | (GlobalExpression( Term ));
 ```
+
+### The `TypeCase` Type
+
+Type-cases define a tagged union of all constructors for a type.
+
+```
+type TypeCase ( (: case-name Atom) , (: case-parameters List<(Atom?,Type)>) );
+```
