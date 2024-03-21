@@ -35,7 +35,7 @@ type TopLevelTerm (Type( Type List<TypeCase> ))
 
 ### The `TypeCase` Type
 
-Type-cases define a tagged union of all constructors for a type.
+Type-cases define constructors for a type.
 
 ```
 type TypeCase ( (: case-name Atom) , (: case-parameters List<(Atom?,Type)>) );
