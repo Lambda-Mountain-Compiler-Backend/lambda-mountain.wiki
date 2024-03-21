@@ -18,8 +18,8 @@ type Term (App( Term Term ))
 Types are nominal identifiers for types.
 
 ```
-type Type (Tuple( List<Type> ))
-        | (Ground( Atom List<Type> ))
+type Type (Ground( Atom List<Type> ))
+        | (Tuple( List<Type> ))
         | (Arrow( Type Type ))
         | (And( List<Type> ));
 ```
