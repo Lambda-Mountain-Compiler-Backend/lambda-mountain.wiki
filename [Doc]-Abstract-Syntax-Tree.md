@@ -9,7 +9,8 @@ There is an exception made for Lambda left-hand-sides to allow for some destruct
 type Term (App( Term Term ))
         | (Literal Atom)
         | (Variable Atom)
-        | (Lambda( LHS Term ));
+        | (Lambda( LHS Term ))
+        | (Ascript( Term Type ));
 ```
 
 ### The `Type` Type
