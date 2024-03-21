@@ -11,3 +11,13 @@ type Term (App( Term Term ))
         | (Variable Atom)
         | (Lambda( LHS Term ));
 ```
+
+### The `TopLevelTerm` Type
+
+Top-level Terms have a larger amount of diversity but is still relatively simple.
+
+```
+type TopLevelTerm (Type( Type List<TypeBody> ))
+                | (GlobalBinding( Atom Term ))
+                | (GlobalExpression( Term ));
+```
