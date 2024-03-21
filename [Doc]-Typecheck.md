@@ -19,3 +19,7 @@ The `typecheck` function accepts a program AST and will infer associated Types f
 
 The `typecheck-lookup` function will return the associated Type for any Term.
 This function should only be called after typechecking has been completed.
+
+### `typecheck-sizeof`
+
+The `typecheck-sizeof` will return the size of a Term if the Term is Sized.
