@@ -4,12 +4,12 @@ Below are some functions and forms that are available within these special evalu
 
 Here is an example fragment that defines a generic `mov` function for sized local variables.
 ```
-mov := λ(: src LocalVariable+Sized<size>)(: dst LocalVariable+Sized<size>). (
+mov := λ(: src LocalVariable+Sized<size>)(: dst LocalVariable+Sized<size>). (: (
    (.program ( for byte-offset in (range 0 size) (
       \t 'movb \s (+ byte-offset (.expression src)) \[ '%rbp \] , \s '%al \n
       \t 'movb \s '%al , \s (+ byte-offset (.expression dst)) \[ '%rbp \] \n      
    )))
-);
+) Nil);
 ```
 
 ### `range`
