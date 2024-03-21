@@ -2,7 +2,7 @@ The `fragment.lm` module defines the shape and limited interpreted context used 
 Fragments have their own type definitions, however fragments also have an associated interpreted context.
 Below are some functions and forms that are available within these special evaluation contexts.
 
-Here is an example fragment that defines a generic `mov` function for sized local variables.
+Here is an example fragment that defines a generic `mov` semantic for sized local variables.
 ```
 mov := λ(: src LocalVariable+Sized<size>)(: dst LocalVariable+Sized<size>). (: (
    (.program ( for byte-offset in (range 0 size) (
