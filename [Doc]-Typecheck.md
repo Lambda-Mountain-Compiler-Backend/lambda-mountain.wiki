@@ -14,3 +14,8 @@ If the slotted tag is not present, then the original type is returned unmodified
 ### `typecheck`
 
 The `typecheck` function accepts a program AST and will infer associated Types for each Term in the program.
+
+### `typecheck-lookup`
+
+The `typecheck-lookup` function will return the associated Type for any Term.
+This function should only be called after typechecking has been completed.
