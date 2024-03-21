@@ -12,6 +12,14 @@ mov := λ(: src LocalVariable+Sized<size>)(: dst LocalVariable+Sized<size>). (: 
 ) Nil);
 ```
 
+### `evaluate-fragment`
+
+The `evaluate-fragment` function searches for and applies a fragment from the provided context.
+It expects as input
+1) A context
+2) A fragment name
+3) A list of input fragments
+
 ### `range`
 
 The range function takes a low and high index integer and returns a List of Integers within that range.
