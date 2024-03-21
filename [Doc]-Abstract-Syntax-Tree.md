@@ -40,15 +40,7 @@ type LHS (Deconstructor( Atom List<LHS> ))
 Top-level Terms have a larger amount of diversity but is still relatively simple.
 
 ```
-type TopLevelTerm (Type( Type List<TypeCase> ))
+type TopLevelTerm (Type( Type List<(Atom,List<(Atom?,Type)>)> ))
                 | (GlobalBinding( Atom Term ))
                 | (GlobalExpression( Term ));
-```
-
-### The `TypeCase` Type
-
-Type-cases define constructors for a type.
-
-```
-type TypeCase ( (: case-name Atom) , (: case-parameters List<(Atom?,Type)>) );
 ```
