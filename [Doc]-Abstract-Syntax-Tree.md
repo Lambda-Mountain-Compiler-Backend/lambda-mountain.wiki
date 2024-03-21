@@ -28,7 +28,7 @@ type Type (Cons( Type Type ))
 Top-level Terms have a larger amount of diversity but is still relatively simple.
 
 ```
-type TopLevelTerm (Type( Type List<TypeBody> ))
+type TopLevelTerm (Type( Type List<TypeCase> ))
                 | (GlobalBinding( Atom Term ))
                 | (GlobalExpression( Term ));
 ```
