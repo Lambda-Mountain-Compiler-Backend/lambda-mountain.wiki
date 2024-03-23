@@ -23,3 +23,7 @@ This function should only be called after typechecking has been completed.
 ### `typecheck-sizeof`
 
 The `typecheck-sizeof` will return the size of a Type if the Type is Sized.
+
+### `typecheck-is-cyclical`
+
+The `typecheck-is-cyclical` function returns True if a Type contains itself in its definition body.
