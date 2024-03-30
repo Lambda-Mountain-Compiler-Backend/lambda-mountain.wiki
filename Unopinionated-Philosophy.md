@@ -59,3 +59,12 @@ Language standards should have a major and minor version specified, but no devel
 
 LM can be run in `--standard [version]` mode which requires that all features used must be explicitly defined in the standard.
 This is not a 100% guarantee that no platform specific bugs would be present, but it can be a useful lint step in a larger build process.
+
+### Security
+
+LM is fundamentally an assembler.
+We strongly encourage static analysis to make sure that you get what you want from your program.
+Beyond static analysis, LM aims to provide intuitive abstractions that transparently generate the program code that you are looking for.
+The LM project itself however will only accept security vulnerabilities when "the generated code is surprising."
+This could be in the nature of overly complex abstractions, strange interactions, or plain old bugs.
+We welcome all security related communications publicly or privately at your discretion.
