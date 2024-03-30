@@ -16,10 +16,6 @@ There is also a [Bootstrap Book](https://github.com/andrew-johnson-4/BootstrapBo
 * [Installation](https://github.com/andrew-johnson-4/-/wiki/Getting-Started#installation)
 * [Hello World](https://github.com/andrew-johnson-4/-/wiki/Getting-Started#hello-world)
 
-### [Programming a Command Line Utility `grep`](https://github.com/andrew-johnson-4/-/wiki/Programming-a-Command-Line-Utility-(grep))
-* [Accepting Arguments from the Command Line](https://github.com/andrew-johnson-4/-/wiki/Programming-a-Command-Line-Utility-(grep)#accepting-arguments-from-the-command-line)
-* Using a C Library to Interact with Files
-
 ### Core Concepts
 #### [Unopinionated Philosophy](https://github.com/andrew-johnson-4/-/wiki/Unopinionated-Philosophy)
 * [Bootstrap Features](https://github.com/andrew-johnson-4/-/wiki/Unopinionated-Philosophy#bootstrap-features-exist-to-enable-the-compiler-functionality)
