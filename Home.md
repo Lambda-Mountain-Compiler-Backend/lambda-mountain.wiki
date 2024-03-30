@@ -24,6 +24,7 @@ There is also a [Bootstrap Book](https://github.com/andrew-johnson-4/BootstrapBo
 * [Principle of Nominal Trust](https://github.com/andrew-johnson-4/-/wiki/Unopinionated-Philosophy#principle-of-nominal-trust)
 * [Platform Support](https://github.com/andrew-johnson-4/-/wiki/Unopinionated-Philosophy#platform-support)
 * [Language Standards](https://github.com/andrew-johnson-4/-/wiki/Unopinionated-Philosophy#standards)
+* [Security](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#security)
 #### [Declaring a Function](https://github.com/andrew-johnson-4/-/wiki/Declaring-a-Function)
 * [Desugared Functions](https://github.com/andrew-johnson-4/-/wiki/Declaring-a-Function#desugared-functions)
 * [Sugared Functions](https://github.com/andrew-johnson-4/-/wiki/Declaring-a-Function#desugared-functions)
