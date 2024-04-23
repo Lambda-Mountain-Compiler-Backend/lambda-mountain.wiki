@@ -8,8 +8,8 @@ Download the source.
 Compile and install it.
 
 ```sh
-git clone https://github.com/andrew-johnson-4/-.git
-cd ./-
+git clone https://github.com/andrew-johnson-4/lambda-mountain.git
+cd lambda-mountain
 sudo make install
 ```
 
