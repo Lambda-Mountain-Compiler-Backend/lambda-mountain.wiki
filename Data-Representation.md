@@ -3,7 +3,7 @@ LM provides typesafe utilities to specify when a specific data representation is
 
 ### Storage Schemes
 
-Currently supported storage schemes are Constant, Register, StackVariable, LocalVariable, and GlobalVariable.
+Currently supported storage schemes are `Constant`, `Register`, `StackVariable`, `LocalVariable`, and `GlobalVariable`.
 Constants are known at compile time and don't require runtime storage until they need to be constructed.
 Registers are either 8 bit, 16 bit, 32 bit, or 64 bit registers.
 Stack Variables are memory locations referenced relative to the stack pointer.
