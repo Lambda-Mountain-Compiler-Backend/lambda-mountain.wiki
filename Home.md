@@ -84,6 +84,8 @@ There is also a [Bootstrap Book](https://github.com/andrew-johnson-4/BootstrapBo
 #### [Internal Compiler Concepts](https://github.com/andrew-johnson-4/-/wiki/Internal-Compiler-Concepts)
 * [eval-soft](https://github.com/andrew-johnson-4/-/wiki/Internal-Compiler-Concepts#eval-soft)
 * [eval-hard](https://github.com/andrew-johnson-4/-/wiki/Internal-Compiler-Concepts#eval-hard)
+#### [Data Representation](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Data-Representation)
+* [Storage Schemes](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Data-Representation#storage-schemes)
 #### [Scope of Project](https://github.com/andrew-johnson-4/-/wiki/Scope-of-Project)
 * [Role in Larger Build Processes](https://github.com/andrew-johnson-4/-/wiki/Scope-of-Project#role-in-larger-build-processes)
 
