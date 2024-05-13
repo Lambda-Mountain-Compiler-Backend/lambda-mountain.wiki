@@ -1,4 +1,5 @@
 The compiler is built primarily around two functions: `eval-soft` and `eval-hard`.
+Other functions such as `mutate-ast` can be derived from the `eval` family functions.
 
 ### eval-soft
 
