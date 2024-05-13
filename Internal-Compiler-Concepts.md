@@ -17,4 +17,4 @@ The evaluation is eager.
 
 Current features built on top of this include:
 * the hygienic macro system
-* parametric polymorphism system
+* the parametric polymorphism system
