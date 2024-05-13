@@ -16,5 +16,5 @@ The evaluation is eager.
 `mutate-ast` is a function that exposes primitive transformations of the AST.
 
 Current features built on top of this include:
-* the hygienic macro system
-* the parametric polymorphism system
+* hygienic macros
+* parametric polymorphism
