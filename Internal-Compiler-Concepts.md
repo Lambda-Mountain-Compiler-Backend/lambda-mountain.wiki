@@ -10,3 +10,11 @@ The order of evaluation should be inconsequential.
 
 `eval-hard` evaluates an expression with no restrictions.
 The evaluation is eager.
+
+### mutate-ast
+
+`mutate-ast` is a function that exposes primitive transformations of the AST.
+
+Current features built on top of this include:
+* the hygienic macro system
+* parametric polymorphism system
