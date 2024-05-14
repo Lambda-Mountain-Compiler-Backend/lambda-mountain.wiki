@@ -27,3 +27,11 @@ The `typecheck-sizeof` will return the size of a Type if the Type is Sized.
 ### `typecheck-is-cyclical`
 
 The `typecheck-is-cyclical` function returns True if a Type contains itself in its definition body.
+
+### `with-representation`
+
+The `with-representation` convenience function guesses an appropriate representation for a type and returns the new compound type.
+
+### `without-representation`
+
+The `without-representation` convenience function removes representation specifiers from a type.
