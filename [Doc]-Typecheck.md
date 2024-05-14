@@ -35,3 +35,16 @@ The `with-representation` convenience function guesses an appropriate representa
 ### `without-representation`
 
 The `without-representation` convenience function removes representation specifiers from a type.
+
+### `with-size`
+
+The `with-size` convenience function infers sizes for a type and returns the new compound type.
+
+### `without-size`
+
+The `without-size` convenience function removes size information from a type.
+
+### `with-normal`
+
+The `with-normal` convenience function removes representation and size from a type.
+The result is a type that nominally represents the most granular equivalence class available in the compiler.
