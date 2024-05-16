@@ -12,5 +12,5 @@ Set operations are used to manipulate objects and their classes. Some common ope
 
 Some common type classes include:
 
-* representation
-* size
+* `representation`
+* `size`
