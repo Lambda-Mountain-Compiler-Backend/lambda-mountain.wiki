@@ -7,3 +7,10 @@ Set operations are used to manipulate objects and their classes. Some common ope
 * `with-<class>` add information
 * `without-<class>` remove information
 * `with-only-<class>` normalize information
+
+# Type Classes
+
+Some common type classes include:
+
+* representation
+* size
