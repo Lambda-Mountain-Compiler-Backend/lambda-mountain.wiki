@@ -15,3 +15,7 @@ Some common type classes include:
 * `representation`
 * `size`
 * `normal`
+
+# Classes of Code Representation
+
+# Classes of Data Representation
