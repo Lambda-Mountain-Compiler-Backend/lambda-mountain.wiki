@@ -14,3 +14,4 @@ Some common type classes include:
 
 * `representation`
 * `size`
+* `normal`
