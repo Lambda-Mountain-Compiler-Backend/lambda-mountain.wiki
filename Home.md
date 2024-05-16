@@ -60,8 +60,9 @@ There is also a [Bootstrap Book](https://github.com/andrew-johnson-4/BootstrapBo
 #### [Namespaces](https://github.com/andrew-johnson-4/-/wiki/Namespaces)
 * [Function Punning](https://github.com/andrew-johnson-4/-/wiki/Namespaces#function-punning)
 * [Type Punning](https://github.com/andrew-johnson-4/-/wiki/Namespaces#type-punning)
-#### Rules
-* Equivalence Classes
+#### [Equivalence Classes](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Equivalence-Classes)
+* [Operations on Classes](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Equivalence-Classes#operations-on-classes)
+* [Classes of Types](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Equivalence-Classes#operations-on-classes)
 * Classes of Code Representation
 * Classes of Data Representation
 * Representation Pinning for Foreign-Function Interfaces
