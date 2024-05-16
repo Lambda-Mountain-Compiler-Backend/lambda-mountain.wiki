@@ -63,8 +63,8 @@ There is also a [Bootstrap Book](https://github.com/andrew-johnson-4/BootstrapBo
 #### [Equivalence Classes](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Equivalence-Classes)
 * [Operations on Classes](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Equivalence-Classes#operations-on-classes)
 * [Classes of Types](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Equivalence-Classes#operations-on-classes)
-* Classes of Code Representation
-* Classes of Data Representation
+* [Classes of Code Representation](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Equivalence-Classes#classes-of-code-representation)
+* [Classes of Data Representation](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Equivalence-Classes#classes-of-data-representation)
 * Representation Pinning for Foreign-Function Interfaces
 #### [Metrics and Objective Functions](https://github.com/andrew-johnson-4/-/wiki/Metrics-and-Objective-Functions)
 * [What is a Metric?](https://github.com/andrew-johnson-4/-/wiki/Metrics-and-Objective-Functions#what-is-a-metric)
