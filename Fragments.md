@@ -8,6 +8,8 @@ This interplay between dynamic and static objects creates the fundamental compil
 
 ### Declaring a Fragment Type
 
+Fragments are declared, if at all, just like normal data structures.
+
 ```
 fragment type Reg8  AL  | BL  | CL  | DL  | SIL | DIL | BPL | SPL | R8B | R9B | R10B | R11B | R12B | R13B | R14B | R15B; size Reg8 1;
 fragment type Reg16 AX  | BX  | CX  | DX  | SI  | DI  | BP  | SP  | R8W | R9W | R10W | R11W | R12W | R13W | R14W | R15W; size Reg16 2;
