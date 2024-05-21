@@ -4,9 +4,11 @@ Equivalence Classes are an important concept used throughout the compiler.
 
 Set operations are used to manipulate objects and their classes. Some common operations include:
 
-* `with-<class>` add information
 * `without-<class>` remove information
-* `with-only-<class>` normalize information
+* `with-<class>` add information (strong)
+* `guess-<class>` add information (weak)
+* `with-only-<class>` add & normalize information (strong)
+* `guess-only-<class>` add & normalize information (weak)
 
 # Type Classes
 
