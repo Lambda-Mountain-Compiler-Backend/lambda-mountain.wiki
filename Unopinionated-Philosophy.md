@@ -22,7 +22,7 @@ This helps move the discussion forward.
 ### Principle of Nominal Trust
 
 The type system also tries to be unopinionated to a certain extent.
-The language is strongly rooted in the semantics of System F-sub with a small extension to support ad-hoc specialization.
+The language is strongly rooted in the semantics of System F<: with a small extension to support ad-hoc specialization.
 However, there are several ways to possibly circumvent the type system.
 
 LM is an assembler, with the programmer defining the instruction set at some level.
