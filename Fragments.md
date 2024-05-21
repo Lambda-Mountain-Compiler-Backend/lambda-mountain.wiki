@@ -9,5 +9,8 @@ This interplay between dynamic and static objects creates the fundamental compil
 ### Declaring a Fragment Type
 
 ```
-fragment type LocalVariable (offset-from-base-pointer U64);
+fragment type Reg8 ...;
+fragment type Reg16 ...;
+fragment type Reg32 ...;
+fragment type Reg64 ...;
 ```
