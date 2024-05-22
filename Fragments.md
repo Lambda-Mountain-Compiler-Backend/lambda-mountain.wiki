@@ -6,6 +6,14 @@ Dynamic pattern matching is then used by the rest of the compiler to manipulate 
 Functions that manipulate Fragments are also be exposed to the programmer within the rendering context.
 This interplay between dynamic and static objects creates the fundamental compilation unit throughout the entire compilation process.
 
+### What is a Fragment Type?
+
+Fragments can have Types.
+Each individual Fragment can have a Type.
+Each key on each Fragment can have a Type.
+Each S-Expression can have a Type, including potentially any smaller S-Expression.
+There are potentially many Types for each Fragment.
+
 ### Declaring a Fragment Type
 
 Fragments are declared, if at all, just like normal data structures.
@@ -16,3 +24,4 @@ fragment type Reg16 AX  | BX  | CX  | DX  | SI  | DI  | BP  | SP  | R8W | R9W | 
 fragment type Reg32 EAX | EBX | ECX | EDX | ESI | EDI | EBP | ESP | R8D | R9D | R10D | R11D | R12D | R13D | R14D | R15D; size Reg32 4;
 fragment type Reg64 RAX | RBX | RCX | RDX | RSI | RDI | RBP | RSP | R8  | R9  | R10  | R11  | R12  | R13  | R14  | R15;  size Reg64 8;
 ```
+
