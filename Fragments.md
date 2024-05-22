@@ -14,6 +14,9 @@ Each key on each Fragment can have a Type.
 Each S-Expression can have a Type, including potentially any smaller S-Expression.
 There are potentially many Types for each Fragment.
 
+Fragment Types form a basis for modelling and shaping output objects.
+This part isn't really clear how best to use it, but the underlying model seems stable.
+
 ### Declaring a Fragment Type
 
 Fragments are declared, if at all, just like normal data structures.
