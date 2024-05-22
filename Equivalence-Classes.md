@@ -18,6 +18,15 @@ Some common type classes include:
 * `size`
 * `normal`
 
+# Type Slots
+
+Type Slots are similar to classes but are much more specific.
+A Slot is a single Ground Type possibly with some parameters but nothing else.
+
+* `with-slot` add information
+* `with-only-slot` narrow information
+* `without-slot` remove information
+
 # Classes of Code Representation
 
 # Classes of Data Representation
