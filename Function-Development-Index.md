@@ -233,72 +233,138 @@ STRICT/typecheck.lm:typecheck-typeof-lhs := λ(: lhs AST). (: (tail(
 STRICT/typecheck.lm:typecheck := λ. (: (tail(
 
 STRICT/typecheck.lm:typecheck-infer-type-definition := λ(: base-type Type)(: body AST). (: (tail(
+
 STRICT/typecheck.lm:typecheck-infer-type-constructor := λ(: base-type Type)(: body AST). (: (tail(
+
 STRICT/typecheck.lm:typecheck-annotate-head-accessor := λ(: base-type Type). (: (tail(
+
 STRICT/typecheck.lm:typecheck-annotate-accessors := λ(: base-type Type)(: args-type Type). (: (tail(
+
 STRICT/typecheck.lm:typecheck-infer-type-compound := λ(: compound AST). (: (tail(
+
 STRICT/typecheck.lm:typecheck-infer-global-context := λ(: td AST). (: (tail(
+
 STRICT/typecheck.lm:typecheck-assert-complete := λ(: term AST). (: (
+
 STRICT/typecheck.lm:typecheck-assert-one := λ(: term AST). (: (
+
 STRICT/typecheck.lm:typecheck-lookup := λ(: term AST). (: (tail(
+
 STRICT/typecheck.lm:exit-error := λ(: msg String)(: t AST). (: (tail(
+
 STRICT/typecheck.lm:without-tag := λ(: tt Type). (: (tail(
+
 STRICT/typecheck.lm:normalize := λ(: tt Type). (: (tail(
+
 STRICT/typecheck.lm:nonnormal := λ(: tt Type). (: (tail(
-STRICT/typecheck.lm:typecheck-do-not-size := 99999_u64;
+
+
 STRICT/typecheck.lm:typecheck-is-sized := λ(: tt Type). (: (tail(
+
 STRICT/typecheck.lm:typecheck-annotate-size-inner := λ(: tt Type). (: (tail(
+
 STRICT/typecheck.lm:typecheck-annotate-size-recurse := λ(: tt Type). (: (tail(
+
 STRICT/typecheck.lm:with-size := λ(: tt Type). (: (
+
 STRICT/typecheck.lm:typecheck-annotate-size := λ(: tt Type). (: (tail(
-STRICT/typecheck.lm:typecheck-s-type-list := (: STEOF STypeList);
+
 STRICT/typecheck.lm:typecheck-ascript := λ(: t S)(: tt Type). (: (
+
 STRICT/typecheck.lm:typecheck-lookup := λ(: term S). (: (tail(
+
 STRICT/typecheck.lm:typecheck-ascript := λ(: t AST)(: tt Type). (: (
+
 STRICT/typecheck.lm:typecheck-infer-expr := λ(: tctx TContext)(: term AST)(: used Used). (: (tail(
+
 STRICT/typecheck.lm:typecheck-slot := λ(: tt Type)(: slot String). (: (tail(
+
 STRICT/typecheck.lm:typecheck-slot-inner := λ(: tt Type)(: slot String). (: (tail(
+
 STRICT/typecheck.lm:typecheck-typeof-tag := λ(: tag String). (: (tail(
+
 STRICT/typecheck.lm:typecheck-classof-tag := λ(: tag String). (: (tail(
+
 STRICT/typecheck.lm:as-local-variable := λ(: tt Type). (: (tail(
+
 STRICT/typecheck.lm:as-constant := λ(: tt Type). (: (tail(
+
 STRICT/typecheck.lm:as-return := λ(: tt Type). (: (tail(
+
 STRICT/typecheck.lm:is-arrow := λ(: tt Type). (: (tail(
+
 STRICT/typecheck.lm:typecheck-apply-plural := λ(: sloc AST)(: many Type)(: pt Type). (: (tail(
+
 STRICT/typecheck.lm:typecheck-apply-hard := λ(: sloc AST)(: ft Type)(: pt Type). (: (tail(
+
 STRICT/typecheck.lm:typecheck-unify-ctx := λ(: ctx TContext)(: tt Type). (: (tail(
+
 STRICT/typecheck.lm:tcontext-accept := λ. (: (tail(
+
 STRICT/typecheck.lm:typecheck-unify-args := λ(: fpt Type)(: pt Type). (: (tail(
+
 STRICT/typecheck.lm:typecheck-unify-generous := λ(: fpt Type)(: pt Type). (: (tail(
+
 STRICT/typecheck.lm:tarrow := λ(: lt Type)(: rt Type). (: (tail(
+
 STRICT/typecheck.lm:tcons := λ(: lt Type)(: rt Type). (: (tail(
+
 STRICT/typecheck.lm:right-if-not-left := λ(: lt Type)(: rt Type). (: (tail(
+
 STRICT/typecheck.lm:tand := λ(: lt Type)(: rt Type). (: (tail(
+
 STRICT/typecheck.lm:tarray := λ(: lt Type)(: rt Type). (: (tail(
+
 STRICT/typecheck.lm:tlabel := λ. (: (tail(
+
 STRICT/typecheck.lm:without-representation := λ(: tt Type). (: (tail(
+
 STRICT/typecheck.lm:with-only-representation := λ(: tt Type). (: (tail(
+
 STRICT/typecheck.lm:with-representation := λ(: tt Type). (: (tail(
+
 STRICT/typecheck.lm:guess-only-representation := λ(: tt Type). (: (tail(
+
 STRICT/typecheck.lm:typecheck-infer-ctx := λ(: tctx TContext)(: lhs AST). (: (tail(
+
 STRICT/typecheck.lm:typecheck-typeof-var := λ(: sloc AST)(: tctx TContext)(: vname String). (: (tail(
+
 STRICT/typecheck.lm:typecheck-domain := λ(: tt Type). (: (tail(
+
 STRICT/typecheck.lm:typecheck-range := λ(: tt Type). (: (tail(
+
 STRICT/typecheck.lm:is-fragment-type := λ(: tt Type). (: (tail(
+
 STRICT/utility.lm:list-tail-order-to-head-order := λ(: s S). (: (tail(
+
 STRICT/utility.lm:is-variable := λ(: s String). (: (tail(
+
 STRICT/utility.lm:is-suffix := λ(: base String)(: sfx String). (: (tail(
+
 STRICT/utility.lm:remove-suffix := λ(: base String)(: sfx String). (: (tail(
+
 STRICT/utility.lm:to-string := λ(: i U64). (: (tail(
+
 STRICT/utility.lm:to-string := λ(: i I64). (: (tail(
+
 STRICT/utility.lm:uuid := λ . (: (tail(
+
 STRICT/utility.lm:dump-i := λ(: i U64). (: (tail(
+
 STRICT/utility.lm:to-i64 := λ(: s String). (: (tail(
+
 STRICT/utility.lm:to-u64 := λ(: s String). (: (tail(
+
 STRICT/utility.lm:max := λ(: l U64)(: r U64). (: (tail(
+
 STRICT/utility.lm:mangle-identifier := λ(: kt Type). (: (tail(
+
 STRICT/utility.lm:mangle-identifier := λ(: k String). (: (tail(
+
 STRICT/utility.lm:mangle-identifier := λ(: k String)(: kt Type). (: (tail(
+
 STRICT/utility.lm:escape-string := λ(: s String). (: (tail(
+
 STRICT/utility.lm:escape-string := λ(: s S). (: (tail(
+
 STRICT/utility.lm:escape-literal := λ(: s String). (: (tail(
