@@ -10,9 +10,8 @@ This interplay between dynamic and static objects creates the fundamental compil
 
 Fragments can have several associate Types.
 Each individual Fragment should have a direct Type.
-Each key on each Fragment can have a Type.
-Each S-Expression can have a Type, including potentially any smaller S-Expression.
-There are potentially many Types for each Fragment.
+Each key on each Fragment may have a Type.
+Each S-Expression may have a Type, including potentially any smaller S-Expression.
 
 Fragment Types form a basis for modelling and shaping output objects.
 This part isn't really clearly formed yet in practice, but in theory it should work OK.
