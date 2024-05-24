@@ -2,6 +2,8 @@ Joint Development works on a Library Card system.
 If you want to make changes to an existing common function then you need to check it out from the library.
 This way Functions can only have a single developer at any given time.
 
+Currently there are almost 250 functions, ideally there would be less than 200, maybe only 100.
+
 ### Function Development Index
 
 STRICT/assemble.lm:compile := λ(). (: (tail(
