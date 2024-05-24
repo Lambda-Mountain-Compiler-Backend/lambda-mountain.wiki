@@ -5,15 +5,23 @@ This way Functions can only have a single developer at any given time.
 ### Function Development Index
 
 STRICT/assemble.lm:compile := λ(). (: (tail(
+
 STRICT/assemble.lm:compile-program-ordered := λ(: global-ctx CCContext)(: program AST). (: (
+
 STRICT/assemble.lm:compile-type := λ(: ctx CCContext)(: lhs AST)(: rhs AST). (: (tail(
+
 STRICT/assemble.lm:compile-type-case := λ(: ctx CCContext)(: base-type Type)(: rhs AST)(: case-number U64). (: (tail(
+
 STRICT/assemble.lm:compile-define-head-accessor := λ(: ctx CCContext)(: base-type Type). (: (tail(
+
 STRICT/assemble.lm:compile-define-field-accessors := λ(: ctx CCContext)(: base-type Type)(: field-types Type)(: case-number U64). (: (tail(
+
 STRICT/assemble.lm:compile-define-tag-constructor := λ(: ctx CCContext)(: tag String)(: arg-types Type)(: base-type Type)(: rtype Type)(: case-number U64). (: (tail(
+
 STRICT/assemble.lm:compile-finish := λ. (: (tail(
+
 STRICT/assemble.lm:compile-write := λ. (: (tail(
-STRICT/ast.lm:ast-tokenized-program := (: SNil S);
+
 STRICT/ast.lm:ast-parsed-program := (: ASTEOF AST);
 STRICT/ast.lm:to-s := λ(: term AST). (: (tail(
 STRICT/ast.lm:print := λ(: t Context). (: (tail(
