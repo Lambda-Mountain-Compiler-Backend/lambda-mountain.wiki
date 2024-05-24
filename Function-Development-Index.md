@@ -20,29 +20,29 @@ compile-define-field-accessors := λ(: ctx CCContext)(: base-type Type)(: field-
 
 compile-define-tag-constructor := λ(: ctx CCContext)(: tag String)(: arg-types Type)(: base-type Type)(: rtype Type)(: case-number U64)
 
-STRICT/assemble.lm:compile-finish := λ. (: (tail(
+compile-finish := λ
 
-STRICT/assemble.lm:compile-write := λ. (: (tail(
+compile-write := λ
 
-STRICT/ast.lm:to-s := λ(: term AST). (: (tail(
+to-s := λ(: term AST)
 
-STRICT/ast.lm:print := λ(: t Context). (: (tail(
+print := λ(: t Context)
 
-STRICT/ast.lm:print := λ(: t TContext). (: (tail(
+print := λ(: t TContext)
 
-STRICT/ast.lm:print := λ(: t AST). (: (tail(
+print := λ(: t AST)
 
-STRICT/ast.lm:serialize-ast := λ(: t AST). (: (tail(
+serialize-ast := λ(: t AST)
 
-STRICT/ast.lm:s-abs := λ(: lhs S[])(: rhs S[]). (: (
+s-abs := λ(: lhs S[])(: rhs S[])
 
-STRICT/ast.lm:s-app := λ(: lhs S[])(: rhs S[]). (: (
+s-app := λ(: lhs S[])(: rhs S[])
 
-STRICT/ast.lm:s-var := λ(: s String). (: (
+s-var := λ(: s String)
 
-STRICT/ast.lm:s-lit := λ(: s String). (: (
+s-lit := λ(: s String)
 
-STRICT/cli.lm:main := λ(: argc U64)(: argv String[]). (: (tail(
+main := λ(: argc U64)(: argv String[])
 
 STRICT/codegen.lm:compile-global := λ(: ctx CCContext)(: k String)(: term AST). (: (tail(
 
