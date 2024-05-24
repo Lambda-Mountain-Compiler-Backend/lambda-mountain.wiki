@@ -22,16 +22,24 @@ STRICT/assemble.lm:compile-finish := λ. (: (tail(
 
 STRICT/assemble.lm:compile-write := λ. (: (tail(
 
-STRICT/ast.lm:ast-parsed-program := (: ASTEOF AST);
 STRICT/ast.lm:to-s := λ(: term AST). (: (tail(
+
 STRICT/ast.lm:print := λ(: t Context). (: (tail(
+
 STRICT/ast.lm:print := λ(: t TContext). (: (tail(
+
 STRICT/ast.lm:print := λ(: t AST). (: (tail(
+
 STRICT/ast.lm:serialize-ast := λ(: t AST). (: (tail(
+
 STRICT/ast.lm:s-abs := λ(: lhs S[])(: rhs S[]). (: (
+
 STRICT/ast.lm:s-app := λ(: lhs S[])(: rhs S[]). (: (
+
 STRICT/ast.lm:s-var := λ(: s String). (: (
+
 STRICT/ast.lm:s-lit := λ(: s String). (: (
+
 STRICT/cli.lm:main := λ(: argc U64)(: argv String[]). (: (tail(
 STRICT/codegen.lm:compile-global := λ(: ctx CCContext)(: k String)(: term AST). (: (tail(
 STRICT/codegen.lm:compile-global := λ(: ctx CCContext)(: term AST). (: (tail(
