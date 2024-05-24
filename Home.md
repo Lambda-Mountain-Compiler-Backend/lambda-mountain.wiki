@@ -9,8 +9,6 @@ Right now development is focused towards
 * performance
 * ergonomics
 
-There is also a [Bootstrap Book](https://github.com/andrew-johnson-4/BootstrapBook) that explains the compiler internals in great detail.
-
 ### [Getting Started](https://github.com/andrew-johnson-4/-/wiki/Getting-Started)
 * [Requirements](https://github.com/andrew-johnson-4/-/wiki/Getting-Started#requirements)
 * [Installation](https://github.com/andrew-johnson-4/-/wiki/Getting-Started#installation)
