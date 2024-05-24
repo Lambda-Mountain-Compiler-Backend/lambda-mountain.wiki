@@ -1,4 +1,4 @@
-The compiler chooses from among equivalent candidate functions and data to minimize the final objective metric.
+When appropriate, the compiler may choose from among equivalent candidate functions and data to minimize a final objective metric.
 
 ### What is a Metric?
 
