@@ -1,6 +1,6 @@
 # Requirements
 
-The compiler depends on x86-64 Linux system calls: `sys_open`, `sys_close`, `sys_read`, `sys_write`, `sys_exit`, `sys_brk`.
+The compiler currently depends on x86-64 Linux system calls: `sys_open`, `sys_close`, `sys_read`, `sys_write`, `sys_exit`, `sys_brk`.
 
 # Installation
 
