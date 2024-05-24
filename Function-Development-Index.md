@@ -6,19 +6,19 @@ Currently there are almost 250 functions, ideally there would be less than 200, 
 
 ### Function Development Index
 
-STRICT/assemble.lm:compile := λ(). (: (tail(
+compile := λ()
 
-STRICT/assemble.lm:compile-program-ordered := λ(: global-ctx CCContext)(: program AST). (: (
+compile-program-ordered := λ(: global-ctx CCContext)(: program AST)
 
-STRICT/assemble.lm:compile-type := λ(: ctx CCContext)(: lhs AST)(: rhs AST). (: (tail(
+compile-type := λ(: ctx CCContext)(: lhs AST)(: rhs AST)
 
-STRICT/assemble.lm:compile-type-case := λ(: ctx CCContext)(: base-type Type)(: rhs AST)(: case-number U64). (: (tail(
+compile-type-case := λ(: ctx CCContext)(: base-type Type)(: rhs AST)(: case-number U64)
 
-STRICT/assemble.lm:compile-define-head-accessor := λ(: ctx CCContext)(: base-type Type). (: (tail(
+compile-define-head-accessor := λ(: ctx CCContext)(: base-type Type)
 
-STRICT/assemble.lm:compile-define-field-accessors := λ(: ctx CCContext)(: base-type Type)(: field-types Type)(: case-number U64). (: (tail(
+compile-define-field-accessors := λ(: ctx CCContext)(: base-type Type)(: field-types Type)(: case-number U64)
 
-STRICT/assemble.lm:compile-define-tag-constructor := λ(: ctx CCContext)(: tag String)(: arg-types Type)(: base-type Type)(: rtype Type)(: case-number U64). (: (tail(
+compile-define-tag-constructor := λ(: ctx CCContext)(: tag String)(: arg-types Type)(: base-type Type)(: rtype Type)(: case-number U64)
 
 STRICT/assemble.lm:compile-finish := λ. (: (tail(
 
