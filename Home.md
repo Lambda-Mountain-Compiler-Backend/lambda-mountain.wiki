@@ -25,8 +25,6 @@ There is also a [Bootstrap Book](https://github.com/andrew-johnson-4/BootstrapBo
 * [Platform Support](https://github.com/andrew-johnson-4/-/wiki/Unopinionated-Philosophy#platform-support)
 * [Language Standards](https://github.com/andrew-johnson-4/-/wiki/Unopinionated-Philosophy#standards)
 * [Security](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#security)
-#### [Fragments](https://github.com/andrew-johnson-4/-/wiki/Fragments)
-* [Declaring a Fragment Type](https://github.com/andrew-johnson-4/-/wiki/Fragments#declaring-a-fragment-type)
 #### [Equivalence Classes](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Equivalence-Classes)
 * [Operations on Classes](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Equivalence-Classes#operations-on-classes)
 * [Classes of Types](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Equivalence-Classes#operations-on-classes)
