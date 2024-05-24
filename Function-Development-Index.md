@@ -41,27 +41,47 @@ STRICT/ast.lm:s-var := λ(: s String). (: (
 STRICT/ast.lm:s-lit := λ(: s String). (: (
 
 STRICT/cli.lm:main := λ(: argc U64)(: argv String[]). (: (tail(
+
 STRICT/codegen.lm:compile-global := λ(: ctx CCContext)(: k String)(: term AST). (: (tail(
+
 STRICT/codegen.lm:compile-global := λ(: ctx CCContext)(: term AST). (: (tail(
+
 STRICT/codegen.lm:compile-expr := λ(: ctx CCContext)(: term AST)(: stack-offset I64)(: used Used). (: (tail(
+
 STRICT/codegen.lm:compile-expr-direct := λ(: ctx CCContext)(: term AST)(: stack-offset I64)(: used Used). (: (tail(
+
 STRICT/codegen.lm:compile-destructure-args := λ(: tt Type)(: ctx CCContext)(: lhs AST)(: offset I64). (: (tail(
+
 STRICT/codegen.lm:compile-stack-call := λ(: ctx CCContext)(: function-name String)(: return-type Type)(: args AST)(: offset I64). (: (tail(
+
 STRICT/codegen.lm:compile-translate-local-variables := λ(: ctx CCContext)(: delta I64). (: (tail(
+
 STRICT/codegen.lm:compile-stack-call-push-args := λ(: ctx CCContext)(: args AST)(: inner-offset I64). (: (tail(
+
 STRICT/codegen.lm:as-branch-conditional := λ(: f CCFragment). (: (tail(
-STRICT/codegen.lm:cstring-cache := (: SSEOF StringStringList);
+
 STRICT/codegen.lm:compile-declare-cstring := λ(: val String). (: (tail(
+
 STRICT/codegen.lm:compile-maybe-push-stack := λ(: ctx CCContext)(: offset I64)(: fragment CCFragment)(: expression-type Type)(: sloc AST). (: (tail(
+
 STRICT/codegen.lm:compile-push-rvalue := λ(: ctx CCContext)(: rval AST)(: offset I64). (: (tail(
+
 STRICT/codegen.lm:compile-fragment-args := λ(: ctx CCContext)(: rval AST)(: offset I64). (: (tail(
+
 STRICT/codegen.lm:compile-constructor := λ(: ctx CCContext)(: tag-name String)(: return-type Type)(: args AST)(: offset I64). (: (tail(
+
 STRICT/context.lm:print := λ(: ctx CCContext). (: (tail(
+
 STRICT/context.lm:cccontext::new := λ. (: (tail(
+
 STRICT/context.lm:cccontext::lookup := λ(: ctx CCContext)(: k String)(: kt Type)(: sloc AST). (: (
+
 STRICT/context.lm:cccontext::lookup := λ(: ctx CCContext)(: k String)(: kt Type)(: sloc AST)(: hard-error U8). (: (tail(
+
 STRICT/context.lm:cccontext::bind := λ(: ctx CCContext)(: k String)(: kt Type)(: f CCFragment). (: (tail(
+
 STRICT/context.lm:cccontext::bind := λ(: ctx CCContext)(: k String)(: v String). (: (tail(
+
 STRICT/context.lm:cccontext::get := λ(: ctx CCContext)(: k String). (: (tail(
 STRICT/context.lm:cccontext::get-offset := λ(: ctx CCContext). (: (tail(
 STRICT/data.lm:compile-text-header := λ . (: (tail(
