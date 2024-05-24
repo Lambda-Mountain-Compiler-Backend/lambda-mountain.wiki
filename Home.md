@@ -27,9 +27,6 @@ There is also a [Bootstrap Book](https://github.com/andrew-johnson-4/BootstrapBo
 * [Security](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#security)
 #### [Fragments](https://github.com/andrew-johnson-4/-/wiki/Fragments)
 * [Declaring a Fragment Type](https://github.com/andrew-johnson-4/-/wiki/Fragments#declaring-a-fragment-type)
-#### [Types](https://github.com/andrew-johnson-4/-/wiki/Types)
-* [Function Types](https://github.com/andrew-johnson-4/-/wiki/Types#function-types)
-* Data Types
 #### [Equivalence Classes](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Equivalence-Classes)
 * [Operations on Classes](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Equivalence-Classes#operations-on-classes)
 * [Classes of Types](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Equivalence-Classes#operations-on-classes)
