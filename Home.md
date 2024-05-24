@@ -41,8 +41,6 @@ There is also a [Bootstrap Book](https://github.com/andrew-johnson-4/BootstrapBo
 * [Production Compiler](https://github.com/andrew-johnson-4/-/wiki/Compiler-Versions-and-Release-Schedule#production-compiler)
 * [Release Schedule](https://github.com/andrew-johnson-4/-/wiki/Compiler-Versions-and-Release-Schedule#release-schedule)
 * [Semantic Versioning](https://github.com/andrew-johnson-4/-/wiki/Compiler-Versions-and-Release-Schedule#semantic-versioning)
-#### [Scope of Project](https://github.com/andrew-johnson-4/-/wiki/Scope-of-Project)
-* [Role in Larger Build Processes](https://github.com/andrew-johnson-4/-/wiki/Scope-of-Project#role-in-larger-build-processes)
 
 
 ### Mascot
