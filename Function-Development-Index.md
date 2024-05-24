@@ -83,29 +83,53 @@ STRICT/context.lm:cccontext::bind := λ(: ctx CCContext)(: k String)(: kt Type)(
 STRICT/context.lm:cccontext::bind := λ(: ctx CCContext)(: k String)(: v String). (: (tail(
 
 STRICT/context.lm:cccontext::get := λ(: ctx CCContext)(: k String). (: (tail(
+
 STRICT/context.lm:cccontext::get-offset := λ(: ctx CCContext). (: (tail(
+
 STRICT/data.lm:compile-text-header := λ . (: (tail(
+
 STRICT/data.lm:compile-data-header := λ . (: (tail(
+
 STRICT/data.lm:compile-argv-text-header := λ . (: (tail(
+
 STRICT/data.lm:compile-exit-cleanup := λ . (: (tail(
+
 STRICT/fragment.lm:print := λ(: x CCFragment). (: (
+
 STRICT/fragment.lm:print := λ(: x FragList). (: (
+
 STRICT/fragment.lm:ccfragment::new := λ . (: (tail(
+
 STRICT/fragment.lm:ccfragment::local-variable := λ(: offset I64)(: tt Type). (: (tail(
+
 STRICT/fragment.lm:ccfragment::label := λ(: id String). (: (tail(
+
 STRICT/fragment.lm:ccfragment::expression := λ(: val String) . (: (tail(
+
 STRICT/fragment.lm:ccfragment::get := λ(: e CCFragment)(: k String). (: (tail(
+
 STRICT/fragment.lm:ccfragment::set := λ(: e CCFragment)(: k String)(: v S). (: (tail(
+
 STRICT/fragment.lm:ccfragment::get-context := λ(: e CCFragment) . (: (tail(
+
 STRICT/fragment.lm:ccfragment::set-context := λ(: e CCFragment)(: ctx CCContext). (: (tail(
+
 STRICT/fragment.lm:ccfragment::get-type := λ(: e CCFragment) . (: (tail(
+
 STRICT/fragment.lm:ccfragment::set-type := λ(: e CCFragment)(: tt Type). (: (tail(
+
 STRICT/fragment.lm:ccfragment::get-offset := λ(: e CCFragment). (: (tail(
+
 STRICT/fragment.lm:ccfragment::set-offset := λ(: e CCFragment)(: offset I64). (: (tail(
+
 STRICT/fragment.lm:typeof := λ(: args FragList). (: (tail(
+
 STRICT/fragment.lm:fragment-size-args := λ(: args FragList). (: (tail(
+
 STRICT/fragment.lm:fragment-apply := λ(: ctx CCContext)(: offset I64)(: k String)(: args FragList)(: sloc AST). (: (tail(
+
 STRICT/fragment.lm:fragment-destructure-tctx := λ(: ctx CCContext)(: tctx TContext). (: (tail(
+
 STRICT/fragment.lm:fragment-destructure-lhs := λ(: ctx CCContext)(: lhs S)(: args FragList). (: (tail(
 STRICT/fragment.lm:fragment-render := λ(: mode String)(: ctx CCContext)(: s S). (: (tail(
 STRICT/fragment.lm:fragment-apply-context := λ(: ctx CCContext)(: rhs S)(: e CCFragment). (: (tail(
