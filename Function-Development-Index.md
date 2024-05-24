@@ -167,46 +167,71 @@ STRICT/preprocess.lm:preprocess-index-of-tag := λ(: tag String). (: (tail(
 STRICT/preprocess.lm:preprocess := λ. (: (tail(
 
 STRICT/preprocess.lm:preprocess-index-typedefs := λ(: program AST). (: (
+
 STRICT/preprocess.lm:preprocess-index-typedef := λ(: term AST). (: (match term (
+
 STRICT/preprocess.lm:preprocess-index-indices := λ(: def AST)(: index U64) . (: (tail(
+
 STRICT/preprocess.lm:preprocess-index-index := λ(: body AST)(: index U64). (: (tail(
+
 STRICT/preprocess.lm:preprocess-apply := λ(: program AST). (: (tail(
+
 STRICT/preprocess.lm:is-macro-head := λ(: s String). (: (tail(
+
 STRICT/preprocess.lm:merge := λ(: l Context)(: r Context). (: (tail(
+
 STRICT/preprocess.lm:try-destructure-macro := λ(: lhs AST)(: term AST). (: (tail(
+
 STRICT/preprocess.lm:replace-loc := λ(: loc AST)(: term AST). (: (tail(
+
 STRICT/preprocess.lm:apply-context := λ(: ctx Context)(: term AST). (: (tail(
+
 STRICT/preprocess.lm:substitute-uuids := λ(: ctx Context)(: term AST). (: (tail(
+
 STRICT/preprocess.lm:extract-uuids := λ(: sloc AST)(: ctx Context)(: term AST). (: (tail(
+
 STRICT/preprocess.lm:preprocess-apply-maybe := λ(: program AST). (: (tail(
-STRICT/tokenize.lm:token-source-location := (: SourceMapEOF SourceMap);
+
 STRICT/tokenize.lm:location := λ(: tok String). (: (tail(
+
 STRICT/tokenize.lm:add-location := λ(: tok String)(: loc SourceLocation). (: (
+
 STRICT/tokenize.lm:add-location := λ(: tok String)(: loc SourceMap). (: (
+
 STRICT/tokenize.lm:add-location := λ(: tok String)(: file String)(: line U64)(: column U64). (: (
+
 STRICT/tokenize.lm:location := λ(: term AST). (: (tail(
+
 STRICT/tokenize.lm:print := λ(: loc SourceMap). (: (
+
 STRICT/tokenize.lm:tokenize := λ(: fp String). (: (tail(
-STRICT/typecheck.lm:typecheck-type-constructors := (: TConEOF TypeConstructorList);
-STRICT/typecheck.lm:typecheck-classes-of-tag := (: TConEOF TypeConstructorList);
-STRICT/typecheck.lm:typecheck-fragment-types := (: TypeEOF TypeList);
-STRICT/typecheck.lm:typecheck-type-sizes := (: TSzEOF TypeSizeList);
+
 STRICT/typecheck.lm:to-string := λ(: tt Type). (: (tail(
+
 STRICT/typecheck.lm:to-string-impl := λ(: tt Type). (: (tail(
+
 STRICT/typecheck.lm:typecheck-sizeof := λ(: tt Type). (: (tail(
+
 STRICT/typecheck.lm:typecheck-aligned-sizeof := λ(: tt Type). (: (tail(
+
 STRICT/typecheck.lm:typecheck-get-size := λ(: tag String). (: (tail(
+
 STRICT/typecheck.lm:typecheck-set-size := λ(: tag String)(: size U64). (: (
+
 STRICT/typecheck.lm:merge := λ(: lctx TContext)(: rctx TContext). (: (tail(
+
 STRICT/typecheck.lm:print := λ(: tt Type). (: (match tt (
+
 STRICT/typecheck.lm:serialize-ast := λ(: tt Type). (: (match tt (
+
 STRICT/typecheck.lm:tsized := λ(: sz String). (: (tail(
+
 STRICT/typecheck.lm:t1 := λ(: s String). (: (tail(
+
 STRICT/typecheck.lm:typecheck-typeof-lhs := λ(: lhs AST). (: (tail(
-STRICT/typecheck.lm:typecheck-term-type-list := (: TTEOF TermTypeList);
-STRICT/typecheck.lm:typecheck-types-have-changed := True_u8;
+
 STRICT/typecheck.lm:typecheck := λ. (: (tail(
-STRICT/typecheck.lm:global-type-context := (: TCtxEOF TContext);
+
 STRICT/typecheck.lm:typecheck-infer-type-definition := λ(: base-type Type)(: body AST). (: (tail(
 STRICT/typecheck.lm:typecheck-infer-type-constructor := λ(: base-type Type)(: body AST). (: (tail(
 STRICT/typecheck.lm:typecheck-annotate-head-accessor := λ(: base-type Type). (: (tail(
