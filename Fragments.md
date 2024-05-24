@@ -8,7 +8,7 @@ This interplay between dynamic and static objects creates the fundamental compil
 
 ### What is a Fragment Type?
 
-Fragments can have several Types.
+Fragments can have several associate Types.
 Each individual Fragment can have a Type.
 Each key on each Fragment can have a Type.
 Each S-Expression can have a Type, including potentially any smaller S-Expression.
