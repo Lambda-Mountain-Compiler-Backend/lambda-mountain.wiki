@@ -131,28 +131,41 @@ STRICT/fragment.lm:fragment-apply := λ(: ctx CCContext)(: offset I64)(: k Strin
 STRICT/fragment.lm:fragment-destructure-tctx := λ(: ctx CCContext)(: tctx TContext). (: (tail(
 
 STRICT/fragment.lm:fragment-destructure-lhs := λ(: ctx CCContext)(: lhs S)(: args FragList). (: (tail(
+
 STRICT/fragment.lm:fragment-render := λ(: mode String)(: ctx CCContext)(: s S). (: (tail(
+
 STRICT/fragment.lm:fragment-apply-context := λ(: ctx CCContext)(: rhs S)(: e CCFragment). (: (tail(
+
 STRICT/fragment.lm:fragment-apply-direct := λ(: arrow CCFragment)(: args FragList)(: e-proto CCFragment)(: chain U8). (: (tail(
+
 STRICT/fragment.lm:ccfragment::chain := λ(: l CCFragment)(: r CCFragment). (: (tail(
+
 STRICT/fragment.lm:fragment-chain := λ(: fragment-ctx FragList)(: e CCFragment). (: (tail(
-STRICT/parse.lm:parse-suffixes := (: SfxEOF SfxList);
+
 STRICT/parse.lm:print := λ(: x ParsePartial). (: (match x (
+
 STRICT/parse.lm:parse := λ. (: (tail(
+
 STRICT/parse.lm:parse-many-expressions := λ(: tokens S). (: (tail(
+
 STRICT/parse.lm:parse-one-expression := λ(: tokens S). (: (tail(
+
 STRICT/parse.lm:parse-unexpect := λ(: msg String)(: tokens S). (: (tail(
+
 STRICT/parse.lm:parse-expect := λ(: msg String)(: tokens S). (: (tail(
+
 STRICT/parse.lm:parse-lambda := λ(: tokens S). (: (tail(
-STRICT/parse.lm:parse-type-cache := (: TCtxEOF TContext);
+
 STRICT/parse.lm:parse-type := λ(: tt String). (: (tail(
+
 STRICT/parse.lm:parse-type-single := λ(: tt String). (: (tail(
+
 STRICT/parse.lm:parse-type-comma-sep := λ(: tt String). (: (tail(
-STRICT/preprocess.lm:preprocess-macros := (: MEOF MacroList);
-STRICT/preprocess.lm:preprocess-tag-indices := (: IEOF IndexList);
-STRICT/preprocess.lm:preprocess-tag-index-eof := 99999_u64;
+
 STRICT/preprocess.lm:preprocess-index-of-tag := λ(: tag String). (: (tail(
+
 STRICT/preprocess.lm:preprocess := λ. (: (tail(
+
 STRICT/preprocess.lm:preprocess-index-typedefs := λ(: program AST). (: (
 STRICT/preprocess.lm:preprocess-index-typedef := λ(: term AST). (: (match term (
 STRICT/preprocess.lm:preprocess-index-indices := λ(: def AST)(: index U64) . (: (tail(
