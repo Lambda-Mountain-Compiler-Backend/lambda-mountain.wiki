@@ -18,8 +18,8 @@ sudo make install
 In a file `hello_world.lm` put a main function
 
 ```λ☶
-main := (
-   print-s 'hello_world
+main := λ.(
+   print 'hello_world
 );
 ```
 
