@@ -9,7 +9,7 @@ If an abstraction is not able to model the entirety of its domain, no more no le
 
 ### What does LM natively support?
 
-LM Supports Discriminated or Undiscriminated Structs and Unions.
+LM supports discriminated or undiscriminated structs and unions.
 This may look like an inheritance model at first glance, however it is truly only a data representation.
 The standard inheritance "Diamond Problem" is a good example that demonstrates the difference.
 
