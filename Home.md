@@ -34,8 +34,6 @@ Right now development is focused towards
 * [Objectives are Goals to be Minimized](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Metrics-and-Objective-Functions#objectives-are-goals-to-be-minimized)
 * [Selecting a Representation from a Class](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Metrics-and-Objective-Functions#selecting-a-representation-from-a-class)
 #### [Versions and Release Train Schedule](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Compiler-Versions-and-Release-Schedule)
-* [Bootstrap Compiler](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Compiler-Versions-and-Release-Schedule#bootstrap-compiler)
-* [Production Compiler](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Compiler-Versions-and-Release-Schedule#production-compiler)
 * [Release Schedule](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Compiler-Versions-and-Release-Schedule#release-schedule)
 * [Semantic Versioning](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Compiler-Versions-and-Release-Schedule#semantic-versioning)
 
