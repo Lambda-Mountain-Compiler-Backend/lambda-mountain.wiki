@@ -37,3 +37,10 @@ In this case all type signatures and representations are unambiguous so there is
 Possibly there could be some unresolved ambiguity in method resolution but that is a separate issue.
 
 ### What does LM not support?
+
+LM as a holistic project will reject features that do not model the entirety of their domain.
+LM attempts to provide mathematical abstractions, not opinionated abstraction.
+If you want opinionated code then build a frontend for it.
+
+Specifically Rejected Features
+* This list will be expanded as needed
