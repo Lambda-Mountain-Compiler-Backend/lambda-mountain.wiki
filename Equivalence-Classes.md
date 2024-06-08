@@ -18,6 +18,8 @@ Some common type classes include:
 * `size`
 * `datatype` (normal)
 * `datatype tag`
+* `property`
+* `proposition`
 
 # Type Slots
 
