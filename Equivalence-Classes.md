@@ -16,8 +16,8 @@ Some common type classes include:
 
 * `representation`
 * `size`
-* `datatype` (normal)
-* `datatype tag`
+* `datatype-normal`
+* `datatype-tag`
 * `property`
 * `proposition`
 
