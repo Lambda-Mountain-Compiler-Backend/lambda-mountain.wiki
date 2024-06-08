@@ -17,6 +17,7 @@ Some common type classes include:
 * `representation`
 * `size`
 * `data type`
+* `normal`
 
 # Type Slots
 
