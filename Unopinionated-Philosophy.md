@@ -41,7 +41,7 @@ The type signature defines everything that the compiler knows about this operati
 
 ### No Hidden Layers
 
-The compiler should be 100% user defined to the capacity of System F-sub with Specialization.
+The compiler should be 100% user defined to the capacity of System F<: with Specialization.
 There may be some small conveniences added (like hygienic macros), but every transformation should be transparent to the user.
 
 ### Platform Support
