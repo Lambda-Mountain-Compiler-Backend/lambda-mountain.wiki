@@ -4,6 +4,13 @@
 
 ## System F
 
+System F adds the ability for objects to be parameterized with quantified type variables.
+In LM type variables are represented with lowercase identifiers.
+
+```
+some : a -> Option<a>
+```
+
 ## System F<:
 
 System F<: adds the ability for objects to become subtypes (<:) of more than one type.
