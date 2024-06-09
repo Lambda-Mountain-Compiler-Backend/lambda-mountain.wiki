@@ -36,6 +36,12 @@ A+B+C
 In this case all type signatures and representations are unambiguous so there is no error here.
 Possibly there could be some unresolved ambiguity in method resolution but that is a separate issue.
 
+### What does LM support?
+
+Here are some Object-Oriented features that are supported either directly or indirectly.
+
+* Runtime Types (a runtime Type can be modelled as a Proposition against a static Type)
+
 ### What does LM not support?
 
 LM as a holistic project will reject features that do not model the entirety of their domain.
