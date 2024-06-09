@@ -3,6 +3,10 @@
 Lambda Calculus just has variables, functions, and function applications.
 It is a "dynamic" language without static types.
 
+```
+λx. x y z
+```
+
 ## Simply Typed Lambda Calculus
 
 Types can help distinguish terms and their intended purpose.
