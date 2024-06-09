@@ -1,9 +1,9 @@
-# Lambda Calculus
+## Lambda Calculus
 
-# Simply Typed Lambda Calculus
+## Simply Typed Lambda Calculus
 
-# System F
+## System F
 
-# System F<:
+## System F<:
 
-# System F<: with Specialization
+## System F<: with Specialization
