@@ -1,6 +1,23 @@
 ## Lambda Calculus
 
+Lambda Calculus just has variables, functions, and function applications.
+It is a "dynamic" language without static types.
+
 ## Simply Typed Lambda Calculus
+
+Types can help distinguish terms and their intended purpose.
+The `:` colon is traditionally used to separate terms from types.
+LM uses prefix notation for everything, so the colon *precedes* both the term and the type.
+
+Traditional Notation
+```
+1 : Integer
+```
+
+LM Notation
+```
+(: 1 Integer)
+```
 
 ## System F
 
