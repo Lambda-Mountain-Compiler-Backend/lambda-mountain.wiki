@@ -34,7 +34,7 @@ some : a -> Option<a>
 
 ## System F<:
 
-System F<: adds the ability for objects to become subtypes (<:) of more than one type.
+System F<: adds the ability for objects to become subtypes (<:) of a hierarchical type system.
 
 In standard notation this might look something like this:
 
