@@ -40,6 +40,7 @@ Possibly there could be some unresolved ambiguity in method resolution but that 
 
 Here are some Object-Oriented features that are supported either directly or indirectly.
 
+* Object Subtyping (as long as the memory layout is sound)
 * Runtime Types (a runtime Type can be modelled as a Proposition against a static Type)
 
 ### What does LM not support?
