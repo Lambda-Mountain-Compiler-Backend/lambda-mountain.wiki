@@ -62,3 +62,4 @@ $$application \quad \frac{\Gamma \vdash f:(A \to B) + (C \to D) + (X \to Y) \qua
 ## Guarantees
 
 Type Inference is Strongly Normalizing and Decidable as long as all overloaded functions are given explicit type annotations.
+Practically, this means that all type inference can happen at compile time with no "infinite loops" during the type checking.
