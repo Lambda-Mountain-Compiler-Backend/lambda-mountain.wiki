@@ -59,6 +59,9 @@ $$abstraction \quad \frac{\Gamma \vdash a:A \quad \Gamma \vdash b:B \quad \Gamma
 
 $$application \quad \frac{\Gamma \vdash f:(A \to B) + (C \to D) + (X \to Y) \quad \Gamma \vdash x:A + X \quad f(x)}{\Gamma \vdash f(x):B + Y}$$
 
+
+Note that there is some loss of generality in this inference.
+
 ## Plural Types
 
 Sometimes it is necessary to include more information about a type than just its normal data type.
