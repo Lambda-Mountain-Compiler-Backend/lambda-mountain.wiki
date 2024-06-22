@@ -8,3 +8,13 @@ A Library Card System is a community development coordination system where each 
 This helps prevent merge conflicts and coordinate development that occurs over shared code fragments.
 
 ### Index Header Files
+
+An Index is a normal header file that contains only `import` statements.
+An Index can be used to group functionality into "packages" despite packages not being an explicit language feature in LM.
+Examples of Indexes in the compiler would be `LIB/default.lm` or `LIB/default-minimal.lm`.
+
+### Unit Files
+
+A Unit File is an LM program fragment that defines an individual globally bound term such as a function.
+If each function definition is given its own separate file then diff version control may work better than otherwise.
+Proper usage of both the Library Card System and Unit Files will prevent 100% of merge conflicts.
