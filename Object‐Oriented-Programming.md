@@ -42,6 +42,7 @@ Here are some Object-Oriented features that are supported either directly or ind
 
 * Object Subtyping (as long as the memory layout is sound)
 * Runtime Types (a runtime Type can be modelled as a Proposition against a static Type)
+* Aspect-Oriented Programming (specialization is a natural way of addressing Cross-Cutting Concerns)
 
 ### What does LM not support?
 
