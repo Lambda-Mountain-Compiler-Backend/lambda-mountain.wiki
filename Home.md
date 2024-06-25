@@ -2,7 +2,7 @@
 
 # λ☶
 
-λ☶ (pronounced Lambda Mountain) is a compiler backend. It is a typed fragment assembler which means that code can be as low-level or high-level as you want it to be.
+λ☶ (pronounced Lambda Mountain) is a compiler backend. It is a typed fragment assembler where code can be as low-level or high-level as you want it to be.
 
 ### Core Concepts
 #### [Unopinionated Philosophy](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy)
