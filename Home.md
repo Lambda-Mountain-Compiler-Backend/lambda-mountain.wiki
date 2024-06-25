@@ -4,11 +4,6 @@
 
 λ☶ (pronounced Lambda Mountain) is a compiler backend. It is a typed fragment assembler which means it generates machine object files or GNU Assembly.
 
-### [Getting Started](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Getting-Started)
-* [Requirements](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Getting-Started#requirements)
-* [Installation](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Getting-Started#installation)
-* [Hello World](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Getting-Started#hello-world)
-
 ### Core Concepts
 #### [Unopinionated Philosophy](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy)
 * [Bootstrap Features](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#bootstrap-features-exist-to-enable-the-compiler-functionality)
