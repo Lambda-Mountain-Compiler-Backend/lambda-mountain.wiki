@@ -29,7 +29,3 @@ A Slot is a single Ground Type possibly with some parameters but nothing else.
 * `with-slot` add information
 * `with-only-slot` narrow information
 * `without-slot` remove information
-
-# Classes of Code Representation
-
-# Classes of Data Representation
