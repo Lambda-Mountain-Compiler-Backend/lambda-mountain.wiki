@@ -4,7 +4,7 @@ There are two similar features that LM Supports that initially may seem very sim
 
 An open type is any type that contains a type variable such as `List<a>`.
 This is the type of a generic list that hasn't been given a concrete parameter yet.
-When processing open types there are two philosophically distinct approaches to dealing with open types.
+When processing open types there are two philosophically distinct approaches to semantic code generation.
 
 ### Generics are Type Erasure
 
