@@ -3,6 +3,11 @@ As such, you as a user are enabled to generate whatever binary file you want.
 This tool exists to transform data from the provided input to a desired output.
 The language exists to enable transformation, not judge implementation.
 
+### Abstraction As Appropriate
+
+LM provides high-level abstractions that may be familiar from Functional or OOP programming.
+However, nothing is provided that can't be removed by the programmer.
+Abstraction is a burden that always needs to justify its cost.
 
 ### Bootstrap Features Exist to Enable the Compiler Functionality
 
