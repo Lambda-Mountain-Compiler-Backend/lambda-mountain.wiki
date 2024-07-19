@@ -36,14 +36,6 @@ This does mean that at some level **the compiler needs to trust the programmer**
 This basis of trust is called the "Principle of Nominal Trust" because certain definitions are believed without further verification.
 One design goal would be to minimize the surface area of this trust, however it would be impossible to completely remove this boundary.
 
-```
-fragment push(: imm Constant+U8). (: (\t 'pushb \s '$ imm \n) Nil);
-```
-
-This is an example of a fragment that has been given nominal trust.
-This fragment defines the unary push operator.
-The type signature defines everything that the compiler knows about this operation.
-
 ### No Hidden Layers
 
 The compiler should be 100% user defined to the capacity of System F<: with Specialization.
