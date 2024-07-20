@@ -6,6 +6,7 @@
 
 ### Core Concepts
 #### [Unopinionated Philosophy](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy)
+* [Abstraction As Appropriate](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#abstraction-as-appropriate)
 * [Bootstrap Features](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#bootstrap-features-exist-to-enable-the-compiler-functionality)
 * [Library Features](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#libraries-exist-to-support-common-transformations)
 * [No Hidden Layers](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#no-hidden-layers)
