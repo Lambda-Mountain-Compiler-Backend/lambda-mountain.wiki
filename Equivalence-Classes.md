@@ -16,6 +16,8 @@ Some common type classes include:
 
 * `representation`
 * `size`
+* `fields`
+* `fields-size`
 * `datatype-normal`
 * `datatype-tag`
 * `property`
