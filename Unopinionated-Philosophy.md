@@ -60,7 +60,7 @@ This is not a 100% guarantee that no platform specific bugs would be present, bu
 ### Security
 
 LM is fundamentally an assembler.
-We strongly encourage static analysis to make sure that you get what you want from your program.
+We strongly encourage static analysis (and bundle a default verifier backed by Coq model-checking) to make sure that you get what you want from your program.
 Beyond static analysis, LM aims to provide intuitive abstractions that transparently generate the program code that you are looking for.
 The LM project itself however will only accept security vulnerabilities when "the generated code is surprising."
 This could be in the nature of overly complex abstractions, strange interactions, or plain old bugs.
