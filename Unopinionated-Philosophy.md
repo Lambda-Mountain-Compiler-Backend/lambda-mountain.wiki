@@ -12,9 +12,9 @@ Abstraction is a burden that always needs to justify its cost.
 ### Platform Agnostic
 
 LM compilation should produce the same output, no matter what platform you run it on.
-This means that Windows users should get identical binary output as Linux users.
-This also means that compiling as a privileged user vs unprivileged user should also be the same assuming that compilation succeeds.
-This also means that running a compilation as a privileged user should not create files that require privilege to access, unless explicitly configured to do so.
+This means that
+* Windows builds should be the same as Linux builds
+* `sudo` builds should be the same as user builds
 
 ### Bootstrap Features Exist to Enable the Compiler Functionality
 
