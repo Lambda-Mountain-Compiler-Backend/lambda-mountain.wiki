@@ -9,6 +9,12 @@ LM provides high-level abstractions that may be familiar from Functional or OOP 
 However, nothing is provided that can't be removed by the programmer.
 Abstraction is a burden that always needs to justify its cost.
 
+### Platform Agnostic
+
+LM compilation should produce the same output, no matter what platform you run it on.
+This means that Windows users should get identical binary output as Linux users.
+This also means that compiling as a privileged user vs unprivileged user should also be the same assuming that compilation succeeds.
+
 ### Bootstrap Features Exist to Enable the Compiler Functionality
 
 Some features are considered "untouchable" to never be removed entirely.
