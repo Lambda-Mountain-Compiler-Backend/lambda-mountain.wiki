@@ -73,7 +73,7 @@ The LM project itself however will only accept security vulnerabilities when "th
 This could be in the nature of overly complex abstractions, strange interactions, or plain old bugs.
 We welcome all security related communications publicly or privately at your discretion.
 
-### Dog-fooding
+### Dog Fooding
 
 LM wants to be supportive of all other language projects, however we also want to build all our tools on top of LM.
 The main reason for this is called "dog fooding".
