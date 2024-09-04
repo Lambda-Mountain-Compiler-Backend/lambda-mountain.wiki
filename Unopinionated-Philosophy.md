@@ -48,12 +48,6 @@ One design goal would be to minimize the surface area of this trust, however it 
 The compiler should be 100% user defined to the capacity of System F<: with Specialization.
 There may be some small conveniences added (like hygienic macros), but every transformation should be transparent to the user.
 
-### Platform Support
-
-Generated object files are 100% configurable.
-If you have the libraries available, then you can use whatever platform you want.
-You could even generate non-traditional objects like ChatGPT prompts or MP3s.
-
 ### Standards
 
 A Standard is a set of semantic tests that can be run with `doby validate [folder]`.
