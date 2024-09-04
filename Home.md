@@ -12,7 +12,6 @@
 * [Library Features](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#libraries-exist-to-support-common-transformations)
 * [Principle of Nominal Trust](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#principle-of-nominal-trust)
 * [No Hidden Layers](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#no-hidden-layers)
-* [Platform Support](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#platform-support)
 * [Language Standards](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#standards)
 * [Security](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#security)
 * [Dog Fooding](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#dog-fooding)
