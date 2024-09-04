@@ -14,6 +14,7 @@
 * [Platform Support](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#platform-support)
 * [Language Standards](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#standards)
 * [Security](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#security)
+* [Dog Fooding](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#dog-fooding)
 #### [Equivalence Classes](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Equivalence-Classes)
 * [Operations on Classes](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Equivalence-Classes#operations-on-classes)
 * [Classes of Types](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Equivalence-Classes#operations-on-classes)
