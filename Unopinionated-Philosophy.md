@@ -72,3 +72,10 @@ Beyond static analysis, LM aims to provide intuitive abstractions that transpare
 The LM project itself however will only accept security vulnerabilities when "the generated code is surprising."
 This could be in the nature of overly complex abstractions, strange interactions, or plain old bugs.
 We welcome all security related communications publicly or privately at your discretion.
+
+### Dog-fooding
+
+LM wants to be supportive of all other language projects, however we also want to build all our tools on top of LM.
+The main reason for this is called "dog fooding".
+When you eat the dog-food that you serve, then you learn whether it is good or bad.
+Then the dog-food gets better, because developers are incentivized to make it so.
