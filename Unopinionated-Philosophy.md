@@ -73,3 +73,9 @@ LM wants to be supportive of all other language projects, however we also want t
 The main reason for this is called "dog fooding".
 When developers eat the dog-food that they serve, then they learn whether it is good or bad.
 Then the dog-food gets better, because developers are incentivized to make it so.
+
+### Bad Habits Make Good Tools
+
+LM explicitly encourages a certain amount of laziness, clutter, and general poor developer processes when building and using the tools.
+This counter-intuitive philosophy encourages the creation of robust mechanical processes that help keep development on track.
+Automation should compensate for a certain portion of stupid developer problems.
