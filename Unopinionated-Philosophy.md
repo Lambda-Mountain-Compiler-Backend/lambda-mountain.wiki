@@ -80,7 +80,7 @@ LM explicitly encourages a certain amount of laziness, clutter, and general poor
 This counter-intuitive philosophy encourages the creation of robust mechanical processes that help keep development on track.
 Automation should compensate for a certain portion of stupid developer problems.
 
-### Git Versioning
+### Diff-based Collaboration
 
 Development of LM uses "diff based collaboration".
 Practically, LM is hosted on Github and Git itself is sort of a gold-standard for this style of collaboration.
