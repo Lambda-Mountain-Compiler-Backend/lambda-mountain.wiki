@@ -93,3 +93,8 @@ Not everything should be wrapped in a Mutex.
 If everything is wrapped in a Mutex, then something has gone wrong.
 The LM proof-of-correctness model does not account for unrestricted threads running amok fighting for atomic writes.
 Just because the physical hardware supports that model of concurrency doesn't mean that you should do it.
+
+We would *like* to approach concurrency in the most unrestricted / unopinionated manner possible.
+However, formal proofs are hard to negotiate against.
+If you have any ideas on this front, please share them somewhere.
+Lots of people would be interested to hear more about that sort of thing.
