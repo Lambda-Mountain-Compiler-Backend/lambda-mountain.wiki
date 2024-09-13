@@ -86,3 +86,10 @@ Development of LM uses "diff based collaboration".
 Practically, LM is hosted on Github and Git itself is sort of a gold-standard for this style of collaboration.
 However, wholesale support of every Git feature is frowned upon.
 If your integration request doesn't fit into a diff, then it doesn't belong here.
+
+### Concurrency
+
+Not everything should be wrapped in a Mutex.
+If everything is wrapped in a Mutex, then something has gone wrong.
+The LM proof-of-correctness model does not account for unrestricted threads running amok fighting for atomic writes.
+Just because the physical hardware supports that model of concurrency doesn't mean that you should do it.
