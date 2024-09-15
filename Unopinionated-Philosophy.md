@@ -17,6 +17,18 @@ Patterns of code manipulation are only said to be desirable or undesirable when 
 If you disagree with any design decision, please try to quantify it.
 This helps move the discussion forward.
 
+### Principle of Nominal Trust
+
+The type system also tries to be unopinionated to a certain extent.
+The language is strongly rooted in the semantics of System F<: with a small extension to support ad-hoc specialization.
+However, there are several ways to possibly circumvent the type system.
+
+LM is an assembler, with the programmer defining the instruction set at some level.
+The rest of the toolchain is then built on-top of these low-level building blocks.
+This does mean that at some level **the compiler needs to trust the programmer**.
+This basis of trust is called the "Principle of Nominal Trust" because certain definitions are believed without further verification.
+One design goal would be to minimize the surface area of this trust, however it would be impossible to completely remove this boundary.
+
 ### No Hidden Layers
 
 The compiler should be 100% user defined to the capacity of System F<: with Specialization.
@@ -35,18 +47,6 @@ LM compilation should produce the same output, no matter what platform you run i
 This means that
 * Windows builds should be the same as Linux builds
 * `sudo` builds should be the same as user builds
-
-### Principle of Nominal Trust
-
-The type system also tries to be unopinionated to a certain extent.
-The language is strongly rooted in the semantics of System F<: with a small extension to support ad-hoc specialization.
-However, there are several ways to possibly circumvent the type system.
-
-LM is an assembler, with the programmer defining the instruction set at some level.
-The rest of the toolchain is then built on-top of these low-level building blocks.
-This does mean that at some level **the compiler needs to trust the programmer**.
-This basis of trust is called the "Principle of Nominal Trust" because certain definitions are believed without further verification.
-One design goal would be to minimize the surface area of this trust, however it would be impossible to completely remove this boundary.
 
 ### Standards
 
