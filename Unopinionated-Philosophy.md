@@ -17,6 +17,11 @@ Patterns of code manipulation are only said to be desirable or undesirable when 
 If you disagree with any design decision, please try to quantify it.
 This helps move the discussion forward.
 
+### No Hidden Layers
+
+The compiler should be 100% user defined to the capacity of System F<: with Specialization.
+There may be some small conveniences added (like hygienic macros), but every transformation should be transparent to the user.
+
 ### Platform Agnostic
 
 LM compilation should produce the same output, no matter what platform you run it on.
@@ -42,11 +47,6 @@ The rest of the toolchain is then built on-top of these low-level building block
 This does mean that at some level **the compiler needs to trust the programmer**.
 This basis of trust is called the "Principle of Nominal Trust" because certain definitions are believed without further verification.
 One design goal would be to minimize the surface area of this trust, however it would be impossible to completely remove this boundary.
-
-### No Hidden Layers
-
-The compiler should be 100% user defined to the capacity of System F<: with Specialization.
-There may be some small conveniences added (like hygienic macros), but every transformation should be transparent to the user.
 
 ### Standards
 
