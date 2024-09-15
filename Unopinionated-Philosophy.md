@@ -76,7 +76,7 @@ Then the dog-food gets better, because developers are incentivized to make it so
 
 ### Bad Habits Make Good Tools
 
-LM explicitly encourages a certain amount of laziness, clutter, and general poor developer processes when building and using the tools.
+LM explicitly encourages a certain amount of laziness, clutter, and poor developer processes when building and using the tools.
 This counter-intuitive philosophy encourages the creation of robust mechanical processes that help keep development on track.
 Automation should compensate for a certain portion of stupid developer problems.
 
