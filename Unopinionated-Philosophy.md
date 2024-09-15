@@ -9,6 +9,14 @@ LM provides high-level abstractions that may be familiar from Functional or OOP 
 However, nothing is provided that can't be removed by the programmer.
 Abstraction is a burden that always needs to justify its cost.
 
+### Libraries Exist to Support Common Transformations
+
+The most opinionated that λ☶ will ever be is to decide what libraries to support and encourage.
+Our process is entirely metrics driven and whenever possible we try to quantify opinions.
+Patterns of code manipulation are only said to be desirable or undesirable when compared against some metric.
+If you disagree with any design decision, please try to quantify it.
+This helps move the discussion forward.
+
 ### Platform Agnostic
 
 LM compilation should produce the same output, no matter what platform you run it on.
@@ -22,14 +30,6 @@ Some features are considered "untouchable" to never be removed entirely.
 These features are required by the internal compiler infrastructure and can't really be removed without crippling the tool itself.
 These features have no runtime cost.
 They are only exposed at compile time.
-
-### Libraries Exist to Support Common Transformations
-
-The most opinionated that λ☶ will ever be is to decide what libraries to support and encourage.
-Our process is entirely metrics driven and whenever possible we try to quantify opinions.
-Patterns of code manipulation are only said to be desirable or undesirable when compared against some metric.
-If you disagree with any design decision, please try to quantify it.
-This helps move the discussion forward.
 
 ### Principle of Nominal Trust
 
