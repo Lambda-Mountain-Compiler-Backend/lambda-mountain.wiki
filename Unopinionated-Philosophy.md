@@ -22,19 +22,19 @@ This helps move the discussion forward.
 The compiler should be 100% user defined to the capacity of System F<: with Specialization.
 There may be some small conveniences added (like hygienic macros), but every transformation should be transparent to the user.
 
-### Platform Agnostic
-
-LM compilation should produce the same output, no matter what platform you run it on.
-This means that
-* Windows builds should be the same as Linux builds
-* `sudo` builds should be the same as user builds
-
 ### Bootstrap Features Exist to Enable the Compiler Functionality
 
 Some features are considered "untouchable" to never be removed entirely.
 These features are required by the internal compiler infrastructure and can't really be removed without crippling the tool itself.
 These features have no runtime cost.
 They are only exposed at compile time.
+
+### Platform Agnostic
+
+LM compilation should produce the same output, no matter what platform you run it on.
+This means that
+* Windows builds should be the same as Linux builds
+* `sudo` builds should be the same as user builds
 
 ### Principle of Nominal Trust
 
