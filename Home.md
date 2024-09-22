@@ -18,6 +18,7 @@
 * [Bad Habits Make Good Tools](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#bad-habits-make-good-tools)
 * [Unprofessional](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#unprofessional)
 * [Diff-based Collaboration](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#diff-based-collaboration)
+* [Incrementalism](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#incrementalism)
 #### [Equivalence Classes](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Equivalence-Classes)
 * [Operations on Classes](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Equivalence-Classes#operations-on-classes)
 * [Classes of Types](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Equivalence-Classes#operations-on-classes)
