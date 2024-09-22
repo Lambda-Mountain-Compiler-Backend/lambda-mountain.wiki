@@ -86,7 +86,9 @@ LM is a hobbyist project.
 If someone wants to build a product on top of LM,
 then that is great and we'll *try* to support that.
 However, we will also not tolerate hostage taking behavior.
-Different people have different priorities and unless you are paying a retainer fee then you shouldn't expect contributors to share your sense of urgency.
+Different people have different priorities
+so unless you are paying a retainer fee
+then you shouldn't expect contributors to share your sense of urgency.
 
 
 ### Diff-based Collaboration
