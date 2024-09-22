@@ -80,6 +80,15 @@ LM explicitly encourages a certain amount of laziness, clutter, and poor develop
 This counter-intuitive philosophy encourages the creation of robust mechanical processes that help keep development on track.
 Automation should compensate for a certain portion of stupid developer problems.
 
+### Unprofessional
+
+LM is a hobbyist project.
+If someone wants to build a product on top of LM,
+then that is great and we'll *try* to support that.
+However, we will also not tolerate hostage taking behavior.
+Different people have different priorities and unless you are paying a retainer fee then you shouldn't expect contributors to share your sense of urgency.
+
+
 ### Diff-based Collaboration
 
 Development of LM uses "diff based collaboration".
