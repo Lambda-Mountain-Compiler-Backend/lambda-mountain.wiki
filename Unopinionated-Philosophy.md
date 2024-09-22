@@ -90,6 +90,16 @@ Different people have different priorities
 so unless you are paying a retainer fee
 then you shouldn't expect contributors to share your sense of urgency.
 
+### Incrementalism
+
+LM is based on an idea that is elegant *in theory*.
+That doesn't automatically mean that all subsequent engineering decisions will be perfect.
+The current development process can be described as 
+
+1. Write a bunch of ugly code
+2. Reflect on what makes that code is ugly
+3. Fix the ugly code
+4. Go to Step 1
 
 ### Diff-based Collaboration
 
