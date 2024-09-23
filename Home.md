@@ -17,6 +17,7 @@
 * [Dog Fooding](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#dog-fooding)
 * [Bad Habits Make Good Tools](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#bad-habits-make-good-tools)
 * [Unprofessional](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#unprofessional)
+* [Always Subtract, Rarely Add](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#always-subtract-rarely-add)
 * [Diff-based Collaboration](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#diff-based-collaboration)
 * [Incrementalism](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#incrementalism)
 #### [Equivalence Classes](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Equivalence-Classes)
