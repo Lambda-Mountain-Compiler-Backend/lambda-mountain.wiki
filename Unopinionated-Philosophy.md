@@ -101,6 +101,14 @@ The current development process can be described as
 3. Fix the ugly code
 4. Go to Step 1
 
+### Always Subtract, Rarely Add
+
+LM design is minimal.
+To stay that way we will rarely add to the language.
+However, we are always looking for ways to downsize.
+
+This rule doesn't apply to libraries.
+
 ### Diff-based Collaboration
 
 Development of LM uses "diff based collaboration".
