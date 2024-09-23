@@ -97,7 +97,7 @@ That doesn't automatically mean that all subsequent engineering decisions will b
 The current development process can be described as 
 
 1. Write a bunch of ugly code
-2. Reflect on what makes that code is ugly
+2. Reflect on what makes that code ugly
 3. Fix the ugly code
 4. Go to Step 1
 
