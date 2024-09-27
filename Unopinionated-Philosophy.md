@@ -133,5 +133,5 @@ Lots of people would be interested to hear more about that sort of thing.
 The fastest code should be the most idiomatic code.
 We have the opportunity to make a new language with new features.
 So if performance tuning requires spooky rituals,
-then the design of the language is poorly designed.
+then the language is poorly designed.
 Clear readable code should be fast and the language should be designed with that in mind.
