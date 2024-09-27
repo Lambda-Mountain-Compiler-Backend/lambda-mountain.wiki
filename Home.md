@@ -20,6 +20,7 @@
 * [Always Subtract, Rarely Add](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#always-subtract-rarely-add)
 * [Diff-based Collaboration](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#diff-based-collaboration)
 * [Incrementalism](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#incrementalism)
+* [Concurrency](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#concurrency)
 * [Performance](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#performance)
 #### [Equivalence Classes](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Equivalence-Classes)
 * [Operations on Classes](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Equivalence-Classes#operations-on-classes)
