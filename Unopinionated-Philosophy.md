@@ -3,6 +3,13 @@ As such, you as a user are enabled to generate whatever binary file you want.
 This tool exists to transform data from the provided input to a desired output.
 The language exists to enable transformation, not judge implementation.
 
+### Opinionated Perspective, Neutral Objective
+
+LM aims to be an intersection of languages features, rather than a union of features.
+Individuals involved in the project are not discouraged from having opinions or from advocating them.
+However, when seeking consensus, the individuals should understand that others perspectives may be rooted in different values or assumptions.
+The object called LM then becomes a playground for new more diverse ideas, to build on top of to reach new more difficult extremities.
+
 ### Abstraction As Appropriate
 
 LM provides high-level abstractions that may be familiar from Functional or OOP programming.
