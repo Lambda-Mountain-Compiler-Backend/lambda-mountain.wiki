@@ -6,6 +6,7 @@
 
 ### Core Concepts
 #### [Unopinionated Philosophy](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy)
+* [Opinionated Perspective, Neutral Objective](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#opinionated-perspective-neutral-objective)
 * [Abstraction As Appropriate](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#abstraction-as-appropriate)
 * [Platform Agnostic](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#platform-agnostic)
 * [Bootstrap Features](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#bootstrap-features-exist-to-enable-the-compiler-functionality)
