@@ -5,7 +5,7 @@ The language exists to enable transformation, not judge implementation.
 
 ### Opinionated Perspective, Neutral Objective
 
-LM aims to provide an intersection of languages features, rather than a union of features.
+LM aims to provide an intersection of languages features rather than a union of features.
 Individuals involved in the project are not discouraged from having opinions or from advocating them.
 However, when seeking consensus, the individuals should understand that others perspectives may be rooted in different values or assumptions.
 The object called LM then becomes a playground for new more diverse ideas, to build on top of to reach new more difficult extremities.
