@@ -145,7 +145,6 @@ Clear readable code should be fast and the language should be designed with that
 
 ### UTF-8
 
-LM source files must be utf-8 encoded.
+LM *source* files must be utf-8 encoded.
+LM *programs* can still use any encoding, but source must be in Unicode.
 If your favorite character is missing then take that up with the Unicode Consortium.
-LM *programs* can use any encoding.
-However *source* code must be in Unicode.
