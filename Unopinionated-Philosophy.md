@@ -142,3 +142,7 @@ We have the opportunity to make a new language with new features.
 So if performance tuning requires spooky rituals,
 then the language is poorly designed.
 Clear readable code should be fast and the language should be designed with that in mind.
+
+### UTF-8
+
+LM source files must be utf-8 encoded. If your favorite character is missing then take that up with Unicode Consortium.
