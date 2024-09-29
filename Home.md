@@ -23,7 +23,7 @@
 * [Incrementalism](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#incrementalism)
 * [Concurrency](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#concurrency)
 * [Performance](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#performance)
-* [UTF-8](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy)
+* [UTF-8](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy#utf-8)
 #### [Equivalence Classes](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Equivalence-Classes)
 * [Operations on Classes](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Equivalence-Classes#operations-on-classes)
 * [Classes of Types](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Equivalence-Classes#operations-on-classes)
