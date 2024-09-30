@@ -2,7 +2,7 @@
 
 # λ☶
 
-λ☶ (pronounced Lambda Mountain) is a compiler backend. It is a typed fragment assembler where code can be as low-level or high-level as you want it to be.
+λ☶ (pronounced Lambda Mountain) is a typed macro assembler. It can be used for a variety of tasks such as generating assembly level programs or even compiling HTML, CSS objects.
 
 #### Concepts
 * [Unopinionated Philosophy](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy)
