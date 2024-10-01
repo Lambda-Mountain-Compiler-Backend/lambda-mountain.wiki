@@ -24,6 +24,6 @@ Doby was a donkey that refused to cross a bridge on the way back from a camping 
 He was left for dead in the rough wilderness with winter approaching.
 Somehow he survived the whole winter under that bridge and was discovered by the game warden the next year.
 
-### λ☶
+### λ☶ Name Origin
 
 The Lambda (λ) character is chosen to symbolize algorithmic processes, whereas the Mountain (☶) character is chosen to symbolize non-algorithmic processes. Together the Lambda Mountain name represents the symbiotic relation of man and machine during software development.
