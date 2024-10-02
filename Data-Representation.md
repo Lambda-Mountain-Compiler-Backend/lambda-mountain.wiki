@@ -1,4 +1,4 @@
-All types, including Datatypes, only exist within the type system. Whenever a piece of code tries to construct, access, or otherwise manipulate a piece of data it needs to be *projected* out to create a code fragment. This process is called "representation selection". Representation Selection is mostly handled by the standard library, however there is room for customization or replacement with alternative schemes if you feel so inclined.
+All types, including datatypes, only exist within the type system. Whenever a piece of code tries to construct, access, or otherwise manipulate a piece of data it needs to be *projected* out to create a code fragment. This process is called "representation selection". Representation Selection is mostly handled by the standard library, however there is room for customization or replacement with alternative schemes if you feel so inclined.
 
 ### Storage Schemes
 
