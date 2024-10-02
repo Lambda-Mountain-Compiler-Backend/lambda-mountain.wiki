@@ -11,7 +11,7 @@ A blob function is a function that will become a fragment directly when called.
 The Blob calling convention can be described as an idiomatic "inline" calling convention.
 
 ```
-f := λ: Blob(: x X). (
+f := λ: Blob(: x X)(: y Y). (
    (:program x)
    (:frame x)
    (:unframe x)
