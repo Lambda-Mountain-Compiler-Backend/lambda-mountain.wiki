@@ -18,10 +18,7 @@ sudo make install
 In a file `hello_world.lm` put a main function
 
 ```λ☶
-import LIB/default-instruction-set.lm;
-import LIB/default-primitives.lm;
-import LIB/default-stdlib.lm;
-import LIB/default-rules.lm;
+import LIB/default.lm;
 
 main := λ.(
    print 'hello_world_s
