@@ -26,4 +26,4 @@ Somehow he survived the whole winter under that bridge and was discovered by the
 
 ### λ☶ Name Origin
 
-The Lambda (λ) character is chosen to symbolize algorithmic processes, whereas the Mountain (☶) character is chosen to symbolize non-algorithmic processes. Together the Lambda Mountain name represents the symbiotic relation of man and machine during software development.
+The Lambda (λ) character is chosen to symbolize algorithmic processes, whereas the Mountain (☶) character is chosen to symbolize non-algorithmic processes. Together the Lambda Mountain name represents the symbiotic relation of human and machine during software development.
