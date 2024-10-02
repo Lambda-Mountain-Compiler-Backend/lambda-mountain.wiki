@@ -1,4 +1,4 @@
-Fragments are the main data structure in the compiler used to represent output code objects as they are rendered.
+Fragments are the main data structure in the compiler used to represent code objects as they are rendered.
 A Fragment is modelled as a map from Strings to S-Expressions.
 Fragments are available transparently to the type-system, compiler, AND the programmer.
 Fragments may be used to model a wide variety of code objects, so the data structure is fundamentally dynamic.
