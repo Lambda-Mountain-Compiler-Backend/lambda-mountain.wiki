@@ -14,5 +14,5 @@ The compiler itself is eager, but that doesn't mean your code needs to be the sa
 # Gradual Typing
 
 * [Implicit Coercions](https://github.com/andrew-johnson-4/lambda-mountain/issues/772)
-Implicit Coercions could be used to implement Gradual Typing.
+- Implicit Coercions could be used to implement Gradual Typing.
 
