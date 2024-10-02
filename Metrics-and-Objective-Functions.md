@@ -1,9 +1,8 @@
-When appropriate, the compiler may choose from among equivalent candidate functions and data to minimize a final objective metric.
+When appropriate, the compiler may choose from among equivalent candidate functions and data to minimize or maximize a final objective metric.
 
 ### What is a Metric?
 
 Metrics are integer tuples.
-Zero is the perfect score.
 ```
 0 < 1 < (1 1) < (1 (0 2))
 ```
