@@ -13,5 +13,5 @@ The compiler itself is eager, but that doesn't mean your code needs to be the sa
 
 # Gradual Typing
 
-There is no development schedule for this yet, but it is definitely on the planning table.
+There is an open ticket for implicit coercions, which could be used to implement Gradual Typing.
 
