@@ -7,7 +7,7 @@ Fragments may be used to model a wide variety of code objects, so the data struc
 ### What is a Blob?
 
 A blob function is a function that will become a fragment directly when called.
-`Blob` can be added as an annotation to any function as a calling convention.
+`Blob` can be added as a calling convention to any function.
 The Blob calling convention can be described as an idiomatic "inline" calling convention.
 
 ```
