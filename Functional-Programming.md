@@ -3,8 +3,8 @@ When using functional programming in applied contexts it often becomes necessary
 
 # Closures
 
-Implementation of closures is currently waiting for representation selection for closures.
-Garbage Collection is also sort of necessary for closures to work properly.
+Open [Data Representation for Closures](https://github.com/andrew-johnson-4/lambda-mountain/issues/341)
+Open [Calling Convention for Higher Order Functions](https://github.com/andrew-johnson-4/lambda-mountain/issues/550)
 
 # Evaluation Order
 
@@ -13,5 +13,6 @@ The compiler itself is eager, but that doesn't mean your code needs to be the sa
 
 # Gradual Typing
 
-There is an open ticket for implicit coercions, which could be used to implement Gradual Typing.
+[Implicit Coercions](https://github.com/andrew-johnson-4/lambda-mountain/issues/772)
+Implicit Coercions could be used to implement Gradual Typing.
 
