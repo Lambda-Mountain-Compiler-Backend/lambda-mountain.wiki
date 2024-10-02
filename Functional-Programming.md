@@ -3,7 +3,8 @@ When using functional programming in applied contexts it often becomes necessary
 
 # Closures
 
-Implementation of closures is currently blocked waiting on the implementation of parametric polymorphism for data classes and functions.
+Implementation of closures is currently waiting for representation selection for closures.
+Garbage Collection is also sort of necessary for closures to work properly.
 
 # Evaluation Order
 
