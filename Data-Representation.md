@@ -1,9 +1,8 @@
-The same data may be represented in multiple ways across multiple storage schemes.
-LM provides typesafe utilities to specify when a specific data representation is expected or when a transformation is needed.
+All types, including Datatypes, only exist within the type system. Whenever a piece of code tries to construct, access, or otherwise manipulate a piece of data it needs to be *projected* out to create a code fragment. This process is called "representation selection". Representation Selection is mostly handled by the standard library, however there is room for customization or replacement with alternative schemes if you feel so inclined.
 
 ### Storage Schemes
 
-Currently supported storage schemes are `Constant`, `Reg8`, `Reg16`, `Reg32`, `Reg64`, `StackVariable`, `LocalVariable`, and `GlobalVariable`.
+Default storage schemes are `Constant`, `Reg8`, `Reg16`, `Reg32`, `Reg64`, `StackVariable`, `LocalVariable`, and `GlobalVariable`.
 Constants are known at compile time and don't require runtime storage until they need to be constructed.
 Registers are either 8 bit, 16 bit, 32 bit, or 64 bit registers.
 Stack Variables are memory locations referenced relative to the stack pointer.
