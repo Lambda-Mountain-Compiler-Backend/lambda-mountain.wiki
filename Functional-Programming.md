@@ -3,8 +3,8 @@ When using functional programming in applied contexts it often becomes necessary
 
 # Closures
 
-Open [Data Representation for Closures](https://github.com/andrew-johnson-4/lambda-mountain/issues/341)
-Open [Calling Convention for Higher Order Functions](https://github.com/andrew-johnson-4/lambda-mountain/issues/550)
+* Open [Data Representation for Closures](https://github.com/andrew-johnson-4/lambda-mountain/issues/341)
+* Open [Calling Convention for Higher Order Functions](https://github.com/andrew-johnson-4/lambda-mountain/issues/550)
 
 # Evaluation Order
 
