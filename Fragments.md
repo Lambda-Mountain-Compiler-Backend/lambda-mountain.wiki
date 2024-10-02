@@ -2,7 +2,7 @@ Fragments are the main data structure in the compiler used to represent code obj
 A Fragment is modelled as a map from Strings to S-Expressions.
 
 Fragments are available transparently to the type-system, compiler, AND the programmer.
-Fragments may be used to model a wide variety of code objects, so the data structure is fundamentally dynamic.
+Fragments may be extended by the programmer, so the internal data structure is fundamentally dynamic.
 
 ### What is a Blob?
 
