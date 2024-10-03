@@ -20,7 +20,7 @@
 
 ### Mascot
 
-Doby was a donkey that refused to cross a bridge on the way back from a camping trek.
+Doby was a mule that refused to cross a bridge on the way back from a camping trek.
 He was left for dead in the rough wilderness with winter approaching.
 Somehow he survived the whole winter under that bridge and was discovered by the game warden the next year.
 
