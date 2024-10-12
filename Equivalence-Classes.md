@@ -31,3 +31,9 @@ A Slot is a single Ground Type possibly with some parameters but nothing else.
 * `with-slot` add information
 * `with-only-slot` narrow information
 * `without-slot` remove information
+
+# Normal Form
+
+A type is said to be normalized when it contains only the minimal amount of information to uniquely identify itself.
+
+A type is said to be denormalized when it contains the maximum amount of information that can be strongly inferred from its normal form.
