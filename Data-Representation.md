@@ -3,7 +3,7 @@ All types, including datatypes, only exist within the type system. Whenever a pi
 ### Storage Schemes
 
 Default storage schemes are `Nil`, `Constant`, `Reg8`, `Reg16`, `Reg32`, `Reg64`, `StackVariable`, `LocalVariable`, and `GlobalVariable`.
-Nil does not contain any information, so no representation is required.
+Nil does not contain any information so no representation is required.
 Constants are known at compile time and don't require runtime storage until they need to be constructed.
 Registers are either 8 bit, 16 bit, 32 bit, or 64 bit registers.
 Stack Variables are memory locations referenced relative to the stack pointer.
