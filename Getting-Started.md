@@ -1,6 +1,6 @@
 # Requirements
 
-The compiler currently depends on x86-64 Linux system calls: `sys_open`, `sys_close`, `sys_read`, `sys_write`, `sys_exit`, `sys_brk`.
+A Linux x86-64 computer or virtual machine is required to compile with LM.
 
 # Installation
 
