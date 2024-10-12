@@ -1,4 +1,4 @@
-There are two similar features that LM Supports that initially may seem very similar to the end user but in implementation they are quite different.
+There are two similar features that LM supports that initially may seem very similar to the end user but in implementation they are quite different.
 
 ### What is an Open Type?
 
