@@ -23,4 +23,4 @@ LocalVariable:
 
 Here any `LocalVariable` fragment is associated with some constraints. The first datatype constraint requires that the datatype of the fragment is equal to x: this always unifies so the constraint is only used to grab more information from the type system. Next we expect that a fragment has an `.offset-from-base-pointer` field which is a signed integer. Finally, we expect that the datatype of the `LocalVariable` is the same as the known type at that address.
 
-Compiler bugs are annoying to work with, so LM introduced Typed Fragments to help resolve this potential confusion. When working with Typed Fragments, you can leverage the Type System to sanity check your code generation step, completely eliminating the potential for this class of errors.
+Compiler bugs are annoying to work with, so LM introduced Typed Fragments to help resolve this potential confusion. When working with Typed Fragments, you can leverage the Type System to sanity check your code generation step, completely eliminating the potential for many types of errors.
