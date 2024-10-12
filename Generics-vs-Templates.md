@@ -12,7 +12,8 @@ Languages such as Rust or Java take the generic approach to open types.
 Upon encountering a generic parameter, that type parameter will be weakened down to its minimal parameterized bound.
 To practically use generic type parameters, each type must be given constraints that specify what behavior will be available.
 
-For example `List<a>` might not be very useful because it will erase down to the bottom type `List<?>` which means that we know precisely nothing about the parameter and probably can't do anything useful with it.
+For example `List<a>` might not be very useful because it will erase down to the bottom type `List<?>`.
+This means that we know precisely nothing about the parameter and probably can't do anything useful with it.
 We don't even know the size of this type.
 
 However, by adding constraints we can specify how much information that we need about the type to use it.
