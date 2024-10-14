@@ -3,7 +3,7 @@ A Fragment is modelled as a map from Strings to S-Expressions.
 
 It is not wrong to think of a Fragment as only a data structure that maps Strings to S-Expressions. However, in LM programming, there is also the implicit interaction between Fragments and the LM Type System.
 
-### Consider, What is a Local Variable?
+To demonstrate the interaction between fragments and type, consider: what is a Local Variable?
 
 The definition of a Local Variable may depend on several things:
 * what compiler and what language are you working with
