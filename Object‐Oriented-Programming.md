@@ -24,7 +24,7 @@ This is considered a hard error in many languages.
     D
 ```
 
-In LM all subtype relationships can be expanded into plural type notation.
+In LM all subtype relations can be expanded into plural type notation.
 
 ```
 A
