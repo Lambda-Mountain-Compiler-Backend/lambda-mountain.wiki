@@ -72,6 +72,9 @@ When a Type carries a proposition, in order to soundly fulfill that proposition 
 1) The typed memory region carries the proposition's name (for example `List::Sorted`)
 2) The name is only given to regions that satisfy the propositions semantic conditions (`List::Sorted` lists are sorted)
 
+Condition 1 is already working in the type system, however condition 2 will require some significant work.
+This feature is a prerequisite for fully certified builds.
+
 ## Guarantees
 
 Type Inference is Strongly Normalizing and Decidable as long as all overloaded functions are given explicit type annotations.
