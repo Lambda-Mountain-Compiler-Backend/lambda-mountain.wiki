@@ -65,6 +65,13 @@ Sometimes it is necessary to include more information about a type than just its
 For example, representation is important for an assembler to know whether the type is stored as a `LocalVariable` or a `GlobalVariable`.
 Plural Types allow us to pour all of this information into a type "soup" that spreads that information as necessary.
 
+## Logical Propositions
+
+Nominal Types can be associated with logical properties.
+When a Type carries a proposition, in order to soundly fulfill that proposition two things need to be independently proven:
+1) The typed memory region carries the proposition's name (for example `List::Sorted`)
+2) The name is only given to regions that satisfy the propositions semantic conditions (`List::Sorted` lists are sorted)
+
 ## Guarantees
 
 Type Inference is Strongly Normalizing and Decidable as long as all overloaded functions are given explicit type annotations.
