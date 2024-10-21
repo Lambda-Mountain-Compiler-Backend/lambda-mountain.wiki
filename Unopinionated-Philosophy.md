@@ -151,7 +151,14 @@ If your favorite character is missing then take that up with the Unicode Consort
 
 ### Barrier Aggression
 
-Fork LM please. 
-Fork twice if you can.
+Aside from bare-minimum respect for copyleft law, LM is an anti-centralized project.
 If you want to participate in the LM community be prepared to work with people who only share 15% of your codebase.
 Look for common ground and stay positive or you might be disappointed with how work happens here.
+
+When encountering even the smallest shared code snippet that you don't fully endorse, just fork it.
+Fork LM please. 
+Fork twice if you can.
+When more diversity of thought is applied to consider the benefits and disadvantages of code interfaces,
+the result tends towards more mathematically precise language and design.
+This precise language is precisely what we strive for in LM core.
+
