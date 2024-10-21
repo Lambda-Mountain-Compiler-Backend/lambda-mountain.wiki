@@ -148,3 +148,10 @@ Clear readable code should be fast and the language should be designed with that
 LM *programs* can use any character encoding that they want.
 However, LM *source* files must be utf-8 encoded.
 If your favorite character is missing then take that up with the Unicode Consortium.
+
+### Barrier Aggression
+
+Fork LM please. 
+Fork twice if you can.
+If you want to participate in the LM community be prepared to work with people who only share 15% of your codebase.
+Look for common ground and stay positive or you might be disappointed with how work happens here.
