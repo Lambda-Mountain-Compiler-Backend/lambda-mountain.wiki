@@ -10,7 +10,7 @@ It is a "dynamic" language without static types.
 ## Simply Typed Lambda Calculus
 
 Types can help distinguish terms and their intended purpose.
-Each type is a simple name or ordinal with no internal structure, or an arrow type.
+Each type is a simple name or an arrow.
 
 ```
 1 : Integer
