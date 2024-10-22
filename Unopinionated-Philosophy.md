@@ -158,7 +158,7 @@ Look for common ground and stay positive or you might be disappointed with how w
 When encountering even the smallest shared code snippet that you don't fully endorse, just fork it.
 Fork LM please. 
 Fork twice if you can.
-When more diversity of thought is applied to consider the benefits and disadvantages of code interfaces,
+When more diversity of thought is applied to consider the code interfaces,
 the result tends towards more mathematically precise language and design.
 This precise language is precisely what we strive for in LM core.
 
