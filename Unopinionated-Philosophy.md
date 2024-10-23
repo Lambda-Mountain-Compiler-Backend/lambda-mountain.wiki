@@ -76,7 +76,7 @@ We welcome all security related communications publicly or privately at your dis
 
 ### Dog Fooding
 
-LM wants to be supportive of all other language projects, however we also want to build all our tools on top of LM.
+LM wants to be supportive of all other language projects, however we also want to build all of our tools on top of LM.
 The main reason for this is called "dog fooding".
 When developers eat the dog-food that they serve, then they learn whether it is good or bad.
 Then the dog-food gets better, because developers are incentivized to make it so.
