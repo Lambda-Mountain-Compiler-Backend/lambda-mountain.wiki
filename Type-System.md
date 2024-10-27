@@ -72,4 +72,7 @@ This feature is a prerequisite for fully certified builds.
 ## Guarantees
 
 Type Inference is Strongly Normalizing and Decidable as long as all overloaded functions are given explicit type annotations.
+
+Type inference will continue until data representation is unambiguous. If representation cannot be inferred then a hard error will be raised.
+
 Practically, this means that all type inference can happen at compile time with no "infinite loops" during the type checking.
