@@ -1,0 +1,42 @@
+The word meditation comes from the Latin term meditatum, which means "to ponder". [1]
+
+### Meditation Modules
+
+Inside the LM compiler a meditation is a logically independent module of code that contributors are encouraged to examine, consider, and improve.
+This practice encourages contributors to constantly reconsider every aspect of the compiler internals and view nothing as constant or "finished".
+
+### Existing Modules
+
+* Terms [Core]
+* Types [Core]
+* Preprocessor [Core]
+* Type Inference [Core]
+* C Frontend
+* LM Frontend
+* LSTS Frontend
+* C Backend
+* Numbers [Lib]
+* Strings [Lib]
+* Tuples [Lib]
+* Lists/Arrays [Lib]
+* Sets/Maps [Lib]
+* S-Expressions [Lib]
+* Input/Output [Lib]
+* Macros [Lib]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1. https://positivepsychology.com/history-of-meditation/
