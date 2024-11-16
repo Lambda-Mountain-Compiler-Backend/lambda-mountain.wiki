@@ -11,10 +11,10 @@ This practice encourages contributors to constantly reconsider every aspect of t
 * Types [Core]
 * Preprocessor [Core]
 * Type Inference [Core]
-* C Frontend
-* LM Frontend
-* LSTS Frontend
-* C Backend
+* C Frontend [Plugin]
+* LM Frontend [Plugin]
+* LSTS Frontend [Plugin]
+* C Backend [Plugin]
 * Numbers [Lib]
 * Strings [Lib]
 * Tuples [Lib]
