@@ -12,7 +12,7 @@ To start work on a module a contributor should
 * find something in the codebase that displeases them
 * design a plan to address that issue
 * consider the cost of any additions vs the value of the fix
-* if the change is a net positive, then go ahead and implement it
+* _propose_ the changes (don't just implement it, unless you don't mind having the work potentially disapproved)
 
 ### Existing Modules
 
