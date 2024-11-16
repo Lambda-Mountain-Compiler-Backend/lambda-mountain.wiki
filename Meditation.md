@@ -24,19 +24,6 @@ This practice encourages contributors to constantly reconsider every aspect of t
 * Input/Output [Lib]
 * Macros [Lib]
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+### Citations
 
 1. https://positivepsychology.com/history-of-meditation/
