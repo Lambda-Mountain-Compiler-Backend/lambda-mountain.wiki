@@ -16,6 +16,7 @@
 * [Coding Conventions](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Coding-Conventions)
 * [Equivalence Classes](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Equivalence-Classes)
 * [Metrics and Objective Functions](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Metrics-and-Objective-Functions)
+* [Meditation Modules](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Meditation)
 * [Versions and Release Train Schedule](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Versions-and-Release-Schedule)
 
 ### Mascot
