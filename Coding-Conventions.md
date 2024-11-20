@@ -18,3 +18,10 @@ Examples of Indexes in the compiler would be `LIB/default.lm` or `LIB/default-mi
 A Unit File is an LM program fragment that defines an individual globally bound term such as a function.
 If each function definition is given its own separate file then diff version control may work better than otherwise.
 Proper usage of both the Library Card System and Unit Files will prevent 100% of merge conflicts.
+
+### To Each His Own Convention
+
+LM Core is for compiling code.
+LM Core is not for enforcing coding standards.
+There is a plugin system in LM to add additional lint steps; please use these, but don't ask for your convention to become core.
+If it doesn't affect the meaning of code, then it doesn't belong in core.
