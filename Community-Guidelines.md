@@ -1,6 +1,13 @@
 The LM community aims to be inclusive, but not smothering or over-bearing.
 When you are ready to interact with the larger community, here are some guidelines to set you up for success.
 
+### Respect Each Other And Each Others Time
+
+LM is a loosely knit community.
+In such a diverse community it is important to set expectations to prevent us from wasting each others time.
+The most important resource in the LM community is the community members.
+Please try to be respectful of others and expect others to be respectful of you.
+
 ### Fair Interactions
 
 LM aims to provide a compiler backend that addresses the NxM problem of language frontends vs language backends.
@@ -19,6 +26,4 @@ When proposing to add support for a new frontend or a new backend, please consid
 When moving forward with a new plugin:
 * make sure that there are regression tests that cover the feature and library dependencies
 
-The goal of these specific conventions is to prevent us from wasting each others time.
-The most important resource in the LM community is the community members.
-Please try to be respectful of others and expect others to be respectful of you.
+
