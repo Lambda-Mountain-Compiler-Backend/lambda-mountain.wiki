@@ -10,6 +10,8 @@ Please try to be respectful of others and expect others to be respectful of you.
 
 ### Fair Interactions
 
+LM Core aims to create an environment where all stakeholders can build and thrive.
+
 LM aims to provide a compiler backend that addresses the NxM problem of language frontends vs language backends.
 The LM project is written in LM and LSTS, but we try to avoid favoritism towards those languages.
 Similarly the LM project currently depends on an ANSI C backend, but we try to limit the effect of those dependencies.
