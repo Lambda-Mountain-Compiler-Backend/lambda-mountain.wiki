@@ -28,7 +28,7 @@ When proposing to add support for a new frontend or a new backend, please consid
 When moving forward with a new plugin:
 * make sure that there are regression tests that cover the feature and library dependencies
 
-### Unlike [net]-script
+### Unlike [Net]Script
 
 The first "language" to become widely adopted on internet browsers is what we now call JavaScript.
 While JS was being developed there was a corporate arms-race to add features but also to break the competitors interpreter.
