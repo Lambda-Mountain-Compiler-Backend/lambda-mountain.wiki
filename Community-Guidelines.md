@@ -30,7 +30,7 @@ When moving forward with a new plugin:
 
 ### Unlike [Net]Script
 
-The first "language" to become widely adopted on internet browsers is what we now call JavaScript.
+The first programming language to become widely adopted on internet browsers is what we now call JavaScript.
 While JS was being developed there was a corporate arms-race to add features but also to break the competitors interpreter.
 This mine-laying and sabotage created the often unfortunate feature set that we now call ECMAScript.
 
