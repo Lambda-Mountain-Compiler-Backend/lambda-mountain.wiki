@@ -14,7 +14,7 @@ LM Core aims to create an environment where all stakeholders can build and thriv
 
 LM aims to provide a compiler backend that addresses the NxM problem of language frontends vs language backends.
 The LM project is written in LM and LSTS, but we try to avoid favoritism towards those languages.
-Similarly the LM project currently depends on an ANSI C backend, but we try to limit the effect of those dependencies.
+Similarly the LM project currently depends on an ANSI C backend and Posix APIs, but we try to limit the effect of those dependencies.
 LM aims to be nothing more than a __fast__ __well-typed__ macro assembler built on top of the logic of __System F<: with Specialization__.
 
 When proposing to add support for a new frontend or a new backend, please consider:
