@@ -11,7 +11,7 @@ LM aims to be nothing more than a __fast__ __well-typed__ macro assembler built 
 When proposing to add support for a new frontend or a new backend, please consider:
 * who is going to write the new plugin?
 * who is going to maintain the new plugin?
-* does the plugin even need to be hosted inside the LM Core project? (independence and self-reliance are positive virtues)
+* does the plugin even need to be hosted inside the LM Core project? (can it live in an independent project?)
 * does the plugin require a code-commitment as to how things are structured inside LM Core?
 * what LM features does the plugin depend on?
 * what LM libraries does the plugin depend on?
