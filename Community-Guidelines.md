@@ -37,3 +37,12 @@ This mine-laying and sabotage created the often unfortunate feature set that we 
 If LM contributors were transported back to that time, we may not be sure what to do differently.
 However, we are here now, and on friendly terms;
 so let's build something nice together.
+
+### Code > Commentary
+
+In order to encourage a developer mindset, sometimes collaborators may be asked to provide a working example of a proposed feature or change.
+These "development" branches may potentially fail or be rejected during further discussion; that is OK.
+
+For example, an early development change considered using only SmartStrings inside the compiler instead of CStrings.
+This had an unexpectedly severe negative performance impact, so the changes were abandoned.
+This outcome was unforeseeable until the code was already written.
