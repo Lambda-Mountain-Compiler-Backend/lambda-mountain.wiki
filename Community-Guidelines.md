@@ -46,3 +46,6 @@ These "development" branches may potentially fail or be rejected during further 
 For example, an early development change considered using only SmartStrings inside the compiler instead of CStrings.
 This had an unexpectedly severe negative performance impact, so the changes were abandoned.
 This outcome was unforeseeable until the code was already written.
+
+The "Code > Commentary" principle is intended to prevent language designers from becoming detached from reality,
+which can easily happen if we are not careful.
