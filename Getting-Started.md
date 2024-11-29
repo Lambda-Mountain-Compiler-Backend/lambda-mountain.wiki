@@ -10,7 +10,7 @@ Compile and install it.
 ```sh
 git clone https://github.com/andrew-johnson-4/lambda-mountain.git
 cd lambda-mountain
-sudo make install
+make install
 ```
 
 # Hello World
