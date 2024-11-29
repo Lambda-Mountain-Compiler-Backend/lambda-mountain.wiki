@@ -15,22 +15,19 @@ sudo make install
 
 # Hello World
 
-In a file `hello_world.lm` put a main function
+In a file `hello_world.lsts` put a main function
 
 ```λ☶
 import LIB/default.lm;
 
-main := λ.(
-   print 'hello_world_s
-);
+print("hello world");
 ```
 
 Compile `hello_world` from a shell
 
 ```λ☶
-lm -o hello_world.s hello_world.lm
-as -o hello_world.o hello_world.s
-ld -o hello_world   hello_world.o
+lm hello_world.lsts -o hello_world.c 
+cc hello_world.c -o hello_world 
 ```
 
 Run the result
