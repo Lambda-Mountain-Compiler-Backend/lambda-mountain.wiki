@@ -8,6 +8,7 @@
 * [Community Guidelines](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Community-Guidelines)
 * [Unopinionated Philosophy](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy)
 * [Getting Started](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Getting-Started)
+* [Syntax Cheatsheet](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Syntax-Cheatsheet)
 * [Type System](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Type-System)
 * [Fragments](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Fragments)
 * [Functional Programming](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Functional-Programming)
