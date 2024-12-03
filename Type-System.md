@@ -53,12 +53,6 @@ $$abstraction \quad \frac{\Gamma \vdash a:A \quad \Gamma \vdash b:B \quad \Gamma
 
 $$application \quad \frac{\Gamma \vdash f:(A \to B) + (C \to D) + (X \to Y) \quad \Gamma \vdash x:A + X \quad f(x)}{\Gamma \vdash f(x):B + Y}$$
 
-## Plural Types
-
-Sometimes it is necessary to include more information about a type than just its normal data type.
-For example, representation is important for an assembler to know whether the type is stored as a `LocalVariable` or a `GlobalVariable`.
-Plural Types allow us to pour all of this information into a type "soup" that spreads that information as necessary.
-
 ## Logical Propositions
 
 Nominal Types can be associated with logical properties.
