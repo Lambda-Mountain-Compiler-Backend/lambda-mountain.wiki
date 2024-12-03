@@ -13,7 +13,6 @@
 * [Functional Programming](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Functional-Programming)
 * [Object-Oriented Programming](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Object%E2%80%90Oriented-Programming)
 * [Generics vs Templates](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Generics-vs-Templates)
-* [Data Representation](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Data-Representation)
 * [Coding Conventions](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Coding-Conventions)
 * [Equivalence Classes](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Equivalence-Classes)
 * [Metrics and Objective Functions](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Metrics-and-Objective-Functions)
