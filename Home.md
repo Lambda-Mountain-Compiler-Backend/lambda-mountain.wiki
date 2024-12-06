@@ -22,7 +22,7 @@
 ### λ☶ Name Origin
 
 Lambda (λ) indicates a model of computation up to System F<:.
-Mountain (☶) indicates how Specialization can be structured;
+Mountain (☶) indicates how Specialization can be structured:
 well designed puns can lead to asymptotically different inference performance.
 
 ### Mascot
