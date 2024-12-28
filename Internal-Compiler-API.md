@@ -1,0 +1,14 @@
+If you want to write a plugin for LM, then it may be necessary to interface with compiler objects.
+These APIs presented here are stable and will be supported by their nominal type signature.
+
+If something is not presented here in the type signature, it may not be stable.
+For example, destructuring types used in these functions may be unstable.
+
+# Apply
+
+Simple function application can be fairly complicated when considering all of the various inference rules present in the type system.
+The "apply" set of functions take function types and argument types to produce return types, providing a unified interface for inference.
+
+```
+let apply(functions-type: Type, arguments-type: Type): Type;
+```
