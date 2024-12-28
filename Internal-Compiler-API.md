@@ -22,3 +22,12 @@ let t1(tag: CString, p1: Type): Type;
 let t2(tag: CString, p1: Type, p2: Type): Type;
 let t3(tag: CString, p1: Type, p2: Type, p3: Type): Type;
 ```
+
+# Type Normalization
+
+Types have a normal form with minimal information, and a denormal form with maximal information.
+
+```
+let normalize(tt: Type): Type;
+let denormalize(tt: Type): Type;
+```
