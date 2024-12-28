@@ -31,3 +31,12 @@ Types have a normal form with minimal inferable information, and a denormal form
 let normalize(tt: Type): Type;
 let denormalize(tt: Type): Type;
 ```
+
+# Unification
+
+Unification is a process by which type information is compared or merged.
+
+```
+let can-unify(supertype: Type, subtype: Type): Bool;
+let unify(supertype: Type, subtype: Type): Bool;
+```
