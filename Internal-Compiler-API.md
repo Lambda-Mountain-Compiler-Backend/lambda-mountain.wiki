@@ -1,7 +1,7 @@
 If you want to write a plugin for LM, then it may be necessary to interface with compiler objects.
 These APIs presented here are stable and will be supported by their nominal type signature.
 
-If something is not present here in the type signature, it may not be stable.
+If something is not present here in the type signature, then it may not be stable.
 For example, destructuring types used in these functions may be unstable.
 
 # Apply
