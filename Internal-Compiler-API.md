@@ -25,7 +25,7 @@ let t3(tag: CString, p1: Type, p2: Type, p3: Type): Type;
 
 # Type Normalization
 
-Types have a normal form with minimal inferrable information, and a denormal form with maximal inferrable information.
+Types have a normal form with minimal inferable information, and a denormal form with maximal inferable information.
 
 ```
 let normalize(tt: Type): Type;
