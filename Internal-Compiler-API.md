@@ -35,6 +35,7 @@ let denormalize(tt: Type): Type;
 # Unification
 
 Unification is a process by which type information is compared or merged.
+The "can-unify" function is much faster than the "unify" function.
 
 ```
 let can-unify(supertype: Type, subtype: Type): Bool;
