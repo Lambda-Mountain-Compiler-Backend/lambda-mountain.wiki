@@ -26,10 +26,12 @@ let t3(tag: CString, p1: Type, p2: Type, p3: Type): Type;
 # Type Normalization
 
 Types have a normal form with minimal inferable information, and a denormal form with maximal inferable information.
+Super-normal form refers to the type of a left-hand-side binding such as a variable.
 
 ```
 let normalize(tt: Type): Type;
 let denormalize(tt: Type): Type;
+let supernormalize(tt: Type): Type;
 ```
 
 # Unification
