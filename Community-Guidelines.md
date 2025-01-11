@@ -43,22 +43,6 @@ Herein lies one of the fundamental technical contributions of LM, which is an ab
 Diverse tools and architectures create arbitrary hurdles to software development.
 LM provides the ability to declare architecture-specific concerns without burdening other programmers with more tedium or pain.
 
-### Much Like C
-
-C is a portable assembler, and does a pretty good job at that.
-LM is a portable assembler, and tries to do a better job at that.
-
-Things removed from C
-* weird syntax and AST quirks
-* text-based preprocessor
-
-Things added to C
-* specialization
-* hygienic macros
-* functionally sound type system
-* generics / templates
-* truly platform agnostic output (MP3 / HTML / etc.)
-
 ### Code > Commentary
 
 In order to encourage a developer mindset, sometimes collaborators may be asked to provide a working example of a proposed feature or change.
