@@ -65,3 +65,9 @@ This outcome was not foreseeable until the code was already written.
 
 The "Code > Commentary" principle is intended to prevent language designers from becoming detached from reality,
 which can easily happen if we are not careful.
+
+### "Personal Canon" Standardization
+
+Instead of deferring to one specific source of authority to determine what is or is not standards compliant, LM encourages a "personal canon" approach.
+When considering whether something is standard, ask yourself whether it should be, and then go with that determination.
+The community "standard" exists explicitly to support the *widest* variety of personal canons.
