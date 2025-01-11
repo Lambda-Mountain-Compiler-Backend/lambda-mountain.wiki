@@ -57,7 +57,7 @@ Things added to C
 * hygienic macros
 * functionally sound type system
 * generics / templates
-* truly platform agnostic output (how about compiling an MP3 file? can C do that?)
+* truly platform agnostic output (MP3 / HTML / etc.)
 
 ### Code > Commentary
 
