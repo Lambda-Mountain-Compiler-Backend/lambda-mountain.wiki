@@ -16,6 +16,22 @@ LM provides high-level abstractions that may be familiar from Functional or OOP 
 However, nothing is provided that can't be removed by the programmer.
 Abstraction is a burden that always needs to justify its cost.
 
+### Much Like C
+
+C is a portable assembler, and does a pretty good job at that.
+LM is a portable assembler, and tries to do a better job at that.
+
+Things removed from C
+* weird syntax and AST quirks
+* text-based preprocessor
+
+Things added to C
+* specialization
+* hygienic macros
+* functionally sound type system
+* generics / templates
+* truly platform agnostic output (MP3 / HTML / etc.)
+
 ### Libraries Exist to Support Common Transformations
 
 The most opinionated that λ☶ will ever be is to decide what libraries to support and encourage.
