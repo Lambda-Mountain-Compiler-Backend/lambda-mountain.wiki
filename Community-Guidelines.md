@@ -44,7 +44,7 @@ C is a portable assembler, and does a pretty good job at that.
 LM is a portable assembler, and tries to do a better job at that.
 
 Things removed from C
-* weird AST quirks
+* weird syntax and AST quirks
 * text-based preprocessor
 
 Things added to C
