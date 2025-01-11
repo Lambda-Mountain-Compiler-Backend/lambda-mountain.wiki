@@ -38,6 +38,21 @@ If LM contributors were transported back to that time, we may not be sure what t
 However, we are here now, and on friendly terms;
 so let's build something nice together.
 
+### Much Like C
+
+C is a portable assembler, and does a pretty good job at that.
+LM is a portable assembler, and tries to do a better job at that.
+
+Things removed from C
+* weird AST quirks
+* text-based preprocessor
+
+Things added to C
+* hygienic macros
+* functionally sound type system
+* generics / templates
+* truly platform agnostic output (how about compiling an MP3 file? can C do that?)
+
 ### Code > Commentary
 
 In order to encourage a developer mindset, sometimes collaborators may be asked to provide a working example of a proposed feature or change.
