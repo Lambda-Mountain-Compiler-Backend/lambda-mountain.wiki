@@ -38,7 +38,7 @@ If LM contributors were transported back to that time, we may not be sure what t
 However, we are here now, and on friendly terms;
 so let's build something nice together.
 
-What history has taught moving forward is that corporations like to deliberately break stuff that may be of use to their competitors.
+What history has taught us moving forward is that corporations like to deliberately break stuff that may be of use to their competitors.
 Herein lies one of the fundamental technical contributions of LM, which is an ability to "mine sweep" effectively.
 Diverse tools and architectures create arbitrary hurdles to software development.
 LM provides the ability to declare architecture-specific concerns without burdening other programmers with more tedium or pain.
