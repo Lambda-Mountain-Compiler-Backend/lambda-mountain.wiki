@@ -67,7 +67,7 @@ This feature is a prerequisite for fully certified builds.
 
 A lot of novel type systems can be expressed as Phi Types.
 The term "Phi Type" comes from the more widely recognized Phi Functions in Single Static Assignment form.
-A Phi Function is used to merge to variables coming from two separate parent code paths.
+A Phi Function is used to merge variables coming from two separate parent code paths.
 A Phi Type is similarly used to merge types coming from two separate parent code paths.
 
 Example:
