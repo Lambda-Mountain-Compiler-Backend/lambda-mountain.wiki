@@ -79,3 +79,6 @@ becomes
 $$\frac{if \quad condition \quad then \quad truecase \quad else \quad falsecase}{φ(truecase,falsecase)}$$
 
 so only a new phi function needs to be defined.
+
+Phi types can also have state transitions decorated onto the inference graph.
+For example the `fclose` function will cause a state transition from `FileState::Open` to `FileState::Closed`.
