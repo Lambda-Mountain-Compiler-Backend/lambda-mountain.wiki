@@ -62,3 +62,20 @@ When a Type carries a proposition, in order to soundly fulfill that proposition 
 
 Condition 1 is already working in the type system, however condition 2 will require some significant work.
 This feature is a prerequisite for fully certified builds.
+
+## Phi Types
+
+A lot of novel type systems can be expressed as Phi Types.
+The term "Phi Type" comes from the more widely recognized Phi Functions in Single Static Assignment form.
+A Phi Function is used to merge to variables coming from two separate parent code paths.
+A Phi Type is similarly used to merge types coming from two separate parent code paths.
+
+Example:
+
+$$\frac{if \quad condition \quad then \quad truecase \quad else \quad falsecase}{logically \quad merge \quad truecase \quad and \quad falsecase}$$
+
+becomes
+
+$$\frac{if \quad condition \quad then \quad truecase \quad else \quad falsecase}{φ(truecase,falsecase)}$$
+
+so only a new phi function needs to be defined.
