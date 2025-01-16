@@ -10,6 +10,7 @@ Set operations are used to manipulate objects and their classes. Some common ope
 * `with-only-<class>` add & normalize information (strong)
 * `guess-only-<class>` add & normalize information (weak)
 * `has-<class>` query whether information is present (strong)
+* `is-<class>` query whether conjugate satisfies a predicate (strong)
 
 # Type Classes
 
