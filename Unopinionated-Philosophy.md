@@ -16,7 +16,7 @@ LM provides high-level abstractions that may be familiar from Functional or OOP 
 However, nothing is provided that can't be removed by the programmer.
 Abstraction is a burden that always needs to justify its cost.
 
-### Compile Time Abstractions Are Much Cheaper Than Runtime Abstractions
+### Compile-Time Abstraction > Runtime Abstraction
 
 LM explicitly encourages the compiler to take on responsibility for generating good code objects.
 If LM can do more, then that often means the resulting code can do less.
