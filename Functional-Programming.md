@@ -14,8 +14,9 @@ Between these two representations, we find that most mathematical ideas can be e
 
 ### Closures
 
-* Open [Data Representation for Closures](https://github.com/andrew-johnson-4/lambda-mountain/issues/341)
-* Open [Calling Convention for Higher Order Functions](https://github.com/andrew-johnson-4/lambda-mountain/issues/550)
+* Closed [Data Representation for Closures](https://github.com/andrew-johnson-4/lambda-mountain/issues/341)
+* Closed [Calling Convention for Higher Order Functions](https://github.com/andrew-johnson-4/lambda-mountain/issues/550)
+* Open [Pack / Unpack Closures](https://github.com/andrew-johnson-4/lambda-mountain/issues/1198)
 
 ### Evaluation Order
 
