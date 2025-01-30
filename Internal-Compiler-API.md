@@ -4,6 +4,15 @@ These APIs presented here are stable and will be supported by their nominal type
 If something is not present here in the type signature, then it may not be stable.
 For example, destructuring types used in these functions may be unstable.
 
+### Type Definitions
+
+Types here should be treated as **opaque**, even if they are not defined as explicitly opaque.
+
+```
+type Type;
+type TContext;
+```
+
 ### Apply
 
 Simple function application can be fairly complicated when considering all of the various inference rules present in the type system.
