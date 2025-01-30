@@ -46,7 +46,7 @@ let .r(tt: Type, i: U64): Type; # ...
 ### Type Normalization
 
 Types have a normal form with minimal inferable information, and a denormal form with maximal inferable information.
-Super-normal form refers to the type of a left-hand-side binding such as a variable.
+Super-normal form refers to the type of a left-hand-side binding such as a variable, which may discard some information.
 
 ```
 let normalize(tt: Type): Type;
