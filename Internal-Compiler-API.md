@@ -4,7 +4,7 @@ These APIs presented here are stable and will be supported by their nominal type
 If something is not present here in the type signature, then it may not be stable.
 For example, destructuring types used in these functions may be unstable.
 
-# Apply
+### Apply
 
 Simple function application can be fairly complicated when considering all of the various inference rules present in the type system.
 The "apply" set of functions take function types and argument types to produce return types, providing a unified interface for inference.
@@ -13,7 +13,7 @@ The "apply" set of functions take function types and argument types to produce r
 let apply(functions-type: Type, arguments-type: Type): Type;
 ```
 
-# Type Constructors
+### Type Constructors
 
 Ground types have short-hand constructors.
 
@@ -23,7 +23,25 @@ let t2(tag: CString, p1: Type, p2: Type): Type;
 let t3(tag: CString, p1: Type, p2: Type, p3: Type): Type;
 ```
 
-# Type Normalization
+### Type Destructors
+
+
+
+```
+# Get type parameter, starting from right (r1) moving left (r2), (r3), (r4)
+let .r1(tt: Type): Type;
+let .r2(tt: Type): Type;
+let .r3(tt: Type): Type;
+let .r4(tt: Type): Type;
+
+# Get type parameter, starting from left (l1) moving left (l2), (l3), (l4)
+let .l1(tt: Type): Type;
+let .l2(tt: Type): Type;
+let .l3(tt: Type): Type;
+let .l4(tt: Type): Type;
+```
+
+### Type Normalization
 
 Types have a normal form with minimal inferable information, and a denormal form with maximal inferable information.
 Super-normal form refers to the type of a left-hand-side binding such as a variable.
@@ -34,7 +52,7 @@ let denormalize(tt: Type): Type;
 let supernormalize(tt: Type): Type;
 ```
 
-# Unification
+### Unification
 
 Unification is a process by which type information is compared or merged.
 
