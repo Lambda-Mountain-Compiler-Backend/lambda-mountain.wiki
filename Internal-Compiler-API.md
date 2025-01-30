@@ -33,14 +33,14 @@ let .l1(tt: Type): Type; # T<a,b,c,d> .l1 = a
 let .l2(tt: Type): Type; # T<a,b,c,d> .l2 = b
 let .l3(tt: Type): Type; # T<a,b,c,d> .l3 = c
 let .l4(tt: Type): Type; # T<a,b,c,d> .l4 = d
-let .l(tt: Type, i: U64): Type; # ...
+let .l(tt: Type, i: USize): Type; # ...
 
 # Get type parameter, starting from right (r1) moving left (r2), (r3), ...
 let .r1(tt: Type): Type; # T<a,b,c,d> .r1 = d
 let .r2(tt: Type): Type; # T<a,b,c,d> .r2 = c
 let .r3(tt: Type): Type; # T<a,b,c,d> .r3 = b
 let .r4(tt: Type): Type; # T<a,b,c,d> .r4 = a
-let .r(tt: Type, i: U64): Type; # ...
+let .r(tt: Type, i: USize): Type; # ...
 ```
 
 ### Type Normalization
