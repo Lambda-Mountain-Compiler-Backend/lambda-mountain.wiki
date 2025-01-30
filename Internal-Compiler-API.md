@@ -66,10 +66,9 @@ let supernormalize(tt: Type): Type;
 ### Unification
 
 Unification is a process by which type information is compared or merged.
+`can-unify` is much faster than `unify`.
 
 ```
 let can-unify(supertype: Type, subtype: Type): Bool;
 let unify(supertype: Type, subtype: Type): Maybe<TContext>;
-
-# can-unify is much faster than unify
 ```
