@@ -25,7 +25,7 @@ let t3(tag: CString, p1: Type, p2: Type, p3: Type): Type;
 
 ### Type Destructors
 
-
+Ground types have short-hand destructors.
 
 ```
 # Get type parameter, starting from right (r1) moving left (r2), (r3), (r4)
