@@ -28,17 +28,19 @@ let t3(tag: CString, p1: Type, p2: Type, p3: Type): Type;
 Ground types have short-hand destructors.
 
 ```
-# Get type parameter, starting from left (l1) moving left (l2), (l3), (l4)
-let .l1(tt: Type): Type;
-let .l2(tt: Type): Type;
-let .l3(tt: Type): Type;
-let .l4(tt: Type): Type;
+# Get type parameter, starting from left (l1) moving left (l2), (l3), ...
+let .l1(tt: Type): Type; # T<a,b,c,d> .l1 = a
+let .l2(tt: Type): Type; # T<a,b,c,d> .l2 = b
+let .l3(tt: Type): Type; # T<a,b,c,d> .l3 = c
+let .l4(tt: Type): Type; # T<a,b,c,d> .l4 = d
+let .l(tt: Type, i: U64): Type; # ...
 
-# Get type parameter, starting from right (r1) moving left (r2), (r3), (r4)
-let .r1(tt: Type): Type;
-let .r2(tt: Type): Type;
-let .r3(tt: Type): Type;
-let .r4(tt: Type): Type;
+# Get type parameter, starting from right (r1) moving left (r2), (r3), ...
+let .r1(tt: Type): Type; # T<a,b,c,d> .r1 = d
+let .r2(tt: Type): Type; # T<a,b,c,d> .r2 = c
+let .r3(tt: Type): Type; # T<a,b,c,d> .r3 = b
+let .r4(tt: Type): Type; # T<a,b,c,d> .r4 = a
+let .r(tt: Type, i: U64): Type; # ...
 ```
 
 ### Type Normalization
