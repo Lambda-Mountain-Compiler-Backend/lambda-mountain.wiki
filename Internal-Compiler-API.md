@@ -27,10 +27,15 @@ let apply(functions-type: Type, arguments-type: Type): Type;
 Ground types have short-hand constructors.
 
 ```
+# Ground Types
 let t1(tag: CString, p1: Type): Type;
 let t2(tag: CString, p1: Type, p2: Type): Type;
 let t3(tag: CString, p1: Type, p2: Type, p3: Type): Type;
 
+# Type Variables
+let tv(tag: CString, p1: Type, p2: Type, p3: Type): Type;
+
+# Conjunction
 let $"+"(lt: Type, rt: Type): Type;
 ```
 
