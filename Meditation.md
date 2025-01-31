@@ -21,7 +21,6 @@ To start work on a module a contributor should
 * Preprocessor [Core]
 * Type Inference [Core]
 * C Frontend [Plugin]
-* LM Frontend [Plugin]
 * LSTS Frontend [Plugin]
 * C Backend [Plugin]
 * Numbers [Lib]
