@@ -33,7 +33,7 @@ let t2(tag: CString, p1: Type, p2: Type): Type;
 let t3(tag: CString, p1: Type, p2: Type, p3: Type): Type;
 
 # Type Variables
-let tv(tag: CString, p1: Type, p2: Type, p3: Type): Type;
+let tv(tag: CString): Type;
 
 # Conjunction
 let $"+"(lt: Type, rt: Type): Type;
