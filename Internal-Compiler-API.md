@@ -35,7 +35,7 @@ let t3(tag: CString, p1: Type, p2: Type, p3: Type): Type;
 # Type Variables
 let tv(tag: CString): Type;
 
-# Any Types
+# Any Type
 let ta: Type;
 
 # Conjunction
