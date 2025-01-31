@@ -30,6 +30,8 @@ Ground types have short-hand constructors.
 let t1(tag: CString, p1: Type): Type;
 let t2(tag: CString, p1: Type, p2: Type): Type;
 let t3(tag: CString, p1: Type, p2: Type, p3: Type): Type;
+
+let $"+"(lt: Type, rt: Type): Type;
 ```
 
 ### Type Destructors
