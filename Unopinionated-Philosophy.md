@@ -19,7 +19,7 @@ Abstraction is a burden that always needs to justify its cost.
 ### Compile-Time Abstraction > Runtime Abstraction
 
 LM explicitly encourages the compiler to take on responsibility for generating good code objects.
-If LM can do more, then that often means the resulting code can do less.
+If LM can do more, then that often means the resulting object code can do less.
 
 ### Much Like C
 
