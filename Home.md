@@ -6,8 +6,8 @@
 
 ### Concepts
 * [Community Guidelines](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Community-Guidelines)
-* [Unopinionated Philosophy](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy)
 * [LSTS Language Reference](https://andrew-johnson-4.github.io/lsts-language-reference/)
+* [Unopinionated Philosophy](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy)
 * [Fragments](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Fragments)
 * [Functional Programming](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Functional-Programming)
 * [Object-Oriented Programming](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Object%E2%80%90Oriented-Programming)
