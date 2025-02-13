@@ -3,4 +3,4 @@ We try to conform to ANSI C standards but there are some places where interopera
 
 * C Code that compiles with a major C compiler should compile with LM
 * C Code can call out to other LM functions
-* C Code that calls LM can potentially use "punned" symbols
+* C Code that calls LM functions can potentially use "punned" symbols
