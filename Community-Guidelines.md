@@ -60,3 +60,10 @@ which can easily happen if we are not careful.
 Instead of deferring to one specific source of authority to determine what is or is not standards compliant, LM encourages a "personal canon" approach.
 When considering whether something is standard, ask yourself whether it should be, and then go with that determination.
 The community "standard" exists explicitly to support the *widest* variety of personal canons.
+
+### No Fiefdoms
+
+Once an organization starts to grow past a certain modest size, it is natural for hierarchies to start to form.
+Some take this opportunity to create an elevated position for themselves with "serfs" below them to do the actual work.
+LM attempts to reject these power structures, and will give equal authority to all contributors.
+That said, this is a chaotic project, and equal authority might not amount to much.
