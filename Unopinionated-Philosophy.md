@@ -37,6 +37,18 @@ Things added to C
 * generics / templates
 * truly platform agnostic output (MP3 / HTML / etc.)
 
+### Much like Perl
+
+LM is a living language.
+Learning LM should be more than just a chore, it should be mind opening.
+To get be a great language, however, we first need to be a good language.
+To get to be a good language, however, we first need to be a mediocre language.
+
+LM is definitely at the "mediocre" stage of development.
+There are lots of rough edges, but hopefully some of the potential will also show through.
+This is all part of being a living language.
+Things change, hopefully for the better.
+
 ### Libraries Exist to Support Common Transformations
 
 The most opinionated that λ☶ will ever be is to decide what libraries to support and encourage.
