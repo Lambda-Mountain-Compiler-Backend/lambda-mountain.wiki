@@ -76,7 +76,8 @@ This means that
 * Windows builds should be the same as Linux builds
 * `sudo` builds should be the same as user builds
 
-This principle only applies to hermetic builds. Non-hermetic scripts or code objects can be very platform dependent.
+This principle only applies to hermetic builds.
+Non-hermetic scripts or code objects can be very platform dependent.
 
 ### Standards
 
