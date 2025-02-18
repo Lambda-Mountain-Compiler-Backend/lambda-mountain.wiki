@@ -68,7 +68,7 @@ Some take this opportunity to create an elevated position for themselves with "s
 LM attempts to reject these power structures, and will give equal authority to all contributors.
 That said, this is a chaotic project, and equal authority might not amount to much.
 
-In practice what this means is that the meaning of "upstream" or "downstream" is not explicitly set by the community.
+In practice what this means is that "upstream" or "downstream" is not explicitly set by the community.
 You are currently reading from "andrew-johnson-4/lambda-mountain" because this is my personal branch.
 I don't claim any right over other forks beyond simple attribution and non-liability from the MIT License.
 Everyone is welcome and encouraged to fork, rewrite, obliterate anything here and turn it into a very different project.
