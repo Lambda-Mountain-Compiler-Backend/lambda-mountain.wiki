@@ -23,4 +23,4 @@ The `doby` tool also allows users to search for libraries that aren't available 
 
 ### Self Hosted
 
-Finally, if all else fails, you can manage libraries yourself.
+Finally, if all else fails, libraries can be managed independently.
