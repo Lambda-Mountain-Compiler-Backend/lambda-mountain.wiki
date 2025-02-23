@@ -5,11 +5,11 @@ The LM standard libraries provide convenient utilities to interact with various 
 The builtin functionality of the compiler is VERY minimal.
 For example, this does not even define variable assignment.
 
-### `minimal.lsts`
+### `LIB/minimal.lsts`
 
 The minimal library provides a small amount of features that enable the compiler to compile itself.
 
-### `default.lsts`
+### `LIB/default.lsts`
 
 The default library provides a variety of conveniences to interact with most system components.
 
