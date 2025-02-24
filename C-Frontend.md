@@ -11,6 +11,7 @@ Source location information may be added (this can be disabled).
 Nonstandard behavior may cause changes to the output code.
 
 Aside from these exceptions, the output C files should be byte identical to the original input.
+If you see an exception to this rule, please file a bug report.
 
 ### Nonstandard Behavior
 We try to conform to ANSI C standards but there are some places where interoperability with other LM code yields some non-standard behavior.
