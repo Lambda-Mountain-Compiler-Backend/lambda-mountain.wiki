@@ -5,6 +5,7 @@ LM now accepts C code to compile.
 The C Frontend for LM can optionally emit C code as a target.
 In this case, the C code should be *unchanged* from the original source file.
 
+LM does not handle preprocessing, so C code is only compared to original source *after* preprocessing has taken place.
 Whitespace may be added or removed.
 Source location information may be added (this can be disabled).
 Nonstandard behavior may cause changes to the output code.
