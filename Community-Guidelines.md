@@ -72,6 +72,6 @@ In practice what this means is that "upstream" or "downstream" is not explicitly
 You are currently reading from "andrew-johnson-4/lambda-mountain" because this is my personal branch.
 I don't claim any right over other forks beyond simple attribution and non-liability from the MIT License.
 Everyone is welcome and encouraged to fork, rewrite, or obliterate anything here and turn it into a very different project.
-When these changes are shared, I might like some of the new abstractions, and proceed to adopt those back into this codebase.
+When these changes are shared, then I might like some of the new abstractions, and proceed to adopt those back into this codebase.
 
 When streams or rivers "fork" it is also common for them to merge again downstream.
