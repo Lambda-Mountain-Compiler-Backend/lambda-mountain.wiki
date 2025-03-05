@@ -16,7 +16,7 @@ If you see an exception to this rule, please file a bug report.
 ### Nonstandard Behavior
 We try to conform to ANSI C standards but there are some places where interoperability with other LM code yields some non-standard behavior.
 
-* Generated C code attempts to be C99 compliant
+* Generated C code attempts to be compliant with older versions of C standards (i.e. C99 if possible)
    * this creates possible diversions from the "principle of unchanged"
 * C Code can call out to other LM functions
    * C Code that calls LM functions can potentially use "punned" symbols which need to be mangled
