@@ -18,6 +18,6 @@ We try to conform to ANSI C standards but there are some places where interopera
 
 * Generated C code attempts to be C99 compliant
    * this creates possible diversions from the "principle of unchanged"
-* C Code that compiles with a major C compiler should compile with LM
+   * therefore C Code that compiles with a major C compiler should compile with LM
 * C Code can call out to other LM functions
-* C Code that calls LM functions can potentially use "punned" symbols which need to be mangled
+   * C Code that calls LM functions can potentially use "punned" symbols which need to be mangled
