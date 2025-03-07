@@ -16,6 +16,21 @@ LM provides high-level abstractions that may be familiar from Functional or OOP 
 However, nothing is provided that can't be removed by the programmer.
 Abstraction is a burden that always needs to justify its cost.
 
+### Yak-herding Not Yak-shaving
+
+Yak-shaving is a computer science community term similar in usage to "going on a wild goose chase".
+The story starts with a small task, leading to a related dependent task, eventually leading to the Himalayas shaving a Yak.
+Yak-shaving is used to describe a dependency chain that was unintended, undesired, and effectively unrelated to the original task.
+
+However, the Himalayas can be quite nice this time of year.
+Also, Yaks are quite docile creatures and maybe you want to befriend a herd.
+Some people may enjoy tending to Yak business, who's to say no to that line of work.
+
+LM encourages active *cultivation* of dependency chains.
+Pay the man for some Yak hair and be on your way.
+Don't ask why the Yak herder chooses to lead such a humble life.
+Sometimes software dependencies are hairy, and we all need something to work on.
+
 ### Compile-Time Abstraction > Runtime Abstraction
 
 LM explicitly encourages the compiler to take on responsibility for generating good code objects.
