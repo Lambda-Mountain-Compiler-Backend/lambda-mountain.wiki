@@ -24,7 +24,7 @@ Yak-shaving is used to describe a dependency chain that was unintended, undesire
 
 However, the Himalayas can be quite nice this time of year.
 Also, Yaks are quite docile creatures and maybe you want to befriend a herd.
-Some people may enjoy tending to Yak business, who's to say no to that line of work.
+Some people may enjoy tending to Yak business, who's to deny that line of work.
 
 LM encourages active *cultivation* of dependency chains.
 Pay the man for some Yak hair and be on your way.
