@@ -90,7 +90,9 @@ The AST is starting to stabilize.
 ```
 let mk-lit(val: CString): AST;
 let mk-lit(val: SmartString): AST;
+
 let mk-var(val: CString): AST;
 let mk-var(val: SmartString): AST;
+
 let .ascript(t: AST, tt: Type): AST;
 ```
