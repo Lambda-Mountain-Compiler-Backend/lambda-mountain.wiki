@@ -94,5 +94,6 @@ let mk-lit(val: SmartString): AST;
 let mk-var(val: CString): AST;
 let mk-var(val: SmartString): AST;
 
+let mk-atype(tt: Type): AST;
 let .ascript(t: AST, tt: Type): AST;
 ```
