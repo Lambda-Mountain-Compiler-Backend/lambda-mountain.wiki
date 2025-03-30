@@ -55,7 +55,7 @@ Things added to C
 ### Much like Perl
 
 LM is a living language.
-Learning LM should be more than just a chore, it should be mind opening.
+Learning LM should be more than just a chore, it should be mind-opening.
 To get be a great language, however, we first need to be a good language.
 To get to be a good language, however, we first need to be a mediocre language.
 
