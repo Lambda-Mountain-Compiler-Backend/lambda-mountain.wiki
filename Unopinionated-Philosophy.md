@@ -56,7 +56,7 @@ Things added to C
 
 LM is a living language.
 Learning LM should be more than just a chore, it should be mind-opening.
-To get be a great language, however, we first need to be a good language.
+To get to be a great language, however, we first need to be a good language.
 To get to be a good language, however, we first need to be a mediocre language.
 
 LM is definitely at the "mediocre" stage of development.
