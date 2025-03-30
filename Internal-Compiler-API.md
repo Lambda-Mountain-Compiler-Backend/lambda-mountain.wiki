@@ -97,3 +97,12 @@ let mk-var(val: SmartString): AST;
 let mk-atype(tt: Type): AST;
 let .ascript(t: AST, tt: Type): AST;
 ```
+
+### Conveniences
+
+These methods are provided for common convenience.
+
+```
+let .into(t: AST, tgt: Type<String>): String;
+let .into(tt: Type, tgt: Type<String>): String;
+```
