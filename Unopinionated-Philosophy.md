@@ -64,6 +64,21 @@ There are lots of rough edges, but hopefully some of the potential will also sho
 This is all part of being a living language.
 Things change, hopefully for the better.
 
+### Unlike [Net]Script
+
+JavaScript was the first programming language to become widely adopted on internet browsers.
+While JS was being developed there was a corporate arms-race to add features but also to break the competitors interpreter.
+This mine-laying and sabotage created the often unfortunate feature set that we now call ECMAScript.
+
+If LM contributors were transported back to that time, we may not be sure what to do differently.
+However, we are here now, and on friendly terms;
+so let's build something nice together.
+
+What history has taught us moving forward is that corporations like to deliberately break stuff that may be of use to their competitors.
+Herein lies one of the fundamental technical contributions of LM, which is an ability to "mine sweep" effectively.
+Diverse tools and architectures create arbitrary hurdles to software development.
+LM provides the ability to declare architecture-specific concerns without burdening other programmers with more tedium or pain.
+
 ### Libraries Exist to Support Common Transformations
 
 The most opinionated that λ☶ will ever be is to decide what libraries to support and encourage.
