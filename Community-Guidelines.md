@@ -27,6 +27,8 @@ When proposing to add support for a new frontend or a new backend, please consid
 
 When moving forward with a new plugin:
 * make sure that there are regression tests that cover the feature and library dependencies
+* make sure that you only use [approved internal APIs](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Internal-Compiler-API)
+   * if it isn't approved, then it isn't stable
 
 ### Code > Commentary
 
