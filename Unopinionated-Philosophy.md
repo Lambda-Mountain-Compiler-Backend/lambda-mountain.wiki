@@ -201,6 +201,12 @@ However, formal proofs are hard to negotiate against.
 If you have any ideas on this front, please share them somewhere.
 Lots of people would be interested to hear more about that sort of thing.
 
+### Confidence in Correctness Creates Opportunities for Optimization
+
+LM is meant to be like a low-level ML.
+ML was one of the first truly formally specified programming languages that could run on a computer.
+LM is meant to be a much more permissive efficient runtime that is still formally specified.
+
 ### Performance
 
 The fastest code should be the most idiomatic code.
