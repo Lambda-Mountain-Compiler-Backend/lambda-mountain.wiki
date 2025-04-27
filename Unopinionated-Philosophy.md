@@ -205,7 +205,9 @@ Lots of people would be interested to hear more about that sort of thing.
 
 LM is meant to be like a low-level ML.
 ML was one of the first truly formally specified programming languages that could run on a computer.
-LM is meant to be a much more permissive efficient runtime that is still formally specified.
+LM is meant to be a much more permissive and efficient runtime that is still formally specified.
+
+LM achieves this by attempting to completely eliminate Undefined Behavior from an otherwise C-level language.
 
 ### Performance
 
