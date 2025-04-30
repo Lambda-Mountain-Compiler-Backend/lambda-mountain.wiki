@@ -9,6 +9,7 @@ For example, destructuring types used in these functions may be unstable.
 Types here should be treated as **opaque**, even if they are not defined as explicitly opaque.
 
 ```
+type AST;
 type Type;
 type TContext;
 ```
