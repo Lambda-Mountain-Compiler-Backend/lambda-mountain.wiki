@@ -14,9 +14,9 @@ Between these two representations, we find that most mathematical ideas can be e
 
 ### Closures
 
-* Closed [Data Representation for Closures](https://github.com/andrew-johnson-4/lambda-mountain/issues/341)
-* Closed [Calling Convention for Higher Order Functions](https://github.com/andrew-johnson-4/lambda-mountain/issues/550)
-* Open [Pack / Unpack Closures](https://github.com/andrew-johnson-4/lambda-mountain/issues/1198)
+* Closed [Data Representation for Closures](https://github.com/Lambda-Mountain-Compiler-Backend/lambda-mountain/issues/341)
+* Closed [Calling Convention for Higher Order Functions](https://github.com/Lambda-Mountain-Compiler-Backend/lambda-mountain/issues/550)
+* Open [Pack / Unpack Closures](https://github.com/Lambda-Mountain-Compiler-Backend/lambda-mountain/issues/1198)
 
 ### Evaluation Order
 
@@ -25,5 +25,5 @@ The compiler itself is eager, but that doesn't mean your code needs to be the sa
 
 ### Gradual Typing
 
-* Open [Implicit Coercions](https://github.com/andrew-johnson-4/lambda-mountain/issues/772)
+* Open [Implicit Coercions](https://github.com/Lambda-Mountain-Compiler-Backend/lambda-mountain/issues/772)
 
