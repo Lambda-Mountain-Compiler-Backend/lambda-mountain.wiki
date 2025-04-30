@@ -1,4 +1,4 @@
-<a href="https://github.com/andrew-johnson-4/lambda-mountain/wiki#mascot"> <img src="https://raw.githubusercontent.com/andrew-johnson-4/lambda-mountain/main/DOBY.jpg" height=200 title="Doby being a prototypical ass."> </a>
+<a href="https://github.com/andrew-johnson-4/Lambda-Mountain-Compiler-Backend/wiki#mascot"> <img src="https://raw.githubusercontent.com/Lambda-Mountain-Compiler-Backend/lambda-mountain/main/DOBY.jpg" height=200 title="Doby being a prototypical ass."> </a>
 
 # λ☶
 
@@ -6,19 +6,19 @@
 
 ### Concepts
 * [LSTS Language Reference](https://andrew-johnson-4.github.io/lsts-language-reference/)
-* [Community Guidelines](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Community-Guidelines)
-* [Unopinionated Philosophy](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Unopinionated-Philosophy)
-* [C Frontend](https://github.com/andrew-johnson-4/lambda-mountain/wiki/C-Frontend)
-* [Fragments](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Fragments)
-* [Functional Programming](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Functional-Programming)
-* [Object-Oriented Programming](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Object%E2%80%90Oriented-Programming)
-* [Generics vs Templates](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Generics-vs-Templates)
-* [Coding Conventions](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Coding-Conventions)
-* [Equivalence Classes](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Equivalence-Classes)
-* [Metrics and Objective Functions](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Metrics-and-Objective-Functions)
-* [Meditation Modules](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Meditation)
-* [Internal Compiler API](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Internal-Compiler-API)
-* [Versions and Release Train Schedule](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Versions-and-Release-Schedule)
+* [Community Guidelines](https://github.com/Lambda-Mountain-Compiler-Backend/lambda-mountain/wiki/Community-Guidelines)
+* [Unopinionated Philosophy](https://github.com/Lambda-Mountain-Compiler-Backend/lambda-mountain/wiki/Unopinionated-Philosophy)
+* [C Frontend](https://github.com/Lambda-Mountain-Compiler-Backend/lambda-mountain/wiki/C-Frontend)
+* [Fragments](https://github.com/Lambda-Mountain-Compiler-Backend/lambda-mountain/wiki/Fragments)
+* [Functional Programming](https://github.com/Lambda-Mountain-Compiler-Backend/lambda-mountain/wiki/Functional-Programming)
+* [Object-Oriented Programming](https://github.com/Lambda-Mountain-Compiler-Backend/lambda-mountain/wiki/Object%E2%80%90Oriented-Programming)
+* [Generics vs Templates](https://github.com/Lambda-Mountain-Compiler-Backend/lambda-mountain/wiki/Generics-vs-Templates)
+* [Coding Conventions](https://github.com/Lambda-Mountain-Compiler-Backend/lambda-mountain/wiki/Coding-Conventions)
+* [Equivalence Classes](https://github.com/Lambda-Mountain-Compiler-Backend/lambda-mountain/wiki/Equivalence-Classes)
+* [Metrics and Objective Functions](https://github.com/Lambda-Mountain-Compiler-Backend/lambda-mountain/wiki/Metrics-and-Objective-Functions)
+* [Meditation Modules](https://github.com/Lambda-Mountain-Compiler-Backend/lambda-mountain/wiki/Meditation)
+* [Internal Compiler API](https://github.com/Lambda-Mountain-Compiler-Backend/lambda-mountain/wiki/Internal-Compiler-API)
+* [Versions and Release Train Schedule](https://github.com/Lambda-Mountain-Compiler-Backend/lambda-mountain/wiki/Versions-and-Release-Schedule)
 
 ### λ☶ Name Origin
 
