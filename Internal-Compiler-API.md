@@ -17,6 +17,7 @@ type TContext;
 
 ```
 # var-to-def-index permits lookup from variable reference to variable definition
+#
 # a variable reference will resolve to either
 #    a local variable: finding the original local binding definition
 #    a global variable: finding the original global binding definition
