@@ -13,6 +13,17 @@ type Type;
 type TContext;
 ```
 
+### Global Indexes
+
+```
+# var-to-def-index permits lookup from variable reference to variable definition
+# a variable reference will resolve to either
+#    a local variable: finding the original local binding definition
+#    a global variable: finding the original global binding definition
+#
+let var-to-def-index = {} :: Hashtable<AST,AST>;
+```
+
 ### Apply
 
 Simple function application can be fairly complicated when considering all of the various inference rules present in the type system.
