@@ -27,7 +27,7 @@ When proposing to add support for a new frontend or a new backend, please consid
 
 When moving forward with a new plugin:
 * make sure that there are regression tests that cover the feature and library dependencies
-* make sure that you only use [approved internal APIs](https://github.com/andrew-johnson-4/lambda-mountain/wiki/Internal-Compiler-API)
+* make sure that you only use [approved internal APIs](https://github.com/Lambda-Mountain-Compiler-Backend/lambda-mountain/wiki/Internal-Compiler-API)
    * if it isn't approved, then it isn't stable
 
 ### Code > Commentary
@@ -54,11 +54,3 @@ Once an organization starts to grow past a certain modest size, it is natural fo
 Some take this opportunity to create an elevated position for themselves with "serfs" below them to do the actual work.
 LM attempts to reject these power structures, and will give equal authority to all contributors.
 That said, this is a chaotic project, and equal authority might not amount to much.
-
-In practice what this means is that "upstream" or "downstream" is not explicitly set by the community.
-You are currently reading from "andrew-johnson-4/lambda-mountain" because this is my personal branch.
-I don't claim any right over other forks beyond simple attribution and non-liability from the MIT License.
-Everyone is welcome and encouraged to fork, rewrite, or obliterate anything here and turn it into a very different project.
-When these changes are shared, then I might like some of the new abstractions, and proceed to adopt those back into this codebase.
-
-When streams or rivers "fork" it is also common for them to merge again downstream.
