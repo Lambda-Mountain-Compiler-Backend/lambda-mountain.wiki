@@ -54,3 +54,11 @@ Once an organization starts to grow past a certain modest size, it is natural fo
 Some take this opportunity to create an elevated position for themselves with "serfs" below them to do the actual work.
 LM attempts to reject these power structures, and will give equal authority to all contributors.
 That said, this is a chaotic project, and equal authority might not amount to much.
+
+### Lock-Free Community Building
+
+"It is easier to ask for forgiveness than it is to ask for permission."
+
+From the ground up we are building a community that empowers every member to work productively without significant oversight.
+We are committed to this principle, so if you feel that at any point you would like to bypass established protocols: go for it.
+Core community members should always try to take supportive roles, and leadership as necessary, but never bossy micromanagement.
