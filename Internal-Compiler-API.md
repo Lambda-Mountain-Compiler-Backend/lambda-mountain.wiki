@@ -23,7 +23,7 @@ type TContext;
 #    a local variable: finding the original local binding definition
 #    a global variable: finding the original global binding definition
 #
-let var-to-def-index = {} :: Hashtable<AST,AST>;
+let var-to-def(var: AST): AST;
 ```
 
 ### Apply
