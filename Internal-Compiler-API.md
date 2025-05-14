@@ -17,7 +17,6 @@ type TContext;
 ### Global Indexes
 
 Global indexes are accessible through helper functions.
-Do not attempt to access these indexes directly, they are unstable from that perspective.
 
 ```
 # var-to-def-index permits lookup from variable reference to variable definition
