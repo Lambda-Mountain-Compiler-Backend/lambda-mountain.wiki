@@ -12,6 +12,7 @@ Types here should be treated as **opaque**, even if they are not defined as expl
 type AST;
 type Type;
 type TContext;
+type SourceLocation;
 ```
 
 ### Global Indexes
@@ -111,6 +112,11 @@ let mk-var(val: SmartString): AST;
 
 let mk-atype(tt: Type): AST;
 let .ascript(t: AST, tt: Type): AST;
+
+let mk-app(l: AST, r: AST): AST;
+let mk-cons(l: AST, r: AST): AST;
+
+let .with-location(t: AST, loc: SourceLocation): AST;
 ```
 
 ### Conveniences
