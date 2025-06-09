@@ -96,7 +96,7 @@ Unification is a process by which type information is compared or merged.
 
 ```
 let can-unify(supertype: Type, subtype: Type): Bool;
-let unify(supertype: Type, subtype: Type): Maybe<TContext>;
+let unify(supertype: Type, subtype: Type): Maybe<TypeContext>;
 ```
 
 ### AST Constructors
