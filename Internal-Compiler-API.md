@@ -11,7 +11,7 @@ Types here should be treated as **opaque**, even if they are not defined as expl
 ```
 type AST;
 type Type;
-type TContext;
+type TypeContext;
 type SourceLocation;
 ```
 
