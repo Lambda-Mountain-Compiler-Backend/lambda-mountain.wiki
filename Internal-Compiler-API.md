@@ -128,9 +128,9 @@ let .into(t: AST, tgt: Type<String>): String;
 let .into(tt: Type, tgt: Type<String>): String;
 ```
 
-### Naming Conventions
+### Conventions
 
-The LM Core project has strict naming conventions that we try to follow to create consistency in natural language identifiers.
+The LM Core project has strict coding conventions that we try to follow to create consistency within the project.
 
 #### Full Words > Abbreviations
 
