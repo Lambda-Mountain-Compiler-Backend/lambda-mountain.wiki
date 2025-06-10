@@ -127,3 +127,15 @@ These methods are provided for common convenience.
 let .into(t: AST, tgt: Type<String>): String;
 let .into(tt: Type, tgt: Type<String>): String;
 ```
+
+### Naming Conventions
+
+The LM Core project has strict naming conventions that we try to follow to create consistency in natural language identifiers.
+
+#### Full Words > Abbreviations
+
+Full descriptive language is preferred over abbreviations whenever possible: `TypeContext` instead of `TContext`.
+
+#### Constructors
+Constructors use functional language naming conventions `mk-thing`.
+
