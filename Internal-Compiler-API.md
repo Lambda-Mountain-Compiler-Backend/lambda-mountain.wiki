@@ -136,9 +136,13 @@ The LM Core project has strict naming conventions that we try to follow to creat
 
 Full descriptive language is preferred over abbreviations whenever possible: `TypeContext` instead of `TContext`.
 
-#### Singular Form Not Plural
+#### Plural > Singular
 
 Singular noun form is preferred over plural form: `mk-thing` instead of `mk-things`.
+
+#### Methods > Functions
+
+Only use functions when a new *thing* is created; if the *thing* is being manipulated then use a method.
 
 #### Constructors
 Constructors use functional language naming conventions `mk-thing`.
