@@ -19,21 +19,6 @@ A Unit File is an LM program fragment that defines an individual globally bound 
 If each function definition is given its own separate file then diff version control may work better than otherwise.
 Proper usage of both the Library Card System and Unit Files will prevent 100% of merge conflicts.
 
-### To Each His Own Convention
-
-LM Core is for compiling code.
-LM Core is not for enforcing coding standards.
-There is a plugin system in LM to add additional lint steps; please use these, but don't ask for your convention to become core.
-If it doesn't affect the meaning of code, then it doesn't belong in core.
-
-### Library Naming Conventions
-
-Verbs should not be conjugated for function and method names: `sort` instead of `sorted`.
-
-## LM Core Specific
-
-The LM Core project has strict coding conventions that we try to follow to create consistency within the project.
-
 ### Full Words > Abbreviations
 
 Full descriptive language is preferred over abbreviations whenever possible: `TypeContext` instead of `TContext`.
@@ -46,6 +31,8 @@ Singular noun form is preferred over plural form: `mk-thing` instead of `mk-thin
 
 Simple present tense is preferred over other verb tenses: `write, read, identify, normalize`.
 
+Verbs should not be conjugated for function and method names: `sort` instead of `sorted`.
+
 ### Methods > Functions
 
 Only use functions when a new *thing* is created; if the *thing* is being manipulated then use a method.
@@ -57,3 +44,10 @@ Constructors use functional language naming conventions `mk-thing`.
 ### Data Structures Are Private
 
 Internal data structures should never be exposed directly through the API.
+
+### To Each His Own Convention
+
+LM Core is for compiling code.
+LM Core is not for enforcing coding standards.
+There is a plugin system in LM to add additional lint steps; please use these, but don't ask for your convention to become core.
+If it doesn't affect the meaning of code, then it doesn't belong in core.
