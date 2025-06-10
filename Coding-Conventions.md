@@ -30,7 +30,7 @@ If it doesn't affect the meaning of code, then it doesn't belong in core.
 
 Verbs should not be conjugated for function and method names: `sort` instead of `sorted`.
 
-# LM Core Specific
+## LM Core Specific
 
 The LM Core project has strict coding conventions that we try to follow to create consistency within the project.
 
