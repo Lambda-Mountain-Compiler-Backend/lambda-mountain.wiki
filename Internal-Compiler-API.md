@@ -145,5 +145,9 @@ Singular noun form is preferred over plural form: `mk-thing` instead of `mk-thin
 Only use functions when a new *thing* is created; if the *thing* is being manipulated then use a method.
 
 #### Constructors
+
 Constructors use functional language naming conventions `mk-thing`.
 
+#### Data Structures Are Private
+
+Internal data structures should never be exposed directly through the API.
