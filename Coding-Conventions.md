@@ -29,3 +29,31 @@ If it doesn't affect the meaning of code, then it doesn't belong in core.
 ### Library Naming Conventions
 
 Verbs should not be conjugated for function and method names: `sort` instead of `sorted`.
+
+# LM Core Specific
+
+The LM Core project has strict coding conventions that we try to follow to create consistency within the project.
+
+### Full Words > Abbreviations
+
+Full descriptive language is preferred over abbreviations whenever possible: `TypeContext` instead of `TContext`.
+
+### Plural > Singular
+
+Singular noun form is preferred over plural form: `mk-thing` instead of `mk-things`.
+
+### Simple Present Tense, Base Form
+
+Simple present tense is preferred over other verb tenses: `write, read, identify, normalize`.
+
+### Methods > Functions
+
+Only use functions when a new *thing* is created; if the *thing* is being manipulated then use a method.
+
+### Constructors
+
+Constructors use functional language naming conventions `mk-thing`.
+
+### Data Structures Are Private
+
+Internal data structures should never be exposed directly through the API.
