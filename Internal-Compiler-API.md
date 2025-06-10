@@ -140,6 +140,10 @@ Full descriptive language is preferred over abbreviations whenever possible: `Ty
 
 Singular noun form is preferred over plural form: `mk-thing` instead of `mk-things`.
 
+#### Simple Present Tense, Base Form
+
+Simple present tense is preferred over other verb tenses: `write, read, identify, normalize`.
+
 #### Methods > Functions
 
 Only use functions when a new *thing* is created; if the *thing* is being manipulated then use a method.
