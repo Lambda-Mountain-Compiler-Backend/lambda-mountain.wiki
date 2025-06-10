@@ -127,31 +127,3 @@ These methods are provided for common convenience.
 let .into(t: AST, tgt: Type<String>): String;
 let .into(tt: Type, tgt: Type<String>): String;
 ```
-
-### Conventions
-
-The LM Core project has strict coding conventions that we try to follow to create consistency within the project.
-
-#### Full Words > Abbreviations
-
-Full descriptive language is preferred over abbreviations whenever possible: `TypeContext` instead of `TContext`.
-
-#### Plural > Singular
-
-Singular noun form is preferred over plural form: `mk-thing` instead of `mk-things`.
-
-#### Simple Present Tense, Base Form
-
-Simple present tense is preferred over other verb tenses: `write, read, identify, normalize`.
-
-#### Methods > Functions
-
-Only use functions when a new *thing* is created; if the *thing* is being manipulated then use a method.
-
-#### Constructors
-
-Constructors use functional language naming conventions `mk-thing`.
-
-#### Data Structures Are Private
-
-Internal data structures should never be exposed directly through the API.
