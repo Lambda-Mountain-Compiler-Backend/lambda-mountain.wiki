@@ -8,7 +8,7 @@ When processing open types there are two philosophically distinct approaches to 
 
 ### Generics are Type Erasure
 
-Languages such as Rust or Java take the generic approach to open types.
+Languages such as Rust or Java take this generic approach to open types.
 Upon encountering a generic parameter, that type parameter will be weakened down to its minimal parameterized bound.
 To practically use generic type parameters, each type must be given constraints that specify what behavior will be available.
 
