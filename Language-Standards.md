@@ -17,3 +17,8 @@ Implementing this on top of C often means being more precise than C by specifyin
 There are also some operations that we truncate to be more reasonable with expectations, such as `~4`.
 One slight exception to this is `USize` which becomes a `U32` or `U64` depending on platform configuration.
 
+#### Well-Defined Program State
+
+One of the high-level goals of LM is to *close the gaps* where undefined behavior (UB) exists.
+This turns out to be somewhat difficult to do in general, but we would still like for most common programs to be definable without UB.
+This UB gap is the ultimate span that separates LM from ML, and we are always working to reduce the distance.
