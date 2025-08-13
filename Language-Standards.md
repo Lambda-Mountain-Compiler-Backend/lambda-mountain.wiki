@@ -21,4 +21,4 @@ One slight exception to this is `USize` which becomes a `U32` or `U64` depending
 
 One of the high-level goals of LM is to *close the gaps* where undefined behavior (UB) exists.
 This turns out to be somewhat difficult to do in general, but we would still like for most common programs to be definable without UB.
-This gap is the ultimate span that separates LM from ML, and we are always working to reduce the distance.
+The UB problem is the schism that separates LM-family languages from ML-family languages, and we are always working to reduce the distance.
