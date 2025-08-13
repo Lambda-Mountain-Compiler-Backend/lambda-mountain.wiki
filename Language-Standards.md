@@ -9,7 +9,7 @@ If something causes an error that is expected, the error-case will be considered
 
 ### Focus Areas
 
-#### Well-Defined Memory-State
+#### Well-Defined Memory State
 
 LM-family languages like LSTS are defined by logical operations on memory regions.
 For this reason the promises are all obsessed with what specific binary values are expected to result from any operation.
