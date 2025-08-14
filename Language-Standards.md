@@ -22,3 +22,10 @@ One slight exception to this is `USize` which becomes a `U32` or `U64` depending
 One of the high-level goals of LM is to *close the gaps* where undefined behavior (UB) exists.
 This turns out to be somewhat difficult to do in general, but we would still like for most common programs to be definable without UB.
 The UB problem is the schism that separates LM-family languages from ML-family languages, and we are always working to reduce the distance.
+
+#### Compiler Internals
+
+LM attempts to be a "white-box" project where most internal APIs are made available to anyone.
+LM is licensed with the permissive MIT license for this reason to allow direct linking or inclusion in other projects.
+However this also creates a legacy problem with respect to exposed APIs.
+With the language standards we also want to publish and document stable API interactions.
