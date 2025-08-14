@@ -18,6 +18,7 @@
 * [Metrics and Objective Functions](https://github.com/Lambda-Mountain-Compiler-Backend/lambda-mountain/wiki/Metrics-and-Objective-Functions)
 * [Meditation Modules](https://github.com/Lambda-Mountain-Compiler-Backend/lambda-mountain/wiki/Meditation)
 * [Internal Compiler API](https://github.com/Lambda-Mountain-Compiler-Backend/lambda-mountain/wiki/Internal-Compiler-API)
+* [Language Standards](https://github.com/Lambda-Mountain-Compiler-Backend/lambda-mountain/wiki/Language-Standards)
 * [Versions and Release Train Schedule](https://github.com/Lambda-Mountain-Compiler-Backend/lambda-mountain/wiki/Versions-and-Release-Schedule)
 
 ### λ☶ Name Origin
