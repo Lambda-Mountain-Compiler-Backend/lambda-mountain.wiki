@@ -28,4 +28,4 @@ The UB problem is the schism that separates LM-family languages from ML-family l
 LM attempts to be a "white-box" project where most internal APIs are made available to anyone.
 LM is licensed with the permissive MIT license for this reason to allow direct linking or inclusion in other projects.
 However, this also creates a legacy problem with respect to exposed APIs.
-With the language standards we also want to publish and document stable API interactions.
+With each language standard we also want to publish and document stable API interactions.
