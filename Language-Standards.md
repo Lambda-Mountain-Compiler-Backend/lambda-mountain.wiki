@@ -29,3 +29,9 @@ LM attempts to be a "white-box" project where most internal APIs are made availa
 LM is licensed with the permissive MIT license for this reason to allow direct linking or inclusion in other projects.
 However, this also creates a legacy problem with respect to exposed APIs.
 With each language standard we also want to publish and document stable API interactions.
+
+#### Performance and Cleanliness
+
+The LM compiler tries to be efficient and properly release all intermediate resources after it finishes a task.
+This is a fairly hard problem, but we are making progress.
+Some of the promises assert that all resources will be released when disowned.
