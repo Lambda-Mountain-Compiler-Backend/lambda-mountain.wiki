@@ -1,4 +1,4 @@
-We are currently working towards a **V1.0** language standard to go along with the **V3** compiler makeover.
+We are currently working towards a **V1.0 LSTS** language standard to go along with the **V3** compiler makeover.
 
 All relevant approved features are covered by tests in the `tests/promises` folder.
 
