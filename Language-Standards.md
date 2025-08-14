@@ -36,7 +36,7 @@ The LM compiler tries to minimize its footprint in memory and cpu usage.
 This is hard to test, but easy to benchmark, so that is the route that we are taking.
 These benchmarks are available in `tests/benchmarks` and include comparisons to other languages such as C, C++, Rust, and ML.
 
-### Cleanliness
+#### Cleanliness
 
 The LM compiler tries to properly release all intermediate resources after it finishes a task.
 This is a fairly hard problem, but we are making progress.
