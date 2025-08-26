@@ -26,6 +26,8 @@ Global indexes are accessible through helper functions.
 #    a local variable: finding the original local binding definition
 #    a global variable: finding the original global binding definition
 #
+#    if the variable definition is specialized, then the specialized version will be referenced
+#
 let var-to-def(var: AST): AST;
 ```
 
