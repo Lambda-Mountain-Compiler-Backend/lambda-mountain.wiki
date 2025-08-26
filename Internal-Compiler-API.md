@@ -19,7 +19,7 @@ type Type;
 # `TypeContext`s store all information necessary to validate logical inferences and judgements
 type TypeContext;
 
-# `SourceLocation`s may be a proper Span or just a File Line/Column
+# `SourceLocation`s should ideally be a Span, but currently they are just File Line/Columns
 type SourceLocation;
 ```
 
