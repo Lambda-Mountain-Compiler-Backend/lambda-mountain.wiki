@@ -45,9 +45,10 @@ Ground types have short-hand constructors.
 
 ```
 # Ground Types
+let t0(tag: CString): Type;
 let t1(tag: CString, p1: Type): Type;
 let t2(tag: CString, p1: Type, p2: Type): Type;
-let t3(tag: CString, p1: Type, p2: Type, p3: Type): Type;
+let t3(tag: CString, p1: Type, p2: Type, p3: Typ): Type;
 
 # Type Variables
 let tv(tag: CString): Type;
