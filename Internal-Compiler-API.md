@@ -45,13 +45,13 @@ Ground types have short-hand constructors.
 
 ```
 # Ground Types
-let t0(tag: CString): Type;
-let t1(tag: CString, p1: Type): Type;
-let t2(tag: CString, p1: Type, p2: Type): Type;
-let t3(tag: CString, p1: Type, p2: Type, p3: Typ): Type;
+let t0(tag: String): Type;
+let t1(tag: String, p1: Type): Type;
+let t2(tag: String, p1: Type, p2: Type): Type;
+let t3(tag: String, p1: Type, p2: Type, p3: Typ): Type;
 
 # Type Variables
-let tv(tag: CString): Type;
+let tv(tag: String): Type;
 
 # Top Type
 let ta: Type;
@@ -66,7 +66,7 @@ Ground types have short-hand destructors.
 
 ```
 # Get the tag of a ground type
-let .tag(tt: Type): CString;
+let .tag(tt: Type): String;
 
 # Get type parameter, starting from left (l1) moving left (l2), (l3), ...
 let .l1(tt: Type): Type; # T<a,b,c,d> .l1 = a
@@ -109,10 +109,8 @@ let unify(supertype: Type, subtype: Type): TypeContext?;
 The AST is starting to stabilize.
 
 ```
-let mk-lit(val: CString): AST;
 let mk-lit(val: String): AST;
 
-let mk-var(val: CString): AST;
 let mk-var(val: String): AST;
 
 let mk-atype(tt: Type): AST;
