@@ -65,6 +65,9 @@ let $"&&"(lt: Type, rt: Type): Type;
 Ground types have short-hand destructors.
 
 ```
+# Get the tag of a ground type
+let .tag(tt: Type): CString;
+
 # Get type parameter, starting from left (l1) moving left (l2), (l3), ...
 let .l1(tt: Type): Type; # T<a,b,c,d> .l1 = a
 let .l2(tt: Type): Type; # T<a,b,c,d> .l2 = b
