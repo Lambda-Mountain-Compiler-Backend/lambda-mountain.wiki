@@ -39,15 +39,6 @@ Global indexes are accessible through helper functions.
 let var-to-def(var: AST): AST;
 ```
 
-### Apply
-
-Simple function application can be fairly complicated when considering all of the various inference rules present in the type system.
-The "apply" set of functions take function types and argument types to produce return types, providing a unified interface for inference.
-
-```
-let apply(functions-type: Type, arguments-type: Type): Type;
-```
-
 ### Type Constructors
 
 Ground types have short-hand constructors.
