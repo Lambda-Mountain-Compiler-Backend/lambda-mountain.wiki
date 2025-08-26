@@ -9,9 +9,17 @@ For example, destructuring types used in these functions may be unstable.
 Types here should be treated as **opaque**, even if they are not defined as explicitly opaque.
 
 ```
+# Terms are defined more generally as an AST node
+# Not all AST nodes are valid terms
 type AST;
+
+# Types are just called `Type`s
 type Type;
+
+# `TypeContext`s store all information necessary to validate logical inferences and judgements
 type TypeContext;
+
+# `SourceLocation`s may be a proper Span or just a File Line/Column
 type SourceLocation;
 ```
 
