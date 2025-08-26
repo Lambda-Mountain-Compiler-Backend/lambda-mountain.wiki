@@ -66,20 +66,20 @@ Ground types have short-hand destructors.
 
 ```
 # Get the tag of a ground type
-let .tag(tt: Type): String;
+let .tag(tt: Type): String; # T<a,b,c,d> .tag = T
 
 # Get type parameter, starting from left (l1) moving left (l2), (l3), ...
-let .l1(tt: Type): Type; # T<a,b,c,d> .l1 = a
-let .l2(tt: Type): Type; # T<a,b,c,d> .l2 = b
-let .l3(tt: Type): Type; # T<a,b,c,d> .l3 = c
-let .l4(tt: Type): Type; # T<a,b,c,d> .l4 = d
+let .l1(tt: Type): Type;    # T<a,b,c,d> .l1 = a
+let .l2(tt: Type): Type;    # T<a,b,c,d> .l2 = b
+let .l3(tt: Type): Type;    # T<a,b,c,d> .l3 = c
+let .l4(tt: Type): Type;    # T<a,b,c,d> .l4 = d
 let .l(tt: Type, i: USize): Type; # ...
 
 # Get type parameter, starting from right (r1) moving left (r2), (r3), ...
-let .r1(tt: Type): Type; # T<a,b,c,d> .r1 = d
-let .r2(tt: Type): Type; # T<a,b,c,d> .r2 = c
-let .r3(tt: Type): Type; # T<a,b,c,d> .r3 = b
-let .r4(tt: Type): Type; # T<a,b,c,d> .r4 = a
+let .r1(tt: Type): Type;    # T<a,b,c,d> .r1 = d
+let .r2(tt: Type): Type;    # T<a,b,c,d> .r2 = c
+let .r3(tt: Type): Type;    # T<a,b,c,d> .r3 = b
+let .r4(tt: Type): Type;    # T<a,b,c,d> .r4 = a
 let .r(tt: Type, i: USize): Type; # ...
 ```
 
