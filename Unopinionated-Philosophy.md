@@ -131,6 +131,13 @@ Language standards should have a major and minor version specified, but no devel
 LM can be run in `--standard [version]` mode which requires that all features used must be explicitly defined in the standard.
 This is not a 100% guarantee that no platform specific bugs would be present, but it can be a useful lint step in a larger build process.
 
+### Elision Implies Irrelevance
+
+The compiler should only remove things that have no effect.
+To achieve this practically, we try to define operations in terms of big-step semantics rather than small-step implementations.
+This permits the compiler to have the most "wiggle room" with optimizations without breaking language standard semantics.
+This definition by big-step rather than small-step is the reason why LM is theoretically closer to ML than C-like.
+
 ### Security
 
 LM is fundamentally an assembler.
