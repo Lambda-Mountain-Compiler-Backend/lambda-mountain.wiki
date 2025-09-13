@@ -2,6 +2,9 @@ We are currently working towards a **V1.0 LSTS** language standard to go along w
 
 All relevant approved features are covered by tests in the `tests/promises` folder.
 
+During a Minor Release we wrap up all of the current promises and archive them into `tests/standards/vMAJOR.MINOR/`.
+This way we can still see how well we are doing with supporting old language standards.
+
 ### Exceptions
 
 Error messages are unstable.
