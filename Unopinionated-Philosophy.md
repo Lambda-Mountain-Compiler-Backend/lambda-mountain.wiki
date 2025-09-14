@@ -18,7 +18,7 @@ Abstraction is a burden that always needs to justify its cost.
 
 ### Support All Corner Cases
 
-As code coverage approaches infinity, surely someone will find a use for every corner case.
+As code-coverage approaches infinity, surely someone will find a use for every corner case.
 
 ### Yak-herding Not Yak-shaving
 
