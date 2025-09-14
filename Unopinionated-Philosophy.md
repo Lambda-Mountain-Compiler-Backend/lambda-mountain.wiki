@@ -16,6 +16,10 @@ LM provides high-level abstractions that may be familiar from Functional or OOP 
 However, nothing is provided that can't be removed by the programmer.
 Abstraction is a burden that always needs to justify its cost.
 
+### Support All Corner Cases
+
+As code coverage approaches infinity, surely someone will find a use for every corner case.
+
 ### Yak-herding Not Yak-shaving
 
 Yak-shaving is a computer science community term similar in usage to "going on a wild goose chase".
