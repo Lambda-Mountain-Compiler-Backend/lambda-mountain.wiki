@@ -54,4 +54,9 @@ If it doesn't affect the meaning of code, then it doesn't belong in core.
 
 ### Everything Is A Function (λ)
 
+The Lambda Calculus is cool because it can do literally anything with only function terms.
+The Lambda Mountain project aims to extend this design philosophy to the entire development stack.
+
 ### No Function Should Do More Than ~8 Things (☶)
+
+Punning is cool and powerful, but also potentially disorienting and duplicitous.
