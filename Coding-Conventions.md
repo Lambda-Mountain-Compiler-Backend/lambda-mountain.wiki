@@ -51,3 +51,7 @@ LM Core is for compiling code.
 LM Core is not for enforcing coding standards.
 There is a plugin system in LM to add additional lint steps; please use these, but don't ask for your convention to become core.
 If it doesn't affect the meaning of code, then it doesn't belong in core.
+
+### Everything Is A Function (λ)
+
+### No Function Should Do More Than ~8 Things (☶)
