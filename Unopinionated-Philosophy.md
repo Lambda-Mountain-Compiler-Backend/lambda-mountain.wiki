@@ -228,6 +228,18 @@ So if performance tuning requires spooky rituals,
 then the language is poorly designed.
 Clear readable code should be fast and the language should be designed with that in mind.
 
+### Extreme Specialization Is OK
+
+There are tradeoffs in usability vs performance that language designers often make.
+One example tradeoff was the Vector / Hashtable implementations for the default standard library.
+In the compiler we pick the fastest possible implementation for these data structures, at the expense of a little usability.
+Specifically, resizing the Vector or Hashtable **does not** update old references to that data.
+This is somewhat counter-intuitive semantics for general use, but it also allows us to eliminate an entire level of pointer indirection.
+This optimization also allows Vectors / Hashtables to be allocated on the stack initially with no heap allocation.
+
+To deal with this specialization, we encourage users to play around with their own libraries and mix-and-match their favorite semantics.
+We encourage the creation of ad-hoc communities through the *personal endorsements* system.
+
 ### UTF-8
 
 LM *programs* can use any character encoding that they want.
