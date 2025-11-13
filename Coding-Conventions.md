@@ -60,3 +60,8 @@ The Lambda Mountain project aims to extend this design philosophy to the entire 
 ### No Function Should Do More Than ~8 Things (☶)
 
 Punning is cool and powerful, but also potentially disorienting and duplicitous.
+
+### Symbols Reserved for Placeholders in Tests etc.
+
+The single letter type names A-Z should never be used in standard libraries.
+Similarly the single letter identifier names a-z should never be used in an exported namespace.
