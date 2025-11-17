@@ -259,3 +259,11 @@ When more diversity of thought is applied to consider the code interfaces,
 the result tends towards more mathematically precise language and design.
 This precise language is precisely what we strive for in LM core.
 
+### Path Dependency
+
+We would like to be mathematically precise.
+However, LM is an engineering project, not a science experiment.
+This means that we need to keep the project functioning in order to keep moving forward.
+At times this may require making some suboptimal or awkward design decisions.
+
+
