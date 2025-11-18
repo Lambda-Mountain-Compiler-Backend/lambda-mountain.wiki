@@ -55,6 +55,9 @@ Things added to C
 * functionally sound type system
 * generics / templates
 * truly platform agnostic output (MP3 / HTML / etc.)
+* type names and identifiers exist in separate namespaces
+* type names can be any literal string
+* identifiers can be any literal string
 
 ### Much like Perl
 
