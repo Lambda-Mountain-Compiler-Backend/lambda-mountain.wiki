@@ -74,3 +74,10 @@ The `.lookup` method is a very simple function that just calls `.get-or` on the 
 
 The reason that this method exists is to avoid the concept of `Maybe` entirely.
 Mentally it is easier to think about just `Hashtable -> key` than to introduce the conept of `Hashtable -> Maybe -> key`.
+
+The reason that types are a heavy concept in LSTS is that they are not just a single type but an entire namespace.
+So mentally loading `Maybe` loads all of its methods too.
+* `Maybe<t>`
+* `.get-or : (t?, t) -> t;
+* `.get-or-panic : t? -> t;
+* ...
