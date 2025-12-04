@@ -65,3 +65,12 @@ Punning is cool and powerful, but also potentially disorienting and duplicitous.
 
 The single letter type names A-Z should never be used in standard libraries.
 Similarly the single letter identifier names a-z should never be used in an exported namespace.
+
+### Switching Types Is Context Switching
+
+In the hashtable library there is a `.lookup` method that takes a key and a default value.
+There is also a `[]` indexing operation that returns a `Maybe` type.
+The `.lookup` method is a very simple function that just calls `.get-or` on the result of `[]` key access.
+
+The reason that this method exists is to avoid the concept of `Maybe` entirely.
+Mentally it is easier to think about just `Hashtable -> key` than to introduce the conept of `Hashtable -> Maybe -> key`.
