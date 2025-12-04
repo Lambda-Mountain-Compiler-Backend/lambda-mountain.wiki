@@ -78,6 +78,6 @@ Mentally it is easier to think about just `Hashtable -> key` than to introduce t
 The reason that types are a heavy concept in LSTS is that they are not just a single type but an entire namespace.
 So mentally loading `Maybe` loads all of its methods too.
 * `Maybe<t>`
-* `.get-or : (t?, t) -> t;
-* `.get-or-panic : t? -> t;
+* `.get-or : (t?, t) -> t;`
+* `.get-or-panic : t? -> t;`
 * ...
