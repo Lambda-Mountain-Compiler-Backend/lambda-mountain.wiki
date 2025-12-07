@@ -51,7 +51,7 @@ Things removed from C
 
 Things added to C
 * specialization
-* hygienic macros
+* typesafe hygienic macros
 * functionally sound type system
 * generics / templates
 * truly platform agnostic output (MP3 / HTML / etc.)
