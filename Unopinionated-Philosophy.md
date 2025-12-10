@@ -58,7 +58,7 @@ Things added to C
 * type names and identifiers exist in separate namespaces
 * type names can be any literal string
 * identifiers can be any literal string
-* variables, parameters, etc. can all be Nil/void
+* variables, parameters, etc. can all be declared Nil/void
 
 ### Much like Perl
 
