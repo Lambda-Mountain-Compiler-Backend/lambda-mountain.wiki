@@ -81,3 +81,15 @@ So mentally loading `Maybe` loads all of its methods too.
 * `.get-or : (t?, t) -> t;`
 * `.get-or-panic : t? -> t;`
 * ...
+
+### Don't use adverbs where methods are sufficient
+
+```
+(a and b).sigmoid
+```
+
+is better than
+
+```
+a and b @sigmoid
+```
