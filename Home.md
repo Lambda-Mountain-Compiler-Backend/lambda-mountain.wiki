@@ -5,6 +5,7 @@
 λ☶ (pronounced Lambda Mountain) is a typed macro assembler. It can be used for a variety of tasks such as generating assembly level programs, compiling HTML, CSS objects, or even rendering video and audio files.
 
 ### Concepts
+* [Project Health Metrics](https://github.com/Lambda-Mountain-Compiler-Backend/lambda-mountain/wiki/Project-Health-Metrics)
 * [LSTS Language Reference](https://lambda-mountain-compiler-backend.github.io/lsts-language-reference/)
 * [Community Guidelines](https://github.com/Lambda-Mountain-Compiler-Backend/lambda-mountain/wiki/Community-Guidelines)
 * [Unopinionated Philosophy](https://github.com/Lambda-Mountain-Compiler-Backend/lambda-mountain/wiki/Unopinionated-Philosophy)
