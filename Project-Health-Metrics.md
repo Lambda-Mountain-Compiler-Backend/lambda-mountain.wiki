@@ -10,3 +10,9 @@ Intentions:
 
 Goal:
 * it would be nice to have a usable subset of features with promise coverage that has not been broken in several years
+
+### Promise Standards
+
+Core community members mostly do not want LM to ever have a single standards committee.
+Standards committees could eventually have a place as a part of the community,
+but there should always be many options for people with a more chaotic spirit.
