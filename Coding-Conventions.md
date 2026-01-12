@@ -94,4 +94,4 @@ is better than
 a and b @sigmoid
 ```
 
-because elaborators should only be used as a last resort
+because elaborators should only be used as a last resort.
