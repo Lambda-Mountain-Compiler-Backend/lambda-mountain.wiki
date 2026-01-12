@@ -82,7 +82,7 @@ So mentally loading `Maybe` loads all of its methods too.
 * `.get-or-panic : t? -> t;`
 * ...
 
-### Don't use adverbs where methods are sufficient
+### Prefer Methods Before Adverbs When Possible
 
 ```
 (a and b).sigmoid
@@ -93,3 +93,5 @@ is better than
 ```
 a and b @sigmoid
 ```
+
+because elaborators should only be used as a last resort
