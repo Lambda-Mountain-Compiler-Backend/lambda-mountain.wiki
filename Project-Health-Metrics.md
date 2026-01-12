@@ -16,3 +16,4 @@ Goal:
 Core community members mostly do not want LM to ever have a single standards committee.
 Standards committees could eventually have a place as a part of the community,
 but there should always be many options for people with a more chaotic spirit.
+To put it bluntly, standards committees have killed many previous language communities and over time it pushes the project health downwards.
