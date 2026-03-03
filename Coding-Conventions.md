@@ -23,7 +23,7 @@ Proper usage of both the Library Card System and Unit Files will prevent 100% of
 
 Full descriptive language is preferred over abbreviations whenever possible: `TypeContext` instead of `TContext`.
 
-### Plural > Singular
+### Singular > Plural
 
 Singular noun form is preferred over plural form: `mk-thing` instead of `mk-things`.
 
