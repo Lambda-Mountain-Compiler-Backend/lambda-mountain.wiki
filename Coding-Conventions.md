@@ -52,15 +52,6 @@ LM Core is not for enforcing coding standards.
 There is a plugin system in LM to add additional lint steps; please use these, but don't ask for your convention to become core.
 If it doesn't affect the meaning of code, then it doesn't belong in core.
 
-### Everything Is A Function (λ)
-
-The Lambda Calculus is cool because it can do literally anything with only function terms.
-The Lambda Mountain project aims to extend this design philosophy to the entire development stack.
-
-### No Function Should Do More Than ~8 Things (☶)
-
-Punning is cool and powerful, but also potentially disorienting and duplicitous.
-
 ### Symbols Reserved for Placeholders in Tests etc.
 
 The single letter type names A-Z should never be used in standard libraries.
