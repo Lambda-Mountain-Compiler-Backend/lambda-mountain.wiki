@@ -224,6 +224,12 @@ LM is meant to be a much more permissive and efficient runtime that is still for
 
 LM achieves this by attempting to completely eliminate Undefined Behavior from an otherwise C-level language.
 
+The process for achieving full formal specifications is fairly straightforward, although divergent:
+* start with actually just ML
+* add random well defined features
+* keep adding as many features as you want, as long as the result is still formally defined
+* in the limit this language tends towards LM
+
 ### Performance
 
 The fastest code should be the most idiomatic code.
