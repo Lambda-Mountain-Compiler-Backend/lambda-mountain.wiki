@@ -248,7 +248,7 @@ This is somewhat counter-intuitive semantics for general use, but it also allows
 This optimization also allows Vectors / Hashtables to be allocated on the stack initially with no heap allocation.
 
 To deal with this specialization, we encourage users to play around with their own libraries and mix-and-match their favorite semantics.
-We encourage the creation of ad-hoc communities through the *personal endorsements* system.
+We encourage the creation of ad-hoc library communities through the *personal endorsements* system.
 
 ### UTF-8
 
