@@ -259,7 +259,7 @@ If your favorite character is missing then take that up with the Unicode Consort
 ### Barrier Aggression
 
 Aside from bare-minimum respect for copyleft law, LM is an anti-centralized project.
-If you want to participate in the LM community be prepared to work with people who only share 15% of your codebase.
+If you want to participate in the LM community then be prepared to work with people who only share 15% of your codebase.
 Look for common ground and stay positive or you might be disappointed with how work happens here.
 
 When encountering even the smallest shared code snippet that you don't fully endorse, just fork it.
