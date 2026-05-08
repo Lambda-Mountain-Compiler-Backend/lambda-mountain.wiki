@@ -16,6 +16,29 @@ LM provides high-level abstractions that may be familiar from Functional or OOP 
 However, nothing is provided that can't be removed by the programmer.
 Abstraction is a burden that always needs to justify its cost.
 
+### Linguistic Decoupling
+
+In all language features we aim to minimize linguistic requirements and verbiage beyond only the information that is necessary to express the idea.
+A good example of that would be our package management and dependency system: action imports.
+
+Action imports are just a way of expressing dependencies in code.
+
+```
+import my-packages://library.formal@v0.1.2
+```
+
+There are multiple levels of abstractions here that strongly decouple the meaning of this import.
+* `my-packages://library.format@v0.1.2` is a single literal resource that is sent to the global action imports handler
+   * the handler for all action imports can be completely replaced at any time because it is just a plugin
+   * this implementation decoupling creates a competitive environment for implementors of linguistic concepts
+   * we encourage use of the endorsements system to find healthy groups of language feature implementations
+* `my-packages://` specifies a protocol for the action import, which in turn is potentially another plugin that can have fairly arbitrary rules
+* `library.format@v0.1.2` the library name itself and version number specify the resource that is requested here
+
+At all levels, we encourage strong decoupling of implementation from denotation.
+Similarly, denotation should never become overwhelming.
+Massive configuration files with specialized syntax are just glorified jobs programs.
+
 ### Support All Corner Cases
 
 As code-coverage approaches infinity, surely someone will find a use for every corner case.
