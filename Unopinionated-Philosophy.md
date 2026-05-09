@@ -32,6 +32,7 @@ There are multiple levels of abstractions here that strongly decouple the meanin
    * the handler for all action imports can be completely replaced at any time because it is just a plugin
    * this implementation decoupling creates a competitive environment for implementors of linguistic concepts
    * we encourage use of the endorsements system to find healthy groups of language feature implementations
+   * these imported strings are fairly arbitrary, and the above url-style syntax is just our default syntax convention
 * `my-packages://` specifies a protocol for the action import, which in turn is potentially another plugin that can have fairly arbitrary rules
 * `library.format@v0.1.2` the library name itself and version number specify the resource that is requested here
 
