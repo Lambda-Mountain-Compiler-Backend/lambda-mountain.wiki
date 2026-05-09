@@ -24,7 +24,7 @@ A good example of that would be our package management and dependency system: ac
 Action imports are just a way of expressing dependencies in code.
 
 ```
-import my-packages://library.format@v0.1.2
+import my-packages://library.format@v0.1.2;
 ```
 
 There are multiple levels of abstractions here that strongly decouple the meaning of this import.
