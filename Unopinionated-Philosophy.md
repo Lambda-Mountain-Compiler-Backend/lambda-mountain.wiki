@@ -179,7 +179,7 @@ The LM project itself however will only accept security vulnerabilities when "th
 This could be in the nature of overly complex abstractions, strange interactions, or plain old bugs.
 We welcome all security related communications publicly or privately at your discretion.
 
-The standard library shipped with the compiler is also not security oriented.
+The standard library shipped with the compiler is also not security-oriented.
 The reason for this is to prioritize development velocity over stability.
 Security concerns for running a friendly compiler in a friendly environment are very minimal.
 If you want to write code that will interact with a live web server then you should expect more strict security.
