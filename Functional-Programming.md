@@ -12,6 +12,11 @@ However, in practice, compilers still need a finitary representation so we use *
 
 Between these two representations, we find that most mathematical ideas can be expressed naturally and efficiently.
 
+In practice, the most recognizable features of functional programming is when functions are
+* pure
+* total
+* unfailable
+
 ### Closures
 
 * Closed [Data Representation for Closures](https://github.com/Lambda-Mountain-Compiler-Backend/lambda-mountain/issues/341)
